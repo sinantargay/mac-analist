@@ -1,5 +1,10 @@
 # Sürüm Notları
 
+## 2026.12.13-61
+- ☁️ Site Oracle sunucusunda 7/24 açık: https://92-5-23-250.sslip.io (bilgisayar kapalıyken de çalışır; GitHub'daki yeni sürümü 10 dakikada bir kendisi alır).
+- Düzeltme: sunucuda yönetici "⚙ Diğer ayarlar (API anahtarı)" düğmesini göremiyordu; artık internetten giren yönetici anahtarları girebilir (diğer üyeler göremez).
+- `sunucu/olustur.sh`, `sunucu/bak.sh`, `sunucu/teshis.sh`: Oracle Cloud Shell'den sunucu açma ve inceleme betikleri.
+
 ## 2026.12.13-60
 - ☁️ Sunucuya taşıma hazırlığı: bilgisayar kapalıyken de sitenin açık kalması için `sunucu/kur.sh` kurulum betiği eklendi (Oracle Cloud ücretsiz sanal makine; Ubuntu + otomatik HTTPS + GitHub'dan 10 dakikada bir güncelleme).
 - Sunucuda ilk yönetici, kurulumda belirlenen gizli kurulum koduyla kaydolan kişi olur (`/giris?kayit=1&kurulum=…`). Kod yalnızca hiç yönetici yokken işe yarar.

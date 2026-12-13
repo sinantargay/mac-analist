@@ -1619,7 +1619,7 @@ function iptalSesi(){
 }
 
 // ---------------- sürüm kontrolü
-const ARAYUZ_SURUM = "2026.12.13-60";
+const ARAYUZ_SURUM = "2026.12.13-61";
 async function surumKontrol(){
   try{
     const d = await al("/api/durum");
@@ -2413,7 +2413,8 @@ $("#bKaydet").onclick = async () => {
   try{ const d = await al("/api/durum");
     // internetten giren üye: sunucu anahtar bilgisini ona göndermez (gizli); bu "anahtar yok" demek değildir
     const uye = d.cok_kullanici === true;
-    if (uye || !d.bu_bilgisayar){ $("#bAyar").style.display = "none"; $("#bTel").style.display = "none"; }
+    if ((uye || !d.bu_bilgisayar) && !d.yonetici) $("#bAyar").style.display = "none";   // yönetici sunucuda da anahtar girebilsin
+    if (uye || !d.bu_bilgisayar) $("#bTel").style.display = "none";
     if (uye){ const y = $("#bYonetim"); if (y) y.style.display = "none"; }
     if (!uye && !d.api_football){ ayarAc(); $("#liste").innerHTML = '<div class="bos">Önce ⚙ Ayarlar\'dan API anahtarını girin.</div>'; return; } }catch(e){}
   listeYukle();

@@ -20,7 +20,7 @@ import uyelik
 from api_football import APIFootball
 
 PORT = int(os.getenv("PORT", "8765"))          # barındırma servisleri portu PORT ile verir
-SURUM = "2026.12.13-60"
+SURUM = "2026.12.13-61"
 KLASOR = Path(__file__).parent
 HTML = KLASOR / "arayuz.html"
 STATIK = {  # yol -> (dosya, içerik türü)
@@ -385,7 +385,8 @@ class H(BaseHTTPRequestHandler):
                 d = {"surum": SURUM, "api_football": maskele(config.API_FOOTBALL_KEY),
                      "anthropic": maskele(config.ANTHROPIC_API_KEY),
                      "telefon_adresi": f"http://{yerel_ip()}:{PORT}",
-                     "bu_bilgisayar": self._yerel_mi() and not self._uzaktan()}
+                     "bu_bilgisayar": self._yerel_mi() and not self._uzaktan(),
+                     "yonetici": bool(self._korumali() and self._yonetici())}   # sunucuda yönetici anahtarları internetten girer
                 if uyelik.cok_kullanici() and _api is not None:
                     d["api_cagri"] = _api.istek_sayisi
                     d["onbellekten"] = _api.onbellekten

@@ -473,6 +473,7 @@ class TestSunucuUyelik(_UyeTabani):
         self.assertTrue(ben["yonetici"])
         durum = json.loads(self._iste("/api/durum", cerez=sahip, uzak=True)[2])
         self.assertFalse(durum["bu_bilgisayar"], "tünelden gelen istek 'bu bilgisayar' sayılmamalı")
+        self.assertTrue(durum["yonetici"], "sunucuda yönetici API anahtarı ayarını görebilmeli")
         self.assertEqual(self._iste("/api/tunel", cerez=sahip, uzak=True)[0], 200)
         kod, _, sayfa = self._iste("/", cerez=sahip, uzak=True)
         self.assertEqual(kod, 200)
