@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Günün Maçları · Sürpriz & Sistem Kuponları</title>
+<link rel="icon" href="/icon-192.png">
+<style>
+  :root{--surface-0:#eef3fa;--surface-1:#fff;--line:#d6e0ee;--grid:#eef1f5;--text-primary:#0d1b33;--text-secondary:#5d6877;
+    --accent:#0f4fa8;--accent-bg:#e6effb;--good:#0a7f2e;--good-bg:#e5f5ea;--bad:#b42318;--bad-bg:#fdecea;--warn:#9a6700;--warn-bg:#fff6dc;--neutral-bg:#eef1f5}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--surface-0);color:var(--text-primary);font:14px/1.5 "Segoe UI Variable","Segoe UI",Inter,system-ui,sans-serif}
+  .sayfa{max-width:1180px;margin:0 auto;padding:22px 16px 70px}
+  .ust{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .ust img{width:42px;height:42px;border-radius:11px} .ust h1{margin:0;font-size:23px;letter-spacing:-.02em}
+  .alt{color:var(--text-secondary);font-size:13px} .sp{flex:1}
+  input,select,button{font:inherit;color:var(--text-primary);background:var(--surface-1);border:1px solid var(--line);border-radius:9px;padding:6px 10px}
+  button{cursor:pointer} button:disabled{opacity:.55} button.ana{background:var(--text-primary);color:#fff;border-color:var(--text-primary)}
+  button.sec{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .kart{background:var(--surface-1);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:16px}
+  .kart h2{margin:0 0 4px;font-size:16px} .aciklama{color:var(--text-secondary);font-size:13px;margin:0 0 12px}
+  .bilgi{background:var(--warn-bg);color:#5c4300;border-radius:12px;padding:10px 14px;font-size:13px;margin-top:14px}
+  .bant{background:var(--accent-bg);color:#123c6b;border-radius:12px;padding:10px 14px;font-size:13px;margin-top:14px}
+  table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+  th{font-size:12px;color:var(--text-secondary);font-weight:600;text-align:left;padding:7px 6px;border-bottom:1px solid var(--line)}
+  td{padding:7px 6px;border-bottom:1px solid var(--grid);font-size:13px;vertical-align:middle} td.s,th.s{text-align:right}
+  .mac{display:flex;align-items:center;gap:5px;flex-wrap:wrap} .mac img{width:18px;height:18px;object-fit:contain}
+  .kucuk{font-size:11.5px;color:var(--text-secondary)}
+  .chip{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;border-radius:20px;padding:2px 9px;white-space:nowrap}
+  .chip.k{background:var(--good-bg);color:var(--good)} .chip.x{background:var(--bad-bg);color:var(--bad)}
+  .chip.i{background:var(--neutral-bg);color:var(--text-secondary)} .chip.b{background:var(--warn-bg);color:var(--warn)}
+  .izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:14px}
+  .sk{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--surface-1)}
+  .sk.yuksek{border-color:#dc2626;box-shadow:inset 0 0 0 1px #dc262633} .sk.orta{border-color:#eab308}
+  .sk h3{margin:0 0 4px;font-size:14.5px;display:flex;align-items:center;gap:6px}
+  .sk h3 img{width:20px;height:20px;object-fit:contain}
+  .karsi{display:flex;gap:14px;margin:8px 0;font-size:13px} .karsi b{font-size:18px}
+  .ayak{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px solid var(--grid);font-size:13px}
+  .ayak .o{font-weight:700} tr.oner td{background:var(--good-bg)}
+  .secim{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:2px 7px;margin:2px;font-size:12px;cursor:pointer;background:var(--surface-1)}
+  .secim:hover{border-color:var(--accent)} .secim.var{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .secim.deger{box-shadow:inset 0 -2px 0 #e3b341}
+  .ozet{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0}
+  .bos{color:var(--text-secondary);text-align:center;padding:24px}
+  #bildirim{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--text-primary);color:#fff;padding:10px 16px;border-radius:10px;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
+  details summary{cursor:pointer;color:var(--text-secondary);font-size:12.5px}
+  @media(max-width:760px){.gizle-m{display:none}.izgara{grid-template-columns:1fr}}
+
+  /* lacivert tema */
+  .ust{background:linear-gradient(90deg,#082c66,#0b3a82 55%,#0f4fa8);color:#fff;border-radius:14px;padding:12px 16px;box-shadow:0 4px 14px #0b3a8230}
+  .ust h1{color:#fff} .ust .alt,.ust .durum,.ust .kucuk{color:#c7d6ee}
+  .ust button,.ust select,.ust input{background:#ffffff1f;border-color:#ffffff40;color:#fff}
+  .ust select option{color:#0d1b33}
+  button.ana{background:#0b3a82;border-color:#0b3a82;color:#fff}
+  .kart h2{color:#0b3a82}
+</style>
+</head>
+<body>
+<div class="sayfa">
+  <div class="ust">
+    <img src="/icon-192.png" alt="">
+    <div><h1>📅 Günün Maçları</h1><div class="alt" id="altBaslik">Sürpriz adayları · sistem kuponları · İY/MS</div></div>
+    <div class="sp"></div>
+    <select id="tarih" onchange="yukle()"></select>
+    <label class="kucuk">Kolon bedeli <input id="bedel" style="width:64px" value="10" inputmode="decimal"> TL</label>
+    <label class="kucuk">Kasa <input id="kasa" onchange="yukle()" style="width:80px" value="1000" inputmode="decimal"> TL</label>
+    <button onclick="yukle(true)">↻ Yeniden tara</button>
+    <a href="/" style="text-decoration:none"><button>← Canlı analiz</button></a>
+  </div>
+  <div class="bilgi"><b>Dürüst not:</b> Hiçbir kupon garanti değildir. Sürpriz adayı, piyasanın favoriye modelden belirgin şekilde daha fazla güvendiği maçtır;
+    çoğu yine favorinin lehine biter. Sistem kuponu riski dağıtır ama kolon sayısı kadar maliyeti artırır. Tablodaki "kâr olasılığı" ve "beklenen getiri" bunu açıkça gösterir.</div>
+  <div class="bant" id="bant" style="display:none"></div>
+  <div id="icerik"><div class="kart bos">Yükleniyor…</div></div>
+</div>
+<div id="bildirim"></div>
+<script>
+let V = null, BENIM = [], SEC = [];
+const $ = s => document.querySelector(s);
+const yuzde = (p, h = 0) => p == null ? "–" : (p * 100).toFixed(h).replace(".", ",") + "%";
+const tl = x => (Math.round(x * 100) / 100).toLocaleString("tr-TR") + " TL";
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const saat = iso => iso ? new Date(iso).toLocaleString("tr-TR", {weekday: "short", hour: "2-digit", minute: "2-digit"}) : "";
+function bildir(m) { const b = $("#bildirim"); b.textContent = m; b.style.opacity = 1; clearTimeout(bildir.t); bildir.t = setTimeout(() => b.style.opacity = 0, 3500); }
+function bedel() { return parseFloat(($("#bedel").value || "10").replace(",", ".")) || 10; }
+function kasa() { return parseFloat(($("#kasa").value || "1000").replace(",", ".")) || 1000; }
+
+(function tarihler() {
+  const s = $("#tarih"), b = new Date(), ad = ["Bugün", "Yarın", "2 gün sonra"];
+  for (let i = 0; i < 3; i++) { const d = new Date(b); d.setDate(b.getDate() + i);
+    const iso = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    s.insertAdjacentHTML("beforeend", `<option value="${iso}">${ad[i]} · ${d.toLocaleDateString("tr-TR", {day: "2-digit", month: "2-digit"})}</option>`); }
+  if (b.getHours() >= 21) s.selectedIndex = 1;
+  try { const k = localStorage.getItem("gunluk_bedel"); if (k) $("#bedel").value = k; const ks = localStorage.getItem("gunluk_kasa"); if (ks) $("#kasa").value = ks; } catch (e) {}
+})();
+
+async function yukle(zorla) {
+  try { localStorage.setItem("gunluk_bedel", $("#bedel").value); localStorage.setItem("gunluk_kasa", $("#kasa").value); } catch (e) {}
+  const r = await (await fetch(`/api/gunluk?tarih=${$("#tarih").value}&bedel=${bedel()}&kasa=${kasa()}${zorla ? "&zorla=1" : ""}`)).json();
+  V = r.veri;
+  const bant = $("#bant");
+  if (r.taraniyor) { bant.style.display = ""; bant.innerHTML = "⏳ <b>Robot günün maçlarını tarıyor:</b> her maç için model, piyasa oranları, İY/MS ve sürpriz analizi yapılıyor. İlk tarama 1-3 dakika sürer; sayfa kendiliğinden güncellenecek.";
+    clearTimeout(yukle.t); yukle.t = setTimeout(() => yukle(), 6000); }
+  else bant.style.display = "none";
+  ciz(); kuponlarim();
+}
+
+function ayakSatiri(a) {
+  return `<div class="ayak"><span>${esc(a.mac)} <span class="kucuk">${saat(a.saat)}</span><br><b>${esc(a.baslik)}</b></span>
+    <span style="text-align:right"><span class="o">${a.oran.toFixed(2)}</span><br><span class="kucuk">%${Math.round(a.olasilik * 100)} · ${a.deger >= 0.03 ? "💰 değerli" : a.deger >= -0.03 ? "adil" : "düşük oran"}</span></span></div>`;
+}
+
+function tabloHtml(tablo, onerK, ayaklarId) {
+  return `<table><thead><tr><th>Sistem</th><th class="s">Kolon</th><th class="s">Maliyet</th><th class="s">Kazanç olas.</th><th class="s">Kâr olas.</th><th class="s gizle-m">Ödeme (min–max)</th><th class="s">Beklenen getiri</th><th></th></tr></thead><tbody>
+    ${tablo.map(t => `<tr class="${t.k === onerK ? "oner" : ""}"><td><b>${esc(t.ad)}</b>${t.k === onerK ? ' <span class="chip k">önerilen</span>' : ""}</td>
+      <td class="s">${t.kolon}</td><td class="s">${tl(t.maliyet)}</td><td class="s">${yuzde(t.p_kazanc)}</td><td class="s"><b>${yuzde(t.p_kar)}</b></td>
+      <td class="s gizle-m">${tl(t.min_odeme)} – ${tl(t.max_odeme)}</td>
+      <td class="s" style="color:${t.getiri_orani >= 0 ? "var(--good)" : "var(--bad)"}">${t.getiri_orani >= 0 ? "+" : ""}${yuzde(t.getiri_orani, 1)}</td>
+      <td><button style="padding:3px 8px;font-size:12px" onclick="kaydet('${ayaklarId}', ${t.k})">Kaydet</button></td></tr>`).join("")}</tbody></table>`;
+}
+
+const AYAK_KUME = {};
+function ciz() {
+  if (!V) { $("#icerik").innerHTML = `<div class="kart bos">Bu gün için henüz tarama yok. Robot başlatıldı, birkaç dakika içinde sonuçlar gelecek.</div>`; return; }
+  $("#altBaslik").textContent = `${V.mac_sayisi} maç analiz edildi · son tarama ${new Date(V.zaman * 1000).toLocaleTimeString("tr-TR", {hour: "2-digit", minute: "2-digit"})}`;
+  let h = "";
+  // Sürprizler: dayanak + kanıt durumu; kanıt yoksa bahis seçeneği yok
+  const kanit = V.surpriz_kanit || (V.surprizler[0] || {}).kanit || {kanitlandi: false, karar: "sınanmadı"};
+  h += `<div class="kart" id="surprizKart"><h2>💥 Sürpriz izleme listesi ${kanit.kanitlandi ? "" : `<span class="chip b">deneysel · kanıtlanmadı</span>`}</h2>
+    <p class="aciklama"><b>Dayanak:</b> modelin (iki takımın bu turnuvadaki maç başı gol ortalamaları) favoriye verdiği şans ile piyasanın (bahis oranları) verdiği şans arasındaki fark.
+      Model kadro, sakatlık, rotasyon ve iç lig formunu görmez; piyasa görür. Bu yüzden fark çoğu zaman <b>modelin eksik bilgisidir, gerçek bir sürpriz işareti değildir</b>.
+      Az maç verisi olan takımlar (turnuvada 10 maçtan az) zaten listeye alınmaz.</p>
+    <div class="bilgi" style="margin:0 0 12px"><b>Kanıt durumu:</b> ${esc(kanit.karar || "sınanmadı")}.
+      ${kanit.aday && kanit.aday.n ? `Geçmiş aday maçlarda favori %${Math.round(kanit.aday.fav_gercek * 100)} kazandı (piyasa %${Math.round(kanit.aday.piyasa_ort * 100)} bekliyordu, model %${Math.round(kanit.aday.model_ort * 100)});
+        favoriye karşı çifte şansın getirisi ${kanit.aday.cs_roi != null ? (kanit.aday.cs_roi >= 0 ? "+" : "") + Math.round(kanit.aday.cs_roi * 100) + "%" : "–"} (${kanit.aday.n} maç).` : ""}
+      ${kanit.kanitlandi ? "" : "<br><b>Bu yüzden bu maçlar için bahis önerisi verilmiyor;</b> yalnızca izlemeniz için listeleniyor. Sürpriz sistemi kuponu kurulmuyor."}</div>
+    ${V.surprizler.length ? `<div class="izgara">${V.surprizler.map(s => `<div class="sk ${kanit.kanitlandi && s.seviye === "yüksek" ? "yuksek" : ""}">
+      <h3>${s.logo_ev ? `<img src="${esc(s.logo_ev)}">` : ""}${esc(s.mac)}${s.logo_dep ? `<img src="${esc(s.logo_dep)}">` : ""}</h3>
+      <div class="kucuk">${esc(s.lig)} · ${saat(s.saat)} · model–piyasa farkı ${Math.round(s.fark * 100)} puan</div>
+      <div class="karsi"><span>Favori <b>${esc(s.favori)}</b></span><span>Piyasa <b>${yuzde(s.piyasa_favori)}</b></span><span>Model <b>${yuzde(s.model_favori)}</b></span></div>
+      <ul class="kucuk" style="margin:4px 0 6px 16px;padding:0">${(s.dayanak || []).map(d => `<li>${esc(d)}</li>`).join("")}</ul>
+      ${kanit.kanitlandi ? `<div class="ozet">${s.oneri_cs ? `<span class="chip k">${esc(s.oneri_cs.baslik)} @ ${s.oneri_cs.oran.toFixed(2)} · %${Math.round(s.oneri_cs.olasilik * 100)}</span>` : ""}
+        ${s.oneri_rakip ? `<span class="chip i">${esc(s.oneri_rakip.baslik)} @ ${s.oneri_rakip.oran.toFixed(2)}</span>` : ""}</div>`
+        : `<div class="kucuk">🔍 İzleyin: bahis önerisi yok (yöntem henüz kanıtlanmadı).</div>`}</div>`).join("")}</div>`
+      : `<div class="bos">Bugün listeye alınacak aday yok: ya model ile piyasa hemfikir, ya da takımlar hakkında yeterli maç verisi yok.</div>`}</div>`;
+
+  // Sistem önerileri
+  h += `<div class="kart" id="sistemOneriKart"><h2>🎫 Sistem kuponu önerileri</h2>
+    <p class="aciklama">Profiller: 🛡 Güvenli · ⚖ Dengeli · 💥 Sürpriz · ⏱ İlk yarı · 🔁 İkinci yarı · 🔀 Yarı karma. Geriye dönük sınamada güvenilir çıkmayan yarı pazarları önerilere alınmaz. Her maçtan en fazla bir seçim. "5'in 3'ü" = 5 seçimden herhangi 3'ü tutarsa kazanç var (10 kolon). Yeşil satır: kâr olasılığı en az %30 olanlar içinde beklenen getirisi en iyi seçenek.</p>
+    ${V.oneriler.map(o => { if (o.yok) return `<div class="sk" style="margin-bottom:12px"><h3>${o.ad}</h3><div class="kucuk">${esc(o.mesaj)}</div></div>`;
+      AYAK_KUME[o.kod] = o.ayaklar;
+      return `<div class="sk" style="margin-bottom:14px"><h3>${o.ad}</h3><div class="kucuk" style="margin-bottom:6px">${esc(o.aciklama)}</div>
+        ${o.ayaklar.map(ayakSatiri).join("")}<div style="margin-top:8px">${tabloHtml(o.tablo, o.onerilen_k, o.kod)}</div>
+        ${o.yatirim ? `<div class="bant" style="margin-top:8px">💼 <b>Kasa önerisi:</b> ${o.yatirim.tutar > 0 ? `${tl(o.yatirim.tutar)} (kasanın %${(o.yatirim.kasa_orani * 100).toFixed(1).replace(".", ",")}) · kolon başı ${tl(o.yatirim.kolon_basi)}` : "oynamayın"} <span class="kucuk">${esc(o.yatirim.mesaj || "")}</span></div>` : ""}</div>`; }).join("")}</div>`;
+
+  // Kendi sistemim
+  h += `<div class="kart" id="benimKart"><h2>🧮 Kendi sistem kuponum</h2>
+    <p class="aciklama">Aşağıdaki maç listesinden seçimlere tıklayarak ekleyin (her maçtan bir seçim). Robot tüm sistem seçeneklerini hesaplar.</p>
+    <div id="benim"></div></div>`;
+
+  // Maç listesi
+  SEC = [];
+  h += `<div class="kart" id="gunMaclariKart"><h2>📋 Günün maçları</h2>
+    <p class="aciklama">Olasılıklar model + piyasa oranı harmanıdır. Sarı alt çizgili seçimler piyasaya göre değerli orandır. Bir seçime tıklayınca kendi sistem kuponunuza eklenir.</p>
+    <table><thead><tr><th>Maç</th><th>1 · 0 · 2</th><th class="gizle-m">İY gol</th><th class="gizle-m">İY/MS en olası</th><th class="gizle-m">Ü2.5 · KG</th><th>Seçimler</th></tr></thead><tbody>
+    ${V.maclar.map(m => { const hm = m.harman || {}, o = m.oranlar_1x2 || {};
+      const sec = m.secimler.filter(s => ["1X2", "ÇŞ", "KG"].includes(s.pazar) || (s.pazar === "Alt/Üst" && s.kural.cizgi === 2.5) || (s.pazar === "İY Alt/Üst" && s.kural.cizgi === 0.5));
+      return `<tr><td><div class="mac">${m.logo_ev ? `<img src="${esc(m.logo_ev)}">` : ""}<b>${esc(m.mac)}</b>${m.logo_dep ? `<img src="${esc(m.logo_dep)}">` : ""}</div>
+          <div class="kucuk">${esc(m.lig)} · ${saat(m.saat)}${m.veri_zayif ? " · ⚠ zayıf veri" : ""}${m.en_olasi_skor ? ` · en olası skor ${m.en_olasi_skor[0]}` : ""}</div></td>
+        <td style="white-space:nowrap">${["1", "0", "2"].map(k => `<span class="kucuk">${k}</span> <b>${yuzde(hm[k])}</b>${o[k] ? `<span class="kucuk"> @${o[k]}</span>` : ""}`).join("<br>")}</td>
+        <td class="gizle-m">${yuzde(m.iy_gol)}</td>
+        <td class="gizle-m">${(m.iy_ms_en_olasi || []).map(([k, p]) => `<b>${k}</b> ${yuzde(p)}`).join("<br>")}</td>
+        <td class="gizle-m">Ü ${yuzde(m.ust25)}<br>KG ${yuzde(m.kg)}</td>
+        <td>${sec.map(s => { const id = `${m.fid}|${s.baslik}`; return `<span class="secim ${s.deger >= 0.03 ? "deger" : ""} ${BENIM.some(b => b._id === id) ? "var" : ""}" title="olasılık %${Math.round(s.olasilik * 100)}" onclick="ekle(${SEC.push({...s, fid: m.fid, mac: m.mac, saat: m.saat, _id: id}) - 1})">${esc(s.baslik.replace("Maç Sonucu: ", "MS ").replace("Çifte Şans: ", "ÇŞ ").replace("Karşılıklı Gol: ", "KG ").replace(" Alt/Üst: ", " "))} <b>${s.oran.toFixed(2)}</b></span>`; }).join("")}</td></tr>`; }).join("")}
+    </tbody></table></div>`;
+  h += `<div class="kart" id="kuponlarimKart"><h2>📒 Kaydettiğim sistem kuponları</h2><div id="kuponlarim" class="kucuk">Yükleniyor…</div></div>`;
+  $("#icerik").innerHTML = h;
+  benimCiz();
+}
+
+function ekle(n) {
+  const s = SEC[n];
+  const i = BENIM.findIndex(b => b._id === s._id);
+  if (i >= 0) BENIM.splice(i, 1);
+  else { BENIM = BENIM.filter(b => b.fid !== s.fid); if (BENIM.length >= 12) return bildir("En fazla 12 seçim."); BENIM.push(s); }
+  ciz(); document.getElementById("benimKart").scrollIntoView({behavior: "smooth", block: "start"});
+}
+
+async function benimCiz() {
+  const el = $("#benim"); if (!el) return;
+  if (BENIM.length < 2) { el.innerHTML = `<div class="kucuk">${BENIM.length ? BENIM.map(ayakSatiri).join("") + "<br>" : ""}En az 2 seçim ekleyin.</div>`; return; }
+  AYAK_KUME.benim = BENIM;
+  const r = await (await fetch("/api/sistem/hesapla", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({ayaklar: BENIM, bedel: bedel()})})).json();
+  const uygun = r.tablo.filter(t => t.p_kar >= 0.3 && t.k < BENIM.length);
+  const onerK = (uygun.length ? uygun : r.tablo).reduce((a, b) => (b.getiri_orani > a.getiri_orani ? b : a)).k;
+  el.innerHTML = BENIM.map(ayakSatiri).join("") + `<div style="margin-top:8px">${tabloHtml(r.tablo, onerK, "benim")}</div>
+    <button style="margin-top:8px" onclick="BENIM=[];ciz()">Temizle</button>`;
+}
+
+async function kaydet(kume, k) {
+  const ayaklar = AYAK_KUME[kume];
+  const r = await (await fetch("/api/sistem/kaydet", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({ayaklar, k, bedel: bedel()})})).json();
+  bildir(r.mesaj); kuponlarim();
+}
+
+async function kuponlarim() {
+  const el = $("#kuponlarim"); if (!el) return;
+  const r = await (await fetch("/api/sistem/liste")).json();
+  if (!r.kuponlar.length) { el.innerHTML = "Henüz kaydettiğiniz sistem kuponu yok. Bir tablodaki 'Kaydet' ile ekleyin; maçlar bitince sonuç burada görünür."; return; }
+  el.innerHTML = `<table><thead><tr><th>Kupon</th><th class="s">Tutan</th><th class="s">Maliyet</th><th class="s">Ödeme</th><th>Durum</th></tr></thead><tbody>
+    ${r.kuponlar.map(x => `<tr><td><b>${esc(x.ad)}</b><div class="kucuk">${x.ayaklar.map(a => `${a.durum === "kazandi" ? "✅" : a.durum === "kaybetti" ? "❌" : "⏳"} ${esc(a.mac)}: ${esc(a.baslik)} @${a.oran}`).join("<br>")}</div></td>
+      <td class="s">${x.ozet.tutan}/${x.ozet.n}</td><td class="s">${tl(x.ozet.maliyet)}</td><td class="s">${tl(x.ozet.odeme)}</td>
+      <td>${x.ozet.bitti ? `<span class="chip ${x.ozet.kar > 0 ? "k" : "x"}">${x.ozet.kar > 0 ? "+" : ""}${tl(x.ozet.kar)}</span>` : `<span class="chip i">devam ediyor</span>`}</td></tr>`).join("")}</tbody></table>`;
+}
+
+yukle();
+setInterval(() => { if (!document.hidden) kuponlarim(); }, 120000);
+
+// #bölüm bağlantısı: içerik yüklenince o bölüme kaydır ve kısa süre vurgula (menü alt başlıkları buraya gelir)
+(function hashGit(){
+  const h = decodeURIComponent(location.hash.slice(1)); if (!h) return;
+  let n = 0; const t = setInterval(() => { const el = document.getElementById(h);
+    if (el || ++n > 80){ clearInterval(t); if (el){ el.scrollIntoView({behavior: "smooth", block: "start"});
+      el.style.transition = "box-shadow .4s"; el.style.boxShadow = "0 0 0 3px #ffd54a"; setTimeout(() => el.style.boxShadow = "", 2600); } } }, 250);
+})();
+</script>
+</body>
+</html>

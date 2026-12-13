@@ -1,0 +1,110 @@
+# Sürüm Notları
+
+## 2026.12.12-48
+- Düzeltme: "Önümüzdeki 15 dakikada gol" ve "İlk yarıda gol" sinyallerinde iki takımın payı eşitken ev sahibi "daha olası atan" yazılıyordu (Paderborn 0-4, xG 0.2–1.97 örneği). Artık fark %10'dan küçükse "iki taraf yakın" ve iki pay birlikte; değilse favori payıyla gösterilir.
+- Canlı model: maç içi tempo (xG/şut) ağırlığı dk/(dk+40) oldu (60. dk'da %37 → %60, en fazla %70). Sahada açıkça ezilen maç öncesi favori artık "daha olası atan" çıkmaz.
+
+## 2026.12.12-47
+- 🛡 Günün en sağlam seçimleri (Günün Maçları sayfasının en üstünde; menüde Analizler ve Kuponlar altında): farklı liglerden en fazla 10 seçim, oran ≥ 1,10 ve piyasaya demirli olasılık ≥ %75, kontrol listesiyle çelişen elenir. Toplu kupon olasılığı, "en fazla bir maç yatar" olasılığı, beklenen getiri ve iki ayrı kupon seçeneği gösterilir; tek tıkla Kuponlarım'a kaydedilir. Seçimler deftere ("🛡 Günün en sağlam seçimleri") yazılır, isabeti Karne'de ölçülür.
+
+## 2026.12.12-46
+- ✅ Maç öncesi kontrol listesi (`on_kontrol.py`), kullanıcının öncelik sırasıyla: 1) önceki maç istatistikleri (xG, şut, topla oynama, korner, kart; şanslı/şanssız sonuç işareti), 2) sakat/cezalı/şüpheli + ilk 11 teyidi, 3) saha zemini (doğal/suni çim) ve maç saatindeki hava (Open-Meteo: sıcaklık, yağış, rüzgâr), 4) iç/dış saha gol istatistikleri ve bu sahalara göre beklenen gol, 5) hakem (kart, penaltı, ev/beraberlik/deplasman yüzdeleri).
+- Bahis kapısı: kontrol listesiyle çelişen seçimler (ör. yağış/rüzgâr/düşük gol ortalamasında Üst; kart göstermeyen hakemde kart Üst) maç öncesi kararda ve istatistikçide elenir ve gerekçesiyle gösterilir. İlk 11 açıklanmadan ya da madde 2/4 eksikken karar en fazla "izle".
+- Önerilen tutar: çeyrek Kelly, kasanın en fazla %2'si; maç öncesi kararda gösterilir.
+- Hakem verisine ev/beraberlik/deplasman yüzdeleri ve penaltı oranı eklendi. Şampiyonlar Ligi maç dosyalarına kontrol listesi eklendi (ajanlar bununla çalışır).
+- CALISMA_DISIPLINI.md ("0. Analiz öncelikleri") ve KUPON_KURALLARI.md (madde 10) güncellendi.
+
+## 2026.12.10-45
+- Menü alt başlıkları tamamlandı: her alt başlık ilgili sayfanın doğru bölümüne gider ve bölüm kısa süre vurgulanır (Günün maçları, Sürpriz izleme listesi, Sistem kuponu önerileri, Kendi sistem kuponum, Toto önerilen kupon / banko-riskli / hafta denetimi / geçmiş haftalar, Karne tahmin defteri / kalibrasyon / sinyal kayıtları / sistem kuponları / sınama). "Canlı İY / 2Y kuponu" kupon panelini açıp yarı kuponu düğmelerini gösterir.
+- Seçim yapılınca açılır menü kapanır (fare üstünde kalsa da listeyi örtmez).
+- Bülten başlığı: tarih, maç/lig sayısı, Bugün / Yarın düğmeleri. Bültende ligler önem sırasına göre (Süper Lig, 1. Lig, Avrupa kupaları, büyük ligler…).
+
+## 2026.12.10-44
+- Düzeltme: yeni üst menü kupon panelinin ve sohbetin üstünde kalıp ✕ düğmesini örtüyordu; paneller artık menünün üstünde açılıyor. Esc tuşu paneli kapatır, 🎫 düğmesi aç/kapa çalışır.
+
+## 2026.12.10-43
+- 🧭 Ana sayfa üst menüsü yeniden düzenlendi: lacivert menü çubuğu (Bülten · Canlı Sonuçlar · Analizler · Şampiyonlar Ligi [YENİ] · Kuponlar · Spor Toto · Karne) ve açılır alt başlıklar; ayarlar (yenileme, bildirim, ses, telefon, API) ⚙ menüsünde; tarih · lig · arama · yenile ayrı açık renkli filtre çubuğunda. Telefonda menü yana kayar, alt başlıklar dokununca açılır.
+
+## 2026.12.10-42
+- Toto arşivi: yeni program yüklenince önceki hafta maç maç (kapanış olasılığı, oynanan kupon, robot önerisi) arşivlenir; o an sonucu belli olmayan maçlar sonradan kendiliğinden işlenir, haftanın değerlendirmesi ve denetimi yenilenir.
+
+## 2026.12.10-41
+- 🎯 Spor Toto tutarlılık düzeltmeleri:
+  - Kapanış dondurma: kupon kapanınca o anki olasılıklar ve robotun önerisi saklanır; denetim bunlara göre yapılır (sonradan değişmez).
+  - 🔎 Hafta denetimi kartı: oynanan kupon, robotun kapanış önerisi ve tek tahmin (favori) için tutan ↔ beklenen; beraberlik sayısı ↔ beklenen; maç maç tablo; "ikramiyeye ulaşılabilir mi" uyarısı. Geçmiş haftalar tablosuna beklenen ve beraberlik sütunları.
+  - ⚠️ Kupon tazelik uyarısı: oynanan kupon kaydedildikten sonra bir seçimin tutma olasılığı 8 puandan fazla düştüyse kapanıştan önce uyarır.
+  - Canlı oran artık maç önü piyasa olasılığının üstüne yazılmıyor (canli_piyasa_p ayrı).
+  - Toto olasılığında piyasa ağırlığı %80 → %90 (model piyasadan isabetli değil).
+- Kuponlarım sekmesi son 10 yerine son 200 kuponu gösterir.
+
+## 2026.12.10-40
+- ⭐ Maç takibi: her maç satırının solunda yıldız. Yıldızlanan maçlar listenin en üstünde "⭐ Takip ettiklerim" grubunda (lig adıyla) görünür; biten maçlar bölümünde de en üstte. Seçim tarayıcıda saklanır, maçtan 3 gün sonra kendiliğinden düşer.
+
+## 2026.12.10-39
+- 🎫 Kupon paneli iki sekmeye ayrıldı: "Kupon oluştur" ve "📒 Kuponlarım". Kuponlarım'da Bekleyen / Tutan / Tutmayan / Tümü filtreleri (sayılarıyla), güne göre gruplu liste ve özet: tutma oranı, beklenen (kuponların olasılığı), birim net kâr/zarar. Bekleyen kupon sayısı sekmede rozet olarak görünür.
+
+## 2026.12.10-38
+- 📈 İstatistikçi ajanı (`istatistik.py`): her takımın son 10 maçı (tüm turnuvalar) için form serisi, gol atar/yer, 2.5 Üst, KG, gol yemedi/atamadı, ilk yarı golü, korner kullanır/verir, kart, şut. İç/dış saha ayrımı, yeni maçlar daha ağır; korner ve kart negatif binom; kart beklentisine hakem ortalaması katılır; oran varsa piyasa %60 + istatistik %40.
+- Maç detayında "📈 İstatistikçi" kartı (Tümü, Sinyaller, Alt/Üst·Gol, Korner/Kart sekmelerinde).
+- Takip: her maç için gol, korner ve kart başına en güçlü tek tahmin deftere yazılır (ist_gol / ist_korner / ist_kart); korner ve kart maç bitince istatistikle sonuçlanır. Sunucu 3 saatte bir (09-23) önemli liglerde önümüzdeki 14 saatin maçlarını kendiliğinden analiz eder (kota 2500'ün altındaysa durur).
+- Bitmiş maç detayları `veri/mac_detay/` altında saklanır (API kotası korunur).
+- Defter ROI'si yalnız oranı bilinen kayıtlarla hesaplanır; 3 günde istatistiği gelmeyen kayıt "iade" sayılır.
+
+## 2026.12.09-37
+- 📒 Tahmin defteri (`yayin.py`, Karne sayfasında): gösterilen her tahmin (yorumcunun İY/MS bahsi, daha sağlamı, maç öncesi kararı, ŞL masası seçimleri) maç başlamadan kaydedilir, maç bitince kendiliğinden sonuçlanır; isabet, beklenen isabet, birim kâr ve ROI. Kayıt silinmez, başlamış maçın tahmini değiştirilemez.
+- ŞL masası tahmin dosyasındaki seçimler `kural` taşırsa deftere girer.
+- `test_yayin.py` eklendi; duman testi gerçek deftere yazmaz.
+
+## 2026.12.09-36
+- 🎙 Yorumcunun bahsi (İY/MS): başlamamış her maçta liste satırında, maç öncesi yorum kartında ve Şampiyonlar Ligi sayfasında.
+  Piyasaya demirli en olası İY/MS (9 seçenek marjı çıkarılmış %80 + model %20), olasılığı, "kaç maçta 1 tutar" ve güven etiketi (≥%40 görece sağlam, %30–40 orta, altı düşük).
+- 🛡 Daha sağlamı: aynı maç sonucuna giden iki İY/MS (ör. 1/1 + 0/1) iki ayrı bahis, tutar oranlara göre bölünür; tutma olasılığı ve birlikte oran gösterilir.
+- İY/MS sınamada güvenilir çıkmadıysa kartta "küçük tutar" uyarısı yazılır.
+
+## 2026.12.09-35
+- 🗒 Maç öncesi yorum: canlıdaki Gidişat yorumunun maç öncesi karşılığı. Maç detayında (başlamamış maçlar) ve "Analiste sor" sohbetinde.
+  Bölümler: tablo/motivasyon, son 6 maç formu (İY önde/geride eğilimi), eksikler ve ilk 11, aralarındaki maçlar, piyasa ne diyor, ilk yarı/ikinci yarı, 🎯 karar (oyna / küçük tutar-izle / pas).
+- Karar piyasaya demirli olasılıkla verilir (oran %80 + model %20); sınamada güvenilir çıkmayan yarı pazarları önerilmez; değer +%3 altındaysa "pas".
+- İlk 11 açıklanınca yorum kendini tazeler (10 dk önbellek); şüpheli oyuncuların ilk 11'de olup olmadığı yazılır.
+- `kontrol.py`'ye maç öncesi yorum duman testi eklendi.
+
+## 2026.12.09-34
+- 🏆 Şampiyonlar Ligi özel alanı: maç dosyası (oranlar, eksikler, API tahmini, ilk 11, son maçlar, puan durumu) + ajanlı tahmin masası (araştırmacı, nicel analist, bağımsız denetçi); yalnız denetimden geçen gerekçeli seçimler yayınlanır.
+
+## 2026.12.09-33
+- Sınamada geleceğe bakma yanlılığı giderildi: takım istatistikleri her maç için maçtan bir gün öncesine kesiliyor.
+  (İlk sürpriz sınaması +%41 getiri gösterdi; bu, istatistiklerin sınanan maçı ve sonrasını içermesinden kaynaklanan sahte bir sonuçtu.)
+- Sızıntılı eski sınama sonuçları hiçbir karar için kullanılmaz.
+
+## 2026.12.09-32
+- Sürpriz önerisi denetlendi: dayanağı (model–piyasa farkı) zayıf bulundu. Model az maçta tahmini ortalamaya çektiği için güçlü favorilerde sahte "sürpriz" üretiyordu.
+- Düzeltme: turnuvada 10 maçtan az verisi olan takımlar aday yapılmaz; sürpriz yöntemi geriye dönük sınanır (7 gün); kanıtlanmadıkça bahis seçeneği gösterilmez, sürpriz sistemi kurulmaz; kartta dayanak açıkça yazılır.
+
+## 2026.12.09-31
+- İlk yarı / ikinci yarı pazarları: İY 1X2, İY Alt/Üst, İY KG, 2Y 1X2, 2Y Alt/Üst, 2Y KG, İY/MS, Golcü Yarı, İki Yarıda Gol (model + oran tanıma + karne sonuçlandırma).
+- Kupon motoru: ⏱ İlk yarı, 🔁 İkinci yarı, 🔀 Yarı karma profilleri; canlı yarı kuponu; en iyi sistem seçimi ve kasa önerisi.
+- Bahis adları API-Football'un gerçek /odds/bets ve /odds/live/bets listeleriyle doğrulandı (kalıcı test).
+- Canlı yarı kuponu (kupon panelinde), maç detayında "İY · 2Y" sekmesi, günlük sayfada kasa önerisi, karnede sınama raporu.
+- Sınamada güvenilir çıkmayan yarı pazarları otomatik olarak önerilerden çıkarılır.
+- Çalışma disiplini: `kontrol.py` yayın öncesi kontrol, `sinama.py` geriye dönük sınama, yedekli yayın, kupon kuralları.
+
+## 2026.12.09-30
+- Biten maçlar ana sayfada "son 30 saat" bölümünde kalıyor; gerçekleşen sonuç işaretli.
+
+## 2026.12.09-29
+- Ana sayfada tüm canlı maçlar için küçük bildirimler: gol, VAR iptali, başladı, devre, bitti; bildirim ayarı.
+
+## 2026.12.09-28
+- Skor kartı kalıcılık koruması; canlı saha animasyonu (baskı yönü, son olay, saniye saniye ilerleyen dakika).
+
+## 2026.12.09-27
+- Yeni tasarım: lig gruplu canlı liste (1·0·2 / Gol / Alt / Üst / Sinyal), sekmeli maç detayı, sohbet çekmecesi; İş Bankası lacivert teması.
+
+## 2026.12.08-26
+- İY/MS, 2. yarı sonucu; sürpriz maç tarayıcısı; sistem kuponları (N'nin k'sı); günün maçları sayfası.
+
+## 2026.12.08-25
+- İlk yarı paneli: gol olur mu, kim atar, ilk golü kim atar, ilk yarı golcüleri.
+
+## 2026.12.06-23
+- Spor Toto robotu: resmi programı otomatik çekme, bütçeye göre optimum tek/çift/üçlü, canlı takip.

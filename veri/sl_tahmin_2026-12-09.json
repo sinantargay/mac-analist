@@ -1,0 +1,219 @@
+{
+ "zaman": "2026-12-09T19:55:00+03:00",
+ "yontem": "3 ajan: (1) haber/kadro araştırması (kaynaklı), (2) nicel analist – marjı çıkarılmış piyasa olasılığı ± gerekçeli en fazla 6 puan, (3) bağımsız denetçi (şeytanın avukatı) – her gerekçeyi haber ve ham veriyle çapraz kontrol etti. Sonra kilit istatistik UEFA kaynağından doğrulandı. Denetçi 9 önerinin 9'unu reddetti: eksik oyuncuların hepsi önceden duyurulmuş, yani orana yansımış; 6 maçlık eğilimler gürültü. Bizim modelimiz yarı pazarlarında piyasadan isabetli değil (160 maçlık sızıntısız sınama). Bu yüzden yalnız iki zayıf seçim kaldı; 'oynamamak' da meşru bir karar.",
+ "en_saglam": {
+  "mac": "Lens – Bodø/Glimt",
+  "saat": "23:00",
+  "baslik": "Lens İY önde DEĞİL → İY X @2.67 + İY 2 @3.12 (tutarı 1/oran oranında böl, efektif ~1.44)",
+  "oran": 1.44,
+  "p_piyasa": 0.674,
+  "p_bizim": 0.72,
+  "deger": 0.04,
+  "gerekce": [
+   "Doğrulandı (UEFA): Lens Şampiyonlar Ligi ana tablosunda oynadığı 23 maçta ilk yarıyı yalnız 1 kez önde kapattı; aynı kapsamda son 14 maçın 13'ünde ilk golü yedi.",
+   "Ham veri tutarlı: Lens son 6 maçta İY'yi hiç önde kapatmadı (4'ünde geride).",
+   "Lens bu sezon 3. teknik direktöründe, ŞL'de 4 maçtır kaybediyor, santrfor Edouard yok.",
+   "KARŞI: Bodø ŞL'de son 8 deplasmanının hepsinde ≥3 gol çıktı, son 3 deplasmanda 14 gol yedi → erken Lens golü bahsi bitirir. 23 maçlık istatistik birkaç sezona yayılmış, kısmen eski kadrolar.",
+   "Denetçi: p≈0.73; ben Bodø deplasman zaafı nedeniyle 0.72'ye çektim → beklenen getiri ≈+%4, gürültü sınırında."
+  ],
+  "tutar": "kasanın en fazla %0.5'i"
+ },
+ "surpriz": {
+  "mac": "Slovan Bratislava – Shakhtar",
+  "saat": "20:45",
+  "baslik": "İlk Yarı Sonucu: 2 (Shakhtar İY önde)",
+  "oran": 2.22,
+  "p_piyasa": 0.436,
+  "p_bizim": 0.46,
+  "deger": 0.02,
+  "gerekce": [
+   "UEFA: Slovan ŞL ana tablosundaki 13 maçın 12'sinde İY'yi geride kapattı; bu sezon 5/5 yenilgi, 0 puan, golcü Sporar yok.",
+   "KARŞI: Shakhtar son 6 maçında ilk yarılarda toplam yalnız 1 gol attı (5 maçta İY 0-0); örneğin çoğu Slovan'a karşı daha güçlü rakipler.",
+   "Beklenen getiri ≈+%2 — gürültü düzeyi; sembolik tutar ya da pas."
+  ],
+  "tutar": "sembolik (kasanın %0.25'i) ya da pas"
+ },
+ "maclar": [
+  {
+   "fid": 1635637,
+   "karar": "oynama",
+   "ozet": "Piyasanın fiyatlamadığı somut bir bilgi bulunamadı; bütün adaylar denetimde reddedildi.",
+   "secimler": [],
+   "reddedilen": [
+    {
+     "baslik": "İlk Yarı 1.5 Alt/Üst – Alt @1.71",
+     "neden": "Eksikler (Kean, J. Rodriguez, Lo Celso) API listesinde ve 8 Aralık önizlemelerinde var, yani fiyatlı; haber dosyası Lo Celso'yu 'kilit' değil 'rotasyon' sayıyor; Como ŞL'de 5 maçta 20 gol attı (Lens'e 9-1), bu 'Como kısır' örneğiyle çelişiyor; Betis'in son maçı 5-6 (İY 3 gol). Geriye 6 maçlık örnek kalıyor, değer ≈0."
+    },
+    {
+     "baslik": "İlk Yarı Karşılıklı Gol – Yok @1.33",
+     "neden": "Denetçi: değer ≈0/negatif, gerekçe fiyatlı bilgiye dayanıyor."
+    }
+   ],
+   "p_makul": 0.58
+  },
+  {
+   "fid": 1635732,
+   "karar": "izle",
+   "ozet": "'En sağlam' adayı İY 1.5 Alt reddedildi (Slovan ilk yarılarda sürekli gol yiyor). Shakhtar İY 2 yalnız sembolik.",
+   "secimler": [
+    {
+     "baslik": "İlk Yarı Sonucu: 2 (Shakhtar İY önde)",
+     "oran": 2.22,
+     "p_piyasa": 0.436,
+     "p_bizim": 0.46,
+     "deger": 0.02,
+     "guven": "dusuk",
+     "gerekce": [
+      "UEFA: Slovan ŞL ana tablosundaki 13 maçın 12'sinde İY'yi geride kapattı; bu sezon 5/5 yenilgi, 0 puan, golcü Sporar yok.",
+      "KARŞI: Shakhtar son 6 maçında ilk yarılarda toplam yalnız 1 gol attı (5 maçta İY 0-0); örneğin çoğu Slovan'a karşı daha güçlü rakipler.",
+      "Beklenen getiri ≈+%2 — gürültü düzeyi; sembolik tutar ya da pas."
+     ],
+     "kaynaklar": [
+      "haber dosyası (UEFA önizlemesi)",
+      "API-Football son 6 maç"
+     ],
+     "denetim": "zayıf – sembolik"
+    }
+   ],
+   "reddedilen": [
+    {
+     "baslik": "İlk Yarı 1.5 Alt/Üst – Alt @1.53",
+     "neden": "Shakhtar eksikleri (Pedrinho, Kaua Elias, Eguinaldo) API'de ve 8 Aralık haberinde var, yani fiyatlı. Haber dosyasına göre Slovan ŞL'deki 13 maçın 12'sinde ilk yarıyı geride kapattı ve bu maçlarda maç başı 4.15 gol çıktı; bu sezon ŞL'de 5 maçta 19 gol yedi. Bu bilgi İY Alt'ı zayıflatıyor, İY 0.5 Alt'ı ise doğrudan çürütüyor (Slovan 13 maçın 12'sinde ilk yarıda gol yedi). Basit Poisson (İY ~1.3 gol) piyasanın %65'ini doğruluyor."
+    },
+    {
+     "baslik": "İlk Yarı 0.5 Alt/Üst – Alt @3.25",
+     "neden": "Denetçi: değer ≈0/negatif, gerekçe fiyatlı bilgiye dayanıyor."
+    }
+   ],
+   "p_makul": 0.64
+  },
+  {
+   "fid": 1635610,
+   "karar": "izle",
+   "ozet": "KOŞULLU: Mbappé ilk 11'de yoksa İY 1.5 Alt (≥1.58) küçük tutarla yeniden değerlendirilebilir (p≈0.65). Kadro ~22:00'de açıklanır; açıklanmadan oynama.",
+   "secimler": [],
+   "reddedilen": [
+    {
+     "baslik": "İlk Yarı 1.5 Alt/Üst – Alt @1.58",
+     "neden": "İY rakamları ham veriyle doğru (Real 6 maçın 5'inde İY'de gol atamadı) ama örnek 6 maç. Saka ve Zubimendi 6 Aralık'tan beri biliniyor, fiyatlı. Nicel analist haber dosyasındaki asıl belirsizliği görmemiş: Mbappe ve Konate şüpheli (7 Aralık). Bu belirsizlik kadrolar açıklanınca çözülecek, şimdi avantaj değil."
+    },
+    {
+     "baslik": "En Çok Gol Olacak Yarı – 2Y @2.08",
+     "neden": "Denetçi: değer ≈0/negatif, gerekçe fiyatlı bilgiye dayanıyor."
+    }
+   ],
+   "p_makul": 0.635
+  },
+  {
+   "fid": 1635650,
+   "karar": "oynama",
+   "ozet": "Piyasanın fiyatlamadığı somut bir bilgi bulunamadı; bütün adaylar denetimde reddedildi.",
+   "secimler": [],
+   "reddedilen": [
+    {
+     "baslik": "2. Yarı Karşılıklı Gol – Var @2.5",
+     "neden": "Gerekçenin ana dayanağı Anton'un 'kesin yok' olması, ama haber dosyası Anton'un hastalıktan döndüğünü yazıyor; Svensson da 'şüpheli'. Haber kaynağı tarihsiz (bulinews, doğrulanamadı). Analistin kendi örneği (2Y KG %25, piyasa %39) öneriye karşı çıkıyor; kendi notu da 'güçlü öneri yok' diyor."
+    },
+    {
+     "baslik": "İlk Yarı 1.5 Alt/Üst – Üst @2.23",
+     "neden": "Denetçi: değer ≈0/negatif, gerekçe fiyatlı bilgiye dayanıyor."
+    }
+   ],
+   "p_makul": 0.39
+  },
+  {
+   "fid": 1635676,
+   "karar": "oynama",
+   "ozet": "Piyasanın fiyatlamadığı somut bir bilgi bulunamadı; bütün adaylar denetimde reddedildi.",
+   "secimler": [],
+   "reddedilen": [
+    {
+     "baslik": "En Çok Gol Olacak Yarı – 2Y @2.0",
+     "neden": "Fener 6 maçın 6'sında 2Y daha gollü, ham veriyle doğru, ama 6 maç gürültü; Lask aksi yönde (İY ort 1.83, 2/6). Oosterwolde 'kesin yok' denmiş, oysa haber dosyası (1 Aralık) 'döndü, oynaması bekleniyor' diyor; API ise Missing diyor, çelişki var. Piyasanın %46.9'u 2Y'nin doğal taban oranına zaten yakın."
+    }
+   ],
+   "p_makul": 0.48
+  },
+  {
+   "fid": 1635680,
+   "karar": "izle",
+   "ozet": "Tek savunulabilir seçim: Lens ilk yarıyı önde bitirmez. Küçük tutar.",
+   "secimler": [
+    {
+     "baslik": "Lens İY önde DEĞİL → İY X @2.67 + İY 2 @3.12 (tutarı 1/oran oranında böl, efektif ~1.44)",
+     "oran": 1.44,
+     "p_piyasa": 0.674,
+     "p_bizim": 0.72,
+     "deger": 0.04,
+     "guven": "dusuk",
+     "gerekce": [
+      "Doğrulandı (UEFA): Lens Şampiyonlar Ligi ana tablosunda oynadığı 23 maçta ilk yarıyı yalnız 1 kez önde kapattı; aynı kapsamda son 14 maçın 13'ünde ilk golü yedi.",
+      "Ham veri tutarlı: Lens son 6 maçta İY'yi hiç önde kapatmadı (4'ünde geride).",
+      "Lens bu sezon 3. teknik direktöründe, ŞL'de 4 maçtır kaybediyor, santrfor Edouard yok.",
+      "KARŞI: Bodø ŞL'de son 8 deplasmanının hepsinde ≥3 gol çıktı, son 3 deplasmanda 14 gol yedi → erken Lens golü bahsi bitirir. 23 maçlık istatistik birkaç sezona yayılmış, kısmen eski kadrolar.",
+      "Denetçi: p≈0.73; ben Bodø deplasman zaafı nedeniyle 0.72'ye çektim → beklenen getiri ≈+%4, gürültü sınırında."
+     ],
+     "kaynaklar": [
+      "UEFA maç öncesi 'faits et stats' sayfası (fr.uefa.com, 9 Ara 2026)",
+      "API-Football son 6 maç İY skorları"
+     ],
+     "denetim": "zayıf – yalnız küçük tutar"
+    }
+   ],
+   "reddedilen": [
+    {
+     "baslik": "İlk Yarı Sonucu – 2 @3.12",
+     "neden": "Lens'in İY zaafı doğru (ham veride 0/6 önde, 4/6 geride; haberde 23 maçta 1 kez İY önde, 14 maçın 13'ünde ilk golü yedi). Ama haber dosyası Bodo'nun deplasman çöküşünü de veriyor: son 3 ŞL deplasmanını kaybetti ve 14 gol yedi, son 8 Avrupa deplasmanında hep 3+ gol yedi, 7 puanının tamamı iç sahadan. Nicel analist Mikkelsen'in de eksik olduğunu kaçırmış. Bodo'nun önde olacağına dair net bir kenar yok; Lens'in önde OLMAYACAĞINA dair var."
+    },
+    {
+     "baslik": "İlk Yarı 0.5 Alt/Üst – Üst @1.26",
+     "neden": "Denetçi: değer ≈0/negatif, gerekçe fiyatlı bilgiye dayanıyor."
+    }
+   ],
+   "p_makul": 0.32
+  },
+  {
+   "fid": 1635687,
+   "karar": "oynama",
+   "ozet": "Piyasanın fiyatlamadığı somut bir bilgi bulunamadı; bütün adaylar denetimde reddedildi.",
+   "secimler": [],
+   "reddedilen": [
+    {
+     "baslik": "İlk Yarı 1.5 Alt/Üst – Alt @1.7",
+     "neden": "Analistin kendi örneği nötr (%58 ve piyasa %57.7). Tüm sapma 7 Aralık'ta yayımlanmış ve fiyatlı sakatlıklardan geliyor. Haber dosyasına göre Liverpool ŞL'de 5 maçta kulüp rekoru olan 17 golü attı, Porto ise formda (Napoli'ye 4-1). Gakpo'yu 'şüpheli' saymış, haber 'sakat' diyor; bu küçük bir fark."
+    },
+    {
+     "baslik": "İlk Yarı Sonucu – X @2.72",
+     "neden": "Denetçi: değer ≈0/negatif, gerekçe fiyatlı bilgiye dayanıyor."
+    }
+   ],
+   "p_makul": 0.58
+  },
+  {
+   "fid": 1635706,
+   "karar": "oynama",
+   "ozet": "Piyasanın fiyatlamadığı somut bir bilgi bulunamadı; bütün adaylar denetimde reddedildi.",
+   "secimler": [],
+   "reddedilen": [
+    {
+     "baslik": "İlk Yarı 1.5 Alt/Üst – Üst @2.18",
+     "neden": "İY örnekleri ham veriyle doğru (Atletico 5/6 İY ≥2) ama örnek 6 maç; savunma eksikleri (Schouten, Nagalo, Romero) ve Atletico'nun 6 gol yemesi (6 Aralık) kamuya açık, 2.5 Üst %65 ile zaten fiyatlı. Hücum eksikleri (Sorloth, Lookman, Plea, Mijnans) bunu dengeliyor. Değer ≈0."
+    }
+   ],
+   "p_makul": 0.46
+  },
+  {
+   "fid": 1635740,
+   "karar": "oynama",
+   "ozet": "Piyasanın fiyatlamadığı somut bir bilgi bulunamadı; bütün adaylar denetimde reddedildi.",
+   "secimler": [],
+   "reddedilen": [
+    {
+     "baslik": "İlk Yarı Sonucu – 1 @2.55",
+     "neden": "Değer zaten +1.7% ve gürültü içinde. 'Lille ŞL deplasmanlarında hiç gol atamadı' bilgisi yalnız 2 maça dayanıyor (Arsenal 0-3, Bodo 0-0). 'Stuttgart son 14 ŞL iç saha maçında gol yedi' bilgisi aynı kaynağın Slovan 3-0 sonucuyla çelişiyor. Stuttgart'ta 8 savunmacı eksik ve kendi İY önde oranı 1/6."
+    }
+   ],
+   "p_makul": 0.37
+  }
+ ]
+}

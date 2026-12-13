@@ -1,0 +1,439 @@
+{
+ "zaman": 1796770847.932082,
+ "mac_sayisi": 160,
+ "pazarlar": [
+  {
+   "pazar": "İY Alt/Üst 0.5 Üst",
+   "n": 160,
+   "gerceklesme": 0.744,
+   "ort_tahmin": 0.673,
+   "brier": 0.1935,
+   "temel_brier": 0.1906,
+   "beceri": -0.015,
+   "piyasa_n": 160,
+   "piyasa_brier": 0.1843,
+   "model_brier_ayni": 0.1935,
+   "kovalar": [
+    {
+     "aralik": "%55–70",
+     "n": 110,
+     "tahmin": 0.65,
+     "gercek": 0.727
+    },
+    {
+     "aralik": "%70–100",
+     "n": 49,
+     "tahmin": 0.727,
+     "gercek": 0.776
+    }
+   ],
+   "karar": "temelden iyi değil: kuponda düşük ağırlık"
+  },
+  {
+   "pazar": "İY Alt/Üst 1.5 Üst",
+   "n": 160,
+   "gerceklesme": 0.375,
+   "ort_tahmin": 0.328,
+   "brier": 0.2386,
+   "temel_brier": 0.2344,
+   "beceri": -0.018,
+   "piyasa_n": 160,
+   "piyasa_brier": 0.229,
+   "model_brier_ayni": 0.2386,
+   "kovalar": [
+    {
+     "aralik": "%0–30",
+     "n": 48,
+     "tahmin": 0.266,
+     "gercek": 0.417
+    },
+    {
+     "aralik": "%30–45",
+     "n": 108,
+     "tahmin": 0.35,
+     "gercek": 0.361
+    },
+    {
+     "aralik": "%45–55",
+     "n": 4,
+     "tahmin": 0.478,
+     "gercek": 0.25
+    }
+   ],
+   "karar": "temelden iyi değil: kuponda düşük ağırlık"
+  },
+  {
+   "pazar": "İY 1X2 1",
+   "n": 160,
+   "gerceklesme": 0.362,
+   "ort_tahmin": 0.322,
+   "brier": 0.233,
+   "temel_brier": 0.2311,
+   "beceri": -0.008,
+   "piyasa_n": 160,
+   "piyasa_brier": 0.2366,
+   "model_brier_ayni": 0.233,
+   "kovalar": [
+    {
+     "aralik": "%0–30",
+     "n": 66,
+     "tahmin": 0.265,
+     "gercek": 0.333
+    },
+    {
+     "aralik": "%30–45",
+     "n": 89,
+     "tahmin": 0.356,
+     "gercek": 0.382
+    },
+    {
+     "aralik": "%45–55",
+     "n": 5,
+     "tahmin": 0.474,
+     "gercek": 0.4
+    }
+   ],
+   "karar": "temelden iyi değil: kuponda düşük ağırlık"
+  },
+  {
+   "pazar": "İY 1X2 X",
+   "n": 160,
+   "gerceklesme": 0.362,
+   "ort_tahmin": 0.444,
+   "brier": 0.2354,
+   "temel_brier": 0.2311,
+   "beceri": -0.019,
+   "piyasa_n": 160,
+   "piyasa_brier": 0.2269,
+   "model_brier_ayni": 0.2354,
+   "kovalar": [
+    {
+     "aralik": "%30–45",
+     "n": 90,
+     "tahmin": 0.42,
+     "gercek": 0.311
+    },
+    {
+     "aralik": "%45–55",
+     "n": 69,
+     "tahmin": 0.473,
+     "gercek": 0.435
+    }
+   ],
+   "karar": "temelden iyi değil: kuponda düşük ağırlık"
+  },
+  {
+   "pazar": "İY 1X2 2",
+   "n": 160,
+   "gerceklesme": 0.275,
+   "ort_tahmin": 0.234,
+   "brier": 0.1994,
+   "temel_brier": 0.1994,
+   "beceri": -0.0,
+   "piyasa_n": 160,
+   "piyasa_brier": 0.1932,
+   "model_brier_ayni": 0.1994,
+   "kovalar": [
+    {
+     "aralik": "%0–30",
+     "n": 143,
+     "tahmin": 0.222,
+     "gercek": 0.252
+    },
+    {
+     "aralik": "%30–45",
+     "n": 16,
+     "tahmin": 0.331,
+     "gercek": 0.5
+    }
+   ],
+   "karar": "temelden iyi değil: kuponda düşük ağırlık"
+  },
+  {
+   "pazar": "İY KG Var",
+   "n": 160,
+   "gerceklesme": 0.212,
+   "ort_tahmin": 0.193,
+   "brier": 0.1694,
+   "temel_brier": 0.1673,
+   "beceri": -0.013,
+   "piyasa_n": 160,
+   "piyasa_brier": 0.168,
+   "model_brier_ayni": 0.1694,
+   "kovalar": [
+    {
+     "aralik": "%0–30",
+     "n": 159,
+     "tahmin": 0.193,
+     "gercek": 0.214
+    }
+   ],
+   "karar": "temelden iyi değil: kuponda düşük ağırlık"
+  },
+  {
+   "pazar": "2Y Alt/Üst 0.5 Üst",
+   "n": 160,
+   "gerceklesme": 0.787,
+   "ort_tahmin": 0.806,
+   "brier": 0.1651,
+   "temel_brier": 0.1673,
+   "beceri": 0.014,
+   "piyasa_n": 160,
+   "piyasa_brier": 0.1641,
+   "model_brier_ayni": 0.1651,
+   "kovalar": [
+    {
+     "aralik": "%70–100",
+     "n": 159,
+     "tahmin": 0.807,
+     "gercek": 0.792
+    }
+   ],
+   "karar": "güvenilir"
+  },
+  {
+   "pazar": "2Y Alt/Üst 1.5 Üst",
+   "n": 160,
+   "gerceklesme": 0.544,
+   "ort_tahmin": 0.493,
+   "brier": 0.2542,
+   "temel_brier": 0.2481,
+   "beceri": -0.025,
+   "piyasa_n": 160,
+   "piyasa_brier": 0.2486,
+   "model_brier_ayni": 0.2542,
+   "kovalar": [
+    {
+     "aralik": "%30–45",
+     "n": 41,
+     "tahmin": 0.412,
+     "gercek": 0.512
+    },
+    {
+     "aralik": "%45–55",
+     "n": 83,
+     "tahmin": 0.495,
+     "gercek": 0.518
+    },
+    {
+     "aralik": "%55–70",
+     "n": 35,
+     "tahmin": 0.586,
+     "gercek": 0.657
+    }
+   ],
+   "karar": "temelden iyi değil: kuponda düşük ağırlık"
+  },
+  {
+   "pazar": "2Y 1X2 1",
+   "n": 160,
+   "gerceklesme": 0.381,
+   "ort_tahmin": 0.385,
+   "brier": 0.2285,
+   "temel_brier": 0.2359,
+   "beceri": 0.031,
+   "piyasa_n": 160,
+   "piyasa_brier": 0.2138,
+   "model_brier_ayni": 0.2285,
+   "kovalar": [
+    {
+     "aralik": "%0–30",
+     "n": 21,
+     "tahmin": 0.266,
+     "gercek": 0.286
+    },
+    {
+     "aralik": "%30–45",
+     "n": 111,
+     "tahmin": 0.377,
+     "gercek": 0.351
+    },
+    {
+     "aralik": "%45–55",
+     "n": 24,
+     "tahmin": 0.495,
+     "gercek": 0.625
+    },
+    {
+     "aralik": "%55–70",
+     "n": 4,
+     "tahmin": 0.568,
+     "gercek": 0.25
+    }
+   ],
+   "karar": "güvenilir"
+  },
+  {
+   "pazar": "2Y 1X2 X",
+   "n": 160,
+   "gerceklesme": 0.394,
+   "ort_tahmin": 0.341,
+   "brier": 0.2385,
+   "temel_brier": 0.2387,
+   "beceri": 0.001,
+   "piyasa_n": 160,
+   "piyasa_brier": 0.2362,
+   "model_brier_ayni": 0.2385,
+   "kovalar": [
+    {
+     "aralik": "%0–30",
+     "n": 12,
+     "tahmin": 0.281,
+     "gercek": 0.333
+    },
+    {
+     "aralik": "%30–45",
+     "n": 148,
+     "tahmin": 0.346,
+     "gercek": 0.399
+    }
+   ],
+   "karar": "temelden iyi değil: kuponda düşük ağırlık"
+  },
+  {
+   "pazar": "2Y 1X2 2",
+   "n": 160,
+   "gerceklesme": 0.225,
+   "ort_tahmin": 0.274,
+   "brier": 0.1788,
+   "temel_brier": 0.1744,
+   "beceri": -0.025,
+   "piyasa_n": 160,
+   "piyasa_brier": 0.1683,
+   "model_brier_ayni": 0.1788,
+   "kovalar": [
+    {
+     "aralik": "%0–30",
+     "n": 113,
+     "tahmin": 0.241,
+     "gercek": 0.239
+    },
+    {
+     "aralik": "%30–45",
+     "n": 45,
+     "tahmin": 0.347,
+     "gercek": 0.178
+    }
+   ],
+   "karar": "temelden iyi değil: kuponda düşük ağırlık"
+  },
+  {
+   "pazar": "2Y KG Var",
+   "n": 160,
+   "gerceklesme": 0.344,
+   "ort_tahmin": 0.307,
+   "brier": 0.2296,
+   "temel_brier": 0.2256,
+   "beceri": -0.018,
+   "piyasa_n": 160,
+   "piyasa_brier": 0.2259,
+   "model_brier_ayni": 0.2296,
+   "kovalar": [
+    {
+     "aralik": "%0–30",
+     "n": 79,
+     "tahmin": 0.266,
+     "gercek": 0.392
+    },
+    {
+     "aralik": "%30–45",
+     "n": 80,
+     "tahmin": 0.346,
+     "gercek": 0.3
+    }
+   ],
+   "karar": "temelden iyi değil: kuponda düşük ağırlık"
+  },
+  {
+   "pazar": "Golcü Yarı 2Y",
+   "n": 160,
+   "gerceklesme": 0.469,
+   "ort_tahmin": 0.492,
+   "brier": 0.251,
+   "temel_brier": 0.249,
+   "beceri": -0.008,
+   "piyasa_n": 160,
+   "piyasa_brier": 0.2506,
+   "model_brier_ayni": 0.251,
+   "kovalar": [
+    {
+     "aralik": "%45–55",
+     "n": 159,
+     "tahmin": 0.492,
+     "gercek": 0.472
+    }
+   ],
+   "karar": "temelden iyi değil: kuponda düşük ağırlık"
+  },
+  {
+   "pazar": "İki Yarıda Gol Var",
+   "n": 160,
+   "gerceklesme": 0.6,
+   "ort_tahmin": 0.544,
+   "brier": 0.2367,
+   "temel_brier": 0.24,
+   "beceri": 0.014,
+   "piyasa_n": 160,
+   "piyasa_brier": 0.2291,
+   "model_brier_ayni": 0.2367,
+   "kovalar": [
+    {
+     "aralik": "%30–45",
+     "n": 13,
+     "tahmin": 0.428,
+     "gercek": 0.615
+    },
+    {
+     "aralik": "%45–55",
+     "n": 77,
+     "tahmin": 0.509,
+     "gercek": 0.519
+    },
+    {
+     "aralik": "%55–70",
+     "n": 67,
+     "tahmin": 0.6,
+     "gercek": 0.687
+    },
+    {
+     "aralik": "%70–100",
+     "n": 3,
+     "tahmin": 0.709,
+     "gercek": 0.667
+    }
+   ],
+   "karar": "güvenilir"
+  }
+ ],
+ "surpriz": {
+  "aday": {
+   "n": 46,
+   "fav_gercek": 0.543,
+   "piyasa_ort": 0.644,
+   "model_ort": 0.485,
+   "cs_roi": 0.201,
+   "cs_n": 46,
+   "z": 1.45
+  },
+  "az_veri_adaylari": {
+   "n": 9,
+   "fav_gercek": 0.778,
+   "piyasa_ort": 0.666,
+   "model_ort": 0.361,
+   "cs_roi": -0.196,
+   "cs_n": 9
+  },
+  "kontrol": {
+   "n": 22,
+   "fav_gercek": 0.409,
+   "piyasa_ort": 0.571,
+   "model_ort": 0.553,
+   "cs_roi": 0.316,
+   "cs_n": 22
+  },
+  "karar": "kanıtlanmadı: yetersiz örnek (46 aday maç; en az 100 gerekli; kontrol grubundaki favoriler de piyasanın 16 puan altında kaldı, yani bu dönem genel olarak favoriler kötü gitti)",
+  "kanitlandi": false,
+  "toplam_mac": 160
+ },
+ "sizintisiz": true
+}

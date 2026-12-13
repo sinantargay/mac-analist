@@ -1,0 +1,363 @@
+"""Günün maç taraması: sürpriz adayları, en iyi seçimler ve sistem kuponları (N'nin k'sı).
+
+Maç önü olasılıklar: model + piyasa oranı harmanı (analyzer). Sürpriz = piyasanın favoriye
+modelin hesapladığından belirgin şekilde daha çok güvendiği maç. Sistem kuponu = seçilen N
+ayağın k'lı bütün kombinasyonları (iddaa "sistem" oyunu).
+"""
+from __future__ import annotations
+
+import itertools
+import json
+import math
+import threading
+import time
+import traceback
+from datetime import date, datetime, timedelta
+from pathlib import Path
+
+VERI = Path(__file__).parent / "veri"
+KILIT = threading.Lock()
+TARANIYOR: set[str] = set()
+
+# API-Football lig kimlikleri → öncelik (yüksek = önce taranır)
+ONEMLI = {2: 100, 203: 98, 3: 92, 39: 91, 140: 89, 135: 88, 78: 87, 61: 85, 848: 82, 206: 80, 204: 70,
+          88: 72, 94: 74, 144: 66, 40: 64, 45: 70, 48: 60, 143: 70, 137: 70, 81: 70, 66: 66, 79: 58,
+          136: 57, 141: 55, 62: 54, 197: 56, 179: 56, 207: 52, 218: 52, 119: 50, 113: 48, 103: 48,
+          106: 48, 345: 48, 283: 46, 210: 46, 333: 44, 5: 75, 1: 99, 4: 95, 9: 90, 10: 60, 29: 70, 32: 80}
+BASLAMAMIS = {"NS", "TBD"}
+PIYASA_AGIRLIK = 0.8
+PAZARLAR = {"1X2", "ÇŞ", "Alt/Üst", "KG", "İY 1X2", "İY Alt/Üst"}
+
+
+def _dosya(tarih: str) -> Path:
+    return VERI / f"gunluk_{tarih}.json"
+
+
+def yukle(tarih: str) -> dict | None:
+    try:
+        return json.loads(_dosya(tarih).read_text(encoding="utf-8"))
+    except Exception:
+        return None
+
+
+def _kaydet(tarih: str, d: dict) -> None:
+    VERI.mkdir(exist_ok=True)
+    t = _dosya(tarih).with_suffix(".tmp")
+    t.write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+    t.replace(_dosya(tarih))
+
+
+def _devig(oranlar: dict) -> dict | None:
+    try:
+        ters = {k: 1 / float(v) for k, v in oranlar.items()}
+    except (TypeError, ValueError, ZeroDivisionError):
+        return None
+    t = sum(ters.values())
+    return {k: v / t for k, v in ters.items()} if t else None
+
+
+# ---------------------------------------------------------------- tek maç özeti
+def mac_ozeti(a: dict, fx: dict) -> dict:
+    ev, dep = fx["teams"]["home"]["name"], fx["teams"]["away"]["name"]
+    secimler = []
+    p1x2 = None
+    for g in a.get("oran_tablosu") or []:
+        if g["pazar"] not in PAZARLAR:
+            continue
+        if g["pazar"] == "1X2":
+            p1x2 = {o["etiket"]: {"p": o["olasilik"], "oran": o.get("piyasa")} for o in g["secenekler"]}
+        # Maç önü: piyasa (marjı çıkarılmış) %80 + model harmanı %20 — modelin piyasadan sapması
+        # (özellikle kupa maçlarında) abartılı "değer" üretmesin.
+        beklenen_n = 3 if g["pazar"] in ("1X2", "ÇŞ", "İY 1X2") else 2
+        tum_oran = all(o.get("piyasa") for o in g["secenekler"]) and len(g["secenekler"]) == beklenen_n
+        hedef_toplam = 2.0 if g["pazar"] == "ÇŞ" else 1.0
+        ters_top = sum(1 / o["piyasa"] for o in g["secenekler"]) if tum_oran else None
+        for o in g["secenekler"]:
+            if not o.get("piyasa") or not o.get("olasilik"):
+                continue
+            p = o["olasilik"]
+            if ters_top:
+                p_piyasa = (1 / o["piyasa"]) / ters_top * hedef_toplam
+                p = PIYASA_AGIRLIK * p_piyasa + (1 - PIYASA_AGIRLIK) * p
+            else:
+                p = 0.5 * p + 0.5 * min(0.97, 1 / (o["piyasa"] * 1.06))   # tek taraflı oran: marjı kabaca düş
+            secimler.append({"baslik": f'{g["baslik"]}: {o["etiket"]}', "pazar": g["pazar"], "kural": o["kural"],
+                             "olasilik": round(p, 3), "model_harman": round(o["olasilik"], 3),
+                             "oran": round(o["piyasa"], 2), "deger": round(p * o["piyasa"] - 1, 3)})
+    ham = a["olasiliklar"]["1X2"]
+    model = {"1": ham["1"], "0": ham["X"], "2": ham["2"]}
+    piyasa = _devig({k: v["oran"] for k, v in p1x2.items()}) if p1x2 and all(v["oran"] for v in p1x2.values()) else None
+    iy = a.get("ilk_yari") or {}
+    ya = a.get("yarilar") or {}
+    return {"fid": fx["fixture"]["id"], "mac": f"{ev} - {dep}", "ev": ev, "dep": dep,
+            "lig": fx["league"].get("name"), "ulke": fx["league"].get("country"), "lig_id": fx["league"]["id"],
+            "saat": fx["fixture"].get("date"), "logo_ev": fx["teams"]["home"].get("logo"),
+            "logo_dep": fx["teams"]["away"].get("logo"), "veri_zayif": bool(a.get("veri_zayif")),
+            "veri_kalitesi": a.get("veri_kalitesi"), "model": {k: round(v, 3) for k, v in model.items()},
+            "piyasa": {k: round(v, 3) for k, v in piyasa.items()} if piyasa else None,
+            "oranlar_1x2": {k: v["oran"] for k, v in p1x2.items()} if p1x2 else None,
+            "harman": ({k: round(PIYASA_AGIRLIK * piyasa[k] + (1 - PIYASA_AGIRLIK) * v["p"], 3) for k, v in p1x2.items()}
+                       if p1x2 and piyasa else ({k: round(v["p"], 3) for k, v in p1x2.items()} if p1x2 else None)),
+            "iy_gol": iy.get("p_gol"), "iy_ms_en_olasi": ya.get("en_olasi"), "ikinci_yari": ya.get("ikinci_yari"),
+            "kg": a["olasiliklar"].get("KG_var"), "ust25": (a["olasiliklar"].get("ust") or {}).get("2.5"),
+            "en_olasi_skor": (a["olasiliklar"].get("en_olasi_skorlar") or [None])[0],
+            "secimler": secimler}
+
+
+def surpriz_degerlendir(m: dict) -> dict | None:
+    """Piyasanın favorisi modelde belirgin daha zayıfsa sürpriz adayı."""
+    if not m.get("piyasa") or m["veri_zayif"] or "zayıf" in (m.get("veri_kalitesi") or ""):
+        return None
+    pz, md = m["piyasa"], m["model"]
+    fav = "1" if pz["1"] >= pz["2"] else "2"
+    if pz[fav] < 0.50:
+        return None
+    fark = pz[fav] - md[fav]
+    model_fav = max(md, key=md.get)
+    ters = model_fav != fav and md[model_fav] - md[fav] > 0.03
+    if fark < 0.07 and not ters:
+        return None
+    rakip = "2" if fav == "1" else "1"
+    cs_secim = "X2" if fav == "1" else "1X"
+    cs = next((s for s in m["secimler"] if s["pazar"] == "ÇŞ" and s["kural"]["secim"] == cs_secim), None)
+    alt = next((s for s in m["secimler"] if s["pazar"] == "1X2" and s["kural"]["secim"] == rakip), None)
+    beraber = next((s for s in m["secimler"] if s["pazar"] == "1X2" and s["kural"]["secim"] == "X"), None)
+    puan = fark + (0.05 if ters else 0)
+    seviye = "yüksek" if puan >= 0.15 else "orta" if puan >= 0.10 else "düşük"
+    fav_ad = m["ev"] if fav == "1" else m["dep"]
+    rak_ad = m["dep"] if fav == "1" else m["ev"]
+    return {"fid": m["fid"], "mac": m["mac"], "lig": m["lig"], "saat": m["saat"], "logo_ev": m["logo_ev"],
+            "logo_dep": m["logo_dep"], "favori": fav_ad, "favori_kod": fav, "rakip": rak_ad,
+            "piyasa_favori": pz[fav], "model_favori": md[fav], "fark": round(fark, 3), "ters": ters,
+            "seviye": seviye, "puan": round(puan, 3),
+            "oneri_cs": cs, "oneri_rakip": alt, "oneri_x": beraber,
+            "aciklama": (f"Piyasa {fav_ad} için %{round(pz[fav]*100)} veriyor, model %{round(md[fav]*100)} görüyor"
+                         + (f"; model favoriyi {rak_ad if model_fav == rakip else 'beraberlik'} olarak görüyor" if ters else "")
+                         + ".")}
+
+
+# ---------------------------------------------------------------- tarama
+def hedef_tarih(simdi: datetime | None = None) -> str:
+    simdi = simdi or datetime.now()
+    return (simdi.date() + timedelta(days=1 if simdi.hour >= 21 else 0)).isoformat()
+
+
+def tara(api, tarih: str, en_fazla: int = 45) -> dict:
+    import analyzer
+    fxs = api.gunun_maclari(tarih)
+    simdi = time.time()
+    aday = [f for f in fxs if f["league"]["id"] in ONEMLI and f["fixture"]["status"]["short"] in BASLAMAMIS
+            and (f["fixture"].get("timestamp") or 0) > simdi - 600]
+    aday.sort(key=lambda f: (-ONEMLI[f["league"]["id"]], f["fixture"].get("timestamp") or 0))
+    maclar, hatalar = [], 0
+    for f in aday[:en_fazla]:
+        try:
+            a = analyzer.mac_analizi(api, f["fixture"]["id"], oranlari_dahil_et=True, fx=f)
+            ozet = mac_ozeti(a, f)
+            if ozet["secimler"]:
+                maclar.append(ozet)
+        except Exception:
+            hatalar += 1
+            traceback.print_exc()
+    surprizler = [s for s in (surpriz_degerlendir(m) for m in maclar) if s]
+    surprizler.sort(key=lambda s: -s["puan"])
+    d = {"tarih": tarih, "zaman": time.time(), "mac_sayisi": len(maclar), "taranan": len(aday[:en_fazla]),
+         "hata": hatalar, "maclar": maclar, "surprizler": surprizler}
+    d["oneriler"] = sistem_onerileri(d)
+    return d
+
+
+def arkaplan_tara(api, tarih: str, zorla: bool = False, tazelik_sn: int = 3600) -> bool:
+    """Tarama yoksa ya da eskiyse arka planda başlatır. Başlattıysa True."""
+    d = yukle(tarih)
+    if not zorla and d and time.time() - d.get("zaman", 0) < tazelik_sn:
+        return False
+    with KILIT:
+        if tarih in TARANIYOR:
+            return False
+        TARANIYOR.add(tarih)
+
+    def is_():
+        try:
+            _kaydet(tarih, tara(api, tarih))
+        except Exception:
+            traceback.print_exc()
+        finally:
+            with KILIT:
+                TARANIYOR.discard(tarih)
+    threading.Thread(target=is_, daemon=True).start()
+    return True
+
+
+# ---------------------------------------------------------------- sistem kuponu
+def _esit_simetrik(oranlar: list[float], k: int) -> float:
+    """Elemanter simetrik polinom e_k: kazanan ayakların k'lı kombinasyonlarının oran çarpımları toplamı."""
+    e = [1.0] + [0.0] * k
+    for o in oranlar:
+        for j in range(k, 0, -1):
+            e[j] += e[j - 1] * o
+    return e[k]
+
+
+def sistem_hesapla(ayaklar: list[dict], k: int, kolon_bedeli: float = 10.0) -> dict:
+    """N ayaktan k'lı sistem: kolon sayısı, maliyet, kazanma/kâr olasılığı, beklenen getiri.
+
+    ayaklar: [{"olasilik": p, "oran": o, ...}] (ayaklar bağımsız kabul edilir; her maçtan tek ayak).
+    """
+    n = len(ayaklar)
+    if not 1 <= k <= n or n > 14:
+        raise ValueError("Sistem için 1 ≤ k ≤ N ≤ 14 olmalı.")
+    ps = [max(min(float(a["olasilik"]), 0.999), 0.001) for a in ayaklar]
+    os_ = [float(a["oran"]) for a in ayaklar]
+    kolon = math.comb(n, k)
+    maliyet = kolon * kolon_bedeli
+    p_kazanc = p_kar = beklenen = 0.0
+    dagilim = [0.0] * (n + 1)
+    for maske in range(1 << n):
+        p, kazanan = 1.0, []
+        for i in range(n):
+            if maske >> i & 1:
+                p *= ps[i]
+                kazanan.append(os_[i])
+            else:
+                p *= 1 - ps[i]
+        dagilim[len(kazanan)] += p
+        if len(kazanan) >= k:
+            odeme = _esit_simetrik(kazanan, k) * kolon_bedeli
+            beklenen += p * odeme
+            p_kazanc += p
+            if odeme > maliyet:
+                p_kar += p
+    sirali = sorted(os_)
+    min_odeme = math.prod(sirali[:k]) * kolon_bedeli
+    max_odeme = _esit_simetrik(os_, k) * kolon_bedeli
+    return {"n": n, "k": k, "ad": f"{n}'{_ek(n)} {k}'{_ek2(k)}" if k < n else f"{n} maçlık kombine",
+            "kolon": kolon, "kolon_bedeli": kolon_bedeli, "maliyet": round(maliyet, 2),
+            "p_kazanc": round(p_kazanc, 4), "p_kar": round(p_kar, 4),
+            "beklenen_odeme": round(beklenen, 2), "beklenen_kar": round(beklenen - maliyet, 2),
+            "getiri_orani": round(beklenen / maliyet - 1, 4) if maliyet else None,
+            "min_odeme": round(min_odeme, 2), "max_odeme": round(max_odeme, 2),
+            "tutan_dagilimi": [round(x, 4) for x in dagilim]}
+
+
+def _ek(n: int) -> str:     # "5'in", "4'ün", "6'nın" ...
+    return {1: "in", 2: "nin", 3: "ün", 4: "ün", 5: "in", 6: "nın", 7: "nin", 8: "in", 9: "un", 10: "un",
+            11: "in", 12: "nin", 13: "ün", 14: "ün"}.get(n, "in")
+
+
+def _ek2(k: int) -> str:    # "3'ü", "2'si" ...
+    return {1: "i", 2: "si", 3: "ü", 4: "ü", 5: "i", 6: "sı", 7: "si", 8: "i", 9: "u", 10: "u",
+            11: "i", 12: "si", 13: "ü"}.get(k, "i")
+
+
+def sistem_tablosu(ayaklar: list[dict], kolon_bedeli: float = 10.0) -> list[dict]:
+    n = len(ayaklar)
+    return [sistem_hesapla(ayaklar, k, kolon_bedeli) for k in range(max(1, n - 3), n + 1)]
+
+
+PROFILLER = {
+    "guvenli": {"ad": "🛡 Güvenli sistem", "aciklama": "Tutma olasılığı yüksek ayaklar; düşük oran, sık kazanç.",
+                "p_min": 0.68, "oran_min": 1.25, "oran_max": 1.75, "deger_min": -0.04, "n": 5, "sirala": "olasilik"},
+    "dengeli": {"ad": "⚖ Dengeli sistem", "aciklama": "Olasılık ve oranın dengesi; piyasaya göre değerli ayaklar öncelikli.",
+                "p_min": 0.50, "oran_min": 1.50, "oran_max": 2.40, "deger_min": -0.02, "n": 6, "sirala": "ev"},
+    "surpriz": {"ad": "💥 Sürpriz sistemi", "aciklama": "Sürpriz adaylarında favoriye karşı çifte şans/rakip; az tutar ama oranı yüksek.",
+                "n": 4, "sirala": "ev"},
+}
+
+
+def _aday_secimler(d: dict, pr: dict) -> list[dict]:
+    havuz = []
+    for m in d.get("maclar", []):
+        if m["veri_zayif"]:
+            continue
+        en = None
+        for s in m["secimler"]:
+            if not (s["olasilik"] >= pr["p_min"] and pr["oran_min"] <= s["oran"] <= pr["oran_max"]
+                    and s["deger"] >= pr["deger_min"]):
+                continue
+            puan = s["olasilik"] if pr["sirala"] == "olasilik" else s["deger"] + 0.25 * s["olasilik"]
+            if en is None or puan > en[0]:
+                en = (puan, s)
+        if en:
+            havuz.append((en[0], {**en[1], "fid": m["fid"], "mac": m["mac"], "saat": m["saat"]}))
+    havuz.sort(key=lambda x: -x[0])
+    return [s for _, s in havuz]
+
+
+def sistem_onerileri(d: dict, kolon_bedeli: float = 10.0) -> list[dict]:
+    out = []
+    for kod, pr in PROFILLER.items():
+        if kod == "surpriz":
+            ayaklar = []
+            for s in d.get("surprizler", []):
+                sec = s.get("oneri_cs") or s.get("oneri_rakip")
+                if sec:
+                    ayaklar.append({**sec, "fid": s["fid"], "mac": s["mac"], "saat": s["saat"]})
+            ayaklar = ayaklar[:pr["n"]]
+        else:
+            ayaklar = _aday_secimler(d, pr)[:pr["n"]]
+        if len(ayaklar) < 3:
+            out.append({"kod": kod, "ad": pr["ad"], "aciklama": pr["aciklama"], "yok": True,
+                        "mesaj": "Bugünün maçlarında bu profile uyan yeterli seçim (en az 3) yok."})
+            continue
+        tablo = sistem_tablosu(ayaklar, kolon_bedeli)
+        # Önerilen k: kâr olasılığı en az %30 olanlar arasında beklenen getirisi en iyi; yoksa kâr olasılığı en yüksek
+        uygun = [t for t in tablo if t["p_kar"] >= 0.30 and t["k"] < len(ayaklar)] or tablo
+        oner = max(uygun, key=lambda t: (t["getiri_orani"] or -9, t["p_kar"]))
+        out.append({"kod": kod, "ad": pr["ad"], "aciklama": pr["aciklama"], "ayaklar": ayaklar,
+                    "tablo": tablo, "onerilen_k": oner["k"]})
+    return out
+
+
+# ---------------------------------------------------------------- oynanan sistem kuponları (karne)
+SISTEM_DOSYA = VERI / "sistem_kuponlar.json"
+
+
+def _sistemler() -> list:
+    try:
+        return json.loads(SISTEM_DOSYA.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+
+
+def sistem_kaydet(ayaklar: list[dict], k: int, kolon_bedeli: float, ad: str | None = None) -> dict:
+    h = sistem_hesapla(ayaklar, k, kolon_bedeli)
+    with KILIT:
+        tum = _sistemler()
+        imza = (sorted((a.get("fid"), a.get("baslik")) for a in ayaklar), k)
+        for x in tum[-20:]:
+            if (sorted((a.get("fid"), a.get("baslik")) for a in x["ayaklar"]), x["k"]) == imza and time.time() - x["zaman"] < 900:
+                return {**x, "zaten": True}
+        kayit = {"id": int(time.time() * 1000), "zaman": time.time(), "ad": ad or h["ad"], "k": k,
+                 "kolon_bedeli": kolon_bedeli, "ayaklar": [{**a, "durum": "bekliyor"} for a in ayaklar], "hesap": h}
+        tum.append(kayit)
+        VERI.mkdir(exist_ok=True)
+        SISTEM_DOSYA.write_text(json.dumps(tum[-200:], ensure_ascii=False), encoding="utf-8")
+    return kayit
+
+
+def sistemleri_coz(api) -> list:
+    import kayit as K
+    tum = _sistemler()
+    bekleyen = {a["fid"] for x in tum for a in x["ayaklar"] if a.get("durum") == "bekliyor" and a.get("fid")}
+    if bekleyen and api is not None:
+        try:
+            detay = api.maclar_detay(list(bekleyen)[:40])
+        except Exception:
+            detay = {}
+        for x in tum:
+            for a in x["ayaklar"]:
+                fx = detay.get(a.get("fid"))
+                if a.get("durum") == "bekliyor" and fx and fx["fixture"]["status"]["short"] in ("FT", "AET", "PEN"):
+                    r = K.sonuc_hesapla(a.get("kural") or {}, fx)
+                    if r in ("kazandi", "kaybetti"):
+                        a["durum"] = r
+        with KILIT:
+            SISTEM_DOSYA.write_text(json.dumps(tum[-200:], ensure_ascii=False), encoding="utf-8")
+    for x in tum:
+        tutan = [a for a in x["ayaklar"] if a["durum"] == "kazandi"]
+        biten = all(a["durum"] != "bekliyor" for a in x["ayaklar"])
+        odeme = _esit_simetrik([a["oran"] for a in tutan], x["k"]) * x["kolon_bedeli"] if len(tutan) >= x["k"] else 0.0
+        x["ozet"] = {"tutan": len(tutan), "n": len(x["ayaklar"]), "bitti": biten, "odeme": round(odeme, 2),
+                     "maliyet": x["hesap"]["maliyet"], "kar": round(odeme - x["hesap"]["maliyet"], 2) if biten else None}
+    return list(reversed(tum))

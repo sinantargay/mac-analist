@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sinyal Karnesi · Maç Analist</title>
+<link rel="icon" href="/icon-192.png">
+<style>
+  .viz-root{
+    color-scheme: light;
+    --surface-0:#eef3fa; --surface-1:#ffffff; --line:#d6e0ee; --grid:#eef1f5;
+    --text-primary:#0d1b33; --text-secondary:#5d6877;
+    --series-1:#0f4fa8;              /* gerçekleşen (doğrulandı) */
+    --tahmin:#151a21;                /* tahmin işareti: metin rengi, nötr */
+    --good:#0a7f2e; --good-bg:#e5f5ea; --bad:#b42318; --bad-bg:#fdecea; --warn:#9a6700; --warn-bg:#fff6dc;
+    --neutral-bg:#eef1f5;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--surface-0);color:var(--text-primary);
+       font:14px/1.5 "Segoe UI Variable","Segoe UI",Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+  .sayfa{max-width:1080px;margin:0 auto;padding:28px 22px 60px}
+  .ust{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .ust img{width:44px;height:44px;border-radius:11px}
+  .ust h1{margin:0;font-size:24px;letter-spacing:-.02em}
+  .ust .alt{color:var(--text-secondary);font-size:13px}
+  .ust .sp{flex:1}
+  select,button{font:inherit;color:var(--text-primary);background:var(--surface-1);border:1px solid var(--line);border-radius:9px;padding:7px 12px;cursor:pointer}
+  button.ana{background:var(--text-primary);color:#fff;border-color:var(--text-primary)}
+  .filtre{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 18px}
+  .kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+  .tile{background:var(--surface-1);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .tile .e{font-size:12px;color:var(--text-secondary);text-transform:uppercase;letter-spacing:.05em}
+  .tile .d{font-size:30px;font-weight:800;letter-spacing:-.02em;margin-top:4px;font-variant-numeric:tabular-nums}
+  .tile .a{font-size:12px;color:var(--text-secondary)}
+  .kart{background:var(--surface-1);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:16px}
+  .kart h2{margin:0 0 4px;font-size:16px}
+  .kart .aciklama{color:var(--text-secondary);font-size:13px;margin:0 0 12px}
+  table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+  th{font-size:12px;color:var(--text-secondary);font-weight:600;text-align:left;padding:8px 8px;border-bottom:1px solid var(--line)}
+  td{padding:8px 8px;border-bottom:1px solid var(--grid);font-size:13px;vertical-align:top}
+  td.s,th.s{text-align:right}
+  .chip{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;border-radius:20px;padding:2px 9px;white-space:nowrap}
+  .chip.k{background:var(--good-bg);color:var(--good)} .chip.x{background:var(--bad-bg);color:var(--bad)}
+  .chip.i{background:var(--neutral-bg);color:var(--text-secondary)} .chip.b{background:var(--warn-bg);color:var(--warn)}
+  .sev{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+  .sev.yesil{background:#16a34a} .sev.sari{background:#eab308} .sev.kirmizi{background:#dc2626}
+  .grafik{position:relative}
+  .lejant{display:flex;gap:16px;font-size:12px;color:var(--text-secondary);margin:2px 0 8px}
+  .lejant span{display:inline-flex;align-items:center;gap:6px}
+  .lejant i{display:inline-block}
+  #ipucu{position:absolute;pointer-events:none;background:var(--text-primary);color:#fff;font-size:12px;border-radius:8px;padding:7px 10px;
+         opacity:0;transition:opacity .1s;white-space:nowrap;z-index:5}
+  .izgara{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .seffaf{font-size:12px;color:var(--text-secondary);margin-top:22px;line-height:1.6}
+  .bos{color:var(--text-secondary);text-align:center;padding:40px}
+  @media(max-width:760px){.izgara{grid-template-columns:1fr}.tile .d{font-size:24px}.gizle-m{display:none}}
+  @media print{
+    body{background:#fff} .filtre,.yazdirma-yok{display:none!important}
+    .kart,.tile{break-inside:avoid;border-color:#d0d7e0} .sayfa{padding:0}
+  }
+
+  /* lacivert tema */
+  .ust{background:linear-gradient(90deg,#082c66,#0b3a82 55%,#0f4fa8);color:#fff;border-radius:14px;padding:12px 16px;box-shadow:0 4px 14px #0b3a8230}
+  .ust h1{color:#fff} .ust .alt,.ust .durum,.ust .kucuk{color:#c7d6ee}
+  .ust button,.ust select,.ust input{background:#ffffff1f;border-color:#ffffff40;color:#fff}
+  .ust select option{color:#0d1b33}
+  button.ana{background:#0b3a82;border-color:#0b3a82;color:#fff}
+  .kart h2{color:#0b3a82}
+</style>
+</head>
+<body class="viz-root">
+<div class="sayfa">
+  <div class="ust">
+    <img src="/icon-192.png" alt="">
+    <div><h1>Sinyal Karnesi</h1><div class="alt" id="altBaslik">Maç Analist · yükleniyor…</div></div>
+    <div class="sp"></div>
+    <div class="yazdirma-yok" style="display:flex;gap:8px">
+      <button onclick="window.print()">🖨 Yazdır / PDF</button>
+      <button id="bCsv">⬇ CSV indir</button>
+    </div>
+  </div>
+
+  <div class="filtre">
+    <select id="gun"><option value="1">Son 24 saat</option><option value="7" selected>Son 7 gün</option>
+      <option value="30">Son 30 gün</option><option value="">Tüm zamanlar</option></select>
+    <select id="seviye"><option value="yesil" selected>🟢 Yeşil (güçlü) sinyaller</option><option value="sari">🟡 Sarı sinyaller</option>
+      <option value="kirmizi">🔴 Kırmızı (oynama) sinyalleri</option><option value="">Tüm sinyaller</option></select>
+    <select id="surum"><option value="">Tüm model sürümleri</option><option value="v2">Yalnızca yeni model (v2)</option>
+      <option value="v1">Yalnızca eski model (v1)</option></select>
+    <button class="ana" id="bYenile">Yenile</button>
+  </div>
+
+  <div id="icerik"><div class="bos">Rapor hazırlanıyor…</div></div>
+
+  <div class="seffaf">
+    <b>Nasıl tutuluyor?</b> Her sinyal, canlı maçta ilk göründüğü anda dakikası, skoru, olasılığı ve o anki piyasa oranıyla
+    otomatik kaydedilir. Kayıtlar sonradan değiştirilemez ve silinemez. Maç bitince sonuç, resmi maç verisinden (skor, korner,
+    kart, gol olayları) otomatik hesaplanır. Bu rapor tutan ve tutmayan bütün sinyalleri içerir.<br>
+    <b>Kalibrasyon</b>, sistemin dürüstlüğünün ölçüsüdür: "%70" dediği sinyallerin gerçekten yaklaşık %70'i tutmalıdır.<br>
+    <b>Getiri (ROI)</b>, yalnızca piyasa oranı bilinen sinyallerde her birine 1 birim yatırılmış gibi hesaplanır; İddaa oranları farklı olabilir.
+    Geçmiş performans gelecekteki sonuçları garanti etmez. 18 yaş altı bahis oynayamaz. Yalnızca yasal, lisanslı platformlar kullanılmalıdır.
+  </div>
+</div>
+<div id="ipucu"></div>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const yz = p => p == null ? "–" : "%" + Math.round(p * 100);
+const SEV = {yesil:"Yeşil", sari:"Sarı", kirmizi:"Kırmızı"};
+const SONUC = {kazandi:["k","✓ Tuttu"], kaybetti:["x","✗ Tutmadı"], iade:["i","↺ İade"], iptal:["i","Maç iptal"], belirsiz:["i","? Veri yok"]};
+
+function roiMetni(o){
+  if (o.roi == null) return "–";
+  return (o.roi >= 0 ? "+" : "") + Math.round(o.roi * 100) + "%";
+}
+
+async function yukle(){
+  const gun = $("#gun").value, sev = $("#seviye").value;
+  $("#icerik").innerHTML = '<div class="bos">Rapor hazırlanıyor…</div>';
+  try{
+    const r = await (await fetch(`/api/rapor?gun=${gun}&seviye=${sev}&surum=${$("#surum").value}`)).json();
+    ciz(r);
+  }catch(e){ $("#icerik").innerHTML = `<div class="bos">Rapor alınamadı: ${esc(e.message)}</div>`; }
+}
+
+function ciz(r){
+  const g = r.genel, donem = $("#gun").selectedOptions[0].text, sevAd = $("#seviye").selectedOptions[0].text;
+  $("#altBaslik").textContent = `Maç Analist · ${donem} · ${sevAd.replace(/^\S+\s/, "")} · oluşturma ${r.olusturma}` +
+    (r.ilk_kayit ? ` · ilk kayıt ${r.ilk_kayit}` : "");
+  if (!g.toplam){
+    $("#icerik").innerHTML = `<div class="kart bos">Bu dönemde kayıtlı sinyal yok.<br>Program canlı maçları izledikçe sinyaller burada birikecek.</div>`;
+    return;
+  }
+  const fark = (g.isabet != null && g.ort_tahmin != null) ? g.isabet - g.ort_tahmin : null;
+  let h = `<div class="kpi">
+    <div class="tile"><div class="e">Kayıtlı sinyal</div><div class="d">${g.toplam}</div><div class="a">${g.sonuclanan} tanesi sonuçlandı</div></div>
+    <div class="tile"><div class="e">İsabet oranı</div><div class="d">${yz(g.isabet)}</div><div class="a">${g.kazanan} / ${g.sonuclanan} sinyal tuttu</div></div>
+    <div class="tile"><div class="e">Ortalama tahmin</div><div class="d">${yz(g.ort_tahmin)}</div>
+      <div class="a">${fark == null ? "" : Math.abs(fark) <= 0.05 ? "✓ Tahminler gerçekle uyumlu" : fark > 0 ? `Gerçek, tahminden ${Math.round(fark*100)} puan iyi` : `Gerçek, tahminden ${Math.round(-fark*100)} puan kötü`}</div></div>
+    <div class="tile"><div class="e">Getiri (piyasa oranı)</div><div class="d" style="color:${g.roi == null ? "inherit" : g.roi >= 0 ? "var(--good)" : "var(--bad)"}">${roiMetni(g)}</div>
+      <div class="a">${g.oranli_bahis ? `${g.oranli_bahis} oranlı sinyal · net ${g.net_birim > 0 ? "+" : ""}${g.net_birim} birim` : "oranı bilinen sinyal yok"}</div></div>
+  </div>`;
+
+  // Tekilleştirme notu + sürüm karşılaştırması + öğrenilen düzeltmeler
+  if (r.ham_kayit > r.tekil_kayit)
+    h += `<p class="aciklama" style="margin-top:10px">ℹ ${r.ham_kayit} ham kayıt, aynı bahsin tekrarları ayıklanarak ${r.tekil_kayit} tekil sinyale indirildi. Tüm hesaplar tekil sinyallerle yapılır.</p>`;
+  const sv = r.surumler || {};
+  if (sv.v1 && sv.v2 && sv.v1.toplam && sv.v2.toplam){
+    const sat = (ad, o) => `<tr><td>${ad}</td><td class="s">${o.toplam}</td><td class="s">${o.sonuclanan}</td><td class="s"><b>${yz(o.isabet)}</b></td>
+      <td class="s">${yz(o.ort_tahmin)}</td><td class="s">${o.isabet != null && o.ort_tahmin != null ? (o.isabet - o.ort_tahmin >= 0 ? "+" : "") + Math.round((o.isabet - o.ort_tahmin) * 100) + " puan" : "–"}</td><td class="s gizle-m">${roiMetni(o)}</td></tr>`;
+    h += `<div class="kart"><h2>Model sürümleri</h2><p class="aciklama">v1: ilk model. v2 (30.11.2026): kendi geçmişinden öğrenen kalibrasyon, piyasa oranıyla harmanlama, zayıf veri filtresi, sıkı kupon kuralları.
+      "Sapma" sütununun sıfıra yaklaşması, söylediğimizle olanın örtüşmesi demektir.</p>
+      <table><tr><th></th><th class="s">Sinyal</th><th class="s">Sonuçlanan</th><th class="s">İsabet</th><th class="s">Tahmin</th><th class="s">Sapma</th><th class="s gizle-m">Getiri</th></tr>
+      ${sat("v1 · eski model", sv.v1)}${sat("v2 · yeni model", sv.v2)}</table></div>`;
+  }
+
+  // Kalibrasyon grafiği
+  if (r.kalibrasyon.length){
+    h += `<div class="kart"><h2>Kalibrasyon: söylediğimiz ile olan</h2>
+      <p class="aciklama">Her sütun, o olasılık aralığındaki sinyallerin gerçekte ne kadarının tuttuğunu gösterir. Siyah çizgi sistemin ortalama tahminidir. Sütun çizgiye ne kadar yakınsa sistem o kadar dürüsttür.</p>
+      <div class="lejant"><span><i style="width:12px;height:12px;border-radius:3px;background:var(--series-1)"></i>Gerçekleşen</span>
+        <span><i style="width:16px;height:2px;background:var(--tahmin)"></i>Tahmin</span></div>
+      <div class="grafik" id="kalGrafik"></div></div>`;
+  }
+
+  // Seviye karşılaştırması + kategoriler
+  const satir = (ad, o) => `<tr><td>${ad}</td><td class="s">${o.toplam}</td><td class="s">${o.sonuclanan}</td>
+      <td class="s"><b>${yz(o.isabet)}</b></td><td class="s">${yz(o.ort_tahmin)}</td><td class="s gizle-m">${roiMetni(o)}</td></tr>`;
+  const tablo = (baslik, aciklama, satirlar) => `<div class="kart"><h2>${baslik}</h2><p class="aciklama">${aciklama}</p>
+      <table><tr><th></th><th class="s">Sinyal</th><th class="s">Sonuçlanan</th><th class="s">İsabet</th><th class="s">Tahmin</th><th class="s gizle-m">Getiri</th></tr>${satirlar}</table></div>`;
+  h += `<div class="izgara">` +
+    tablo("Renklere göre", "Yeşillerin çok, kırmızıların az tutması beklenir.",
+      Object.entries(r.seviyeler).map(([k, o]) => satir(`<span class="sev ${k}"></span>${SEV[k]}`, o)).join("")) +
+    tablo("Kategorilere göre", "Hangi pazarlarda daha başarılı?",
+      Object.entries(r.kategoriler).map(([k, o]) => satir(esc(k), o)).join("")) + `</div>`;
+
+  // Öğrenilen düzeltmeler
+  const km = r.kalibrasyon_modeli;
+  if (km && Object.keys(km).length){
+    h += `<div class="kart"><h2>Sistemin kendi geçmişinden öğrendiği düzeltmeler</h2>
+      <p class="aciklama">Model her 30 dakikada bir sonuçlanmış sinyallerine bakıp olasılıklarını düzeltir. Veri az iken düzeltme küçük tutulur, veri arttıkça gerçeğe yaklaşır.</p>
+      <table><tr><th>Kategori</th><th class="s">Öğrenilen sinyal</th><th class="s">Model %50 derse</th><th class="s">Model %70 derse</th><th class="s">Model %85 derse</th></tr>
+      ${Object.entries(km).map(([k, v]) => `<tr><td>${esc(k)}</td><td class="s">${v.n}</td>
+        ${["0.5","0.7","0.85"].map(p => { const d = v.ornek[p] - (+p); return `<td class="s">%${Math.round(v.ornek[p]*100)} <span style="color:${Math.abs(d) < .015 ? "var(--text-secondary)" : d < 0 ? "var(--bad)" : "var(--good)"};font-size:11px">${Math.abs(d) < .015 ? "≈" : (d > 0 ? "+" : "") + Math.round(d * 100)}</span></td>`; }).join("")}</tr>`).join("")}
+      </table></div>`;
+  }
+
+  // Sistem kuponları
+  const kp = r.kuponlar;
+  if (kp && kp.genel.toplam){
+    const kg = kp.genel;
+    h += `<div class="kart"><h2>🎫 Sistem kuponları</h2>
+      <p class="aciklama">Akıllı kuponlar (Güvenli · Dengeli · Değer) her 30 dakikada bir otomatik kurulup kaydedilir; seçme yapılmaz.
+        Kullanıcı kuponları, Kupon panelinden "Karneye kaydet" ile eklenenlerdir ve girilen İddaa oranlarıyla değerlendirilir.</p>
+      <table style="margin-bottom:12px"><tr><th>Tür</th><th class="s">Kupon</th><th class="s">Sonuçlanan</th><th class="s">Tutan</th><th class="s">Beklenen</th><th class="s">Getiri</th></tr>
+      ${Object.entries(kp.turler || {}).map(([t, o]) => `<tr><td>${esc(t)}</td><td class="s">${o.toplam}</td><td class="s">${o.sonuclanan}</td>
+        <td class="s"><b>${yz(o.isabet)}</b></td><td class="s">${yz(o.ort_tahmin)}</td><td class="s">${roiMetni(o)}</td></tr>`).join("")}</table>
+      <div class="kpi" style="margin-bottom:12px">
+        <div class="tile"><div class="e">Kurulan kupon</div><div class="d">${kg.toplam}</div><div class="a">${kg.sonuclanan} tanesi sonuçlandı</div></div>
+        <div class="tile"><div class="e">Tutan kupon</div><div class="d">${yz(kg.isabet)}</div><div class="a">${kg.kazanan} / ${kg.sonuclanan}</div></div>
+        <div class="tile"><div class="e">Beklenen tutma</div><div class="d">${yz(kg.ort_tahmin)}</div><div class="a">ayak olasılıklarının çarpımı</div></div>
+        <div class="tile"><div class="e">Kupon getirisi</div><div class="d" style="color:${kg.roi == null ? "inherit" : kg.roi >= 0 ? "var(--good)" : "var(--bad)"}">${roiMetni(kg)}</div>
+          <div class="a">${kg.net_birim != null ? `net ${kg.net_birim > 0 ? "+" : ""}${kg.net_birim} birim` : ""}</div></div>
+      </div>
+      <table><tr><th>Zaman</th><th>Tür</th><th>Ayaklar</th><th class="s">Olasılık</th><th class="s">Oran</th><th>Sonuç</th></tr>
+      ${kp.son.filter(Boolean).map(k => { const [c, t] = k.sonuc ? SONUC[k.sonuc] || ["i", k.sonuc] : ["b", "⏳ Bekliyor"];
+        return `<tr><td>${new Date(k.zaman * 1000).toLocaleString("tr-TR", {day:"2-digit", month:"2-digit", hour:"2-digit", minute:"2-digit"})}</td>
+          <td>${esc(k.tur)}<div style="font-size:11px;color:var(--text-secondary)">${esc(k.aciklama)}</div></td>
+          <td>${k.ayaklar.map(y => `${y.sonuc === "kazandi" ? "✓" : y.sonuc === "kaybetti" ? "✗" : "•"} ${esc(y.baslik)} <span style="color:var(--text-secondary)">(${y.dakika}')</span>`).join("<br>")}</td>
+          <td class="s">${yz(k.olasilik)}</td><td class="s">${k.oran}${k.oran_tam ? "" : "*"}</td><td><span class="chip ${c}">${t}</span></td></tr>`; }).join("")}
+      </table><p class="aciklama" style="margin-top:8px">* Bazı ayaklarda piyasa oranı yoktu; o ayaklar için adil oran kullanıldı.</p></div>`;
+  }
+
+  // Günlük
+  const gunler = Object.entries(r.gunluk);
+  if (gunler.length > 1) h += tablo("Günlere göre", "Son 14 gün.",
+      gunler.map(([k, o]) => satir(new Date(k).toLocaleDateString("tr-TR", {day:"2-digit", month:"short", weekday:"short"}), o)).join(""));
+
+  // Son sinyaller
+  h += `<div class="kart"><h2>Sinyal kayıtları</h2><p class="aciklama">Son ${r.son.length} kayıt, en yenisi üstte. Hiçbir kayıt silinmez.</p>
+    <table><tr><th>Zaman</th><th>Maç</th><th class="gizle-m">Dk · skor</th><th>Sinyal</th><th class="s">Olasılık</th><th class="s gizle-m">Oran</th><th>Sonuç</th></tr>
+    ${r.son.map(x => { const [c, t] = x.sonuc ? SONUC[x.sonuc] || ["i", x.sonuc] : ["b", "⏳ Bekliyor"];
+      return `<tr><td>${new Date(x.zaman * 1000).toLocaleString("tr-TR", {day:"2-digit", month:"2-digit", hour:"2-digit", minute:"2-digit"})}</td>
+        <td>${esc(x.mac)}<div style="font-size:11px;color:var(--text-secondary)">${esc(x.lig)}</div></td>
+        <td class="gizle-m">${x.dakika}' · ${esc(x.skor)}</td>
+        <td><span class="sev ${x.seviye}"></span>${esc(x.baslik)}</td>
+        <td class="s">${yz(x.olasilik)}</td><td class="s gizle-m">${x.oran ? x.oran.toFixed(2) : "–"}</td>
+        <td><span class="chip ${c}">${t}</span></td></tr>`; }).join("")}</table></div>`;
+
+  $("#icerik").innerHTML = h;
+  if (r.kalibrasyon.length) kalibrasyonCiz(r.kalibrasyon);
+}
+
+function kalibrasyonCiz(k){
+  const kap = $("#kalGrafik"), W = kap.clientWidth || 600, H = 240, sol = 40, alt = 40, ust = 10;
+  const gw = (W - sol - 10) / k.length, bw = Math.min(56, gw * 0.55);
+  const y = v => ust + (H - ust - alt) * (1 - v);
+  let svg = `<svg width="${W}" height="${H}" role="img" aria-label="Kalibrasyon grafiği">`;
+  for (const v of [0, .25, .5, .75, 1]){
+    svg += `<line x1="${sol}" x2="${W - 10}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/>
+      <text x="${sol - 6}" y="${y(v) + 4}" text-anchor="end" font-size="11" fill="var(--text-secondary)">%${v * 100}</text>`;
+  }
+  k.forEach((d, i) => {
+    const cx = sol + gw * i + gw / 2, x0 = cx - bw / 2, top = y(d.gercek), yuk = Math.max(y(0) - top, 0);
+    const r = Math.min(4, yuk);
+    // üstü yuvarlak, tabanı düz sütun
+    svg += `<path d="M${x0},${y(0)} V${top + r} Q${x0},${top} ${x0 + r},${top} H${x0 + bw - r} Q${x0 + bw},${top} ${x0 + bw},${top + r} V${y(0)} Z" fill="var(--series-1)"/>
+      <line x1="${x0 - 6}" x2="${x0 + bw + 6}" y1="${y(d.tahmin)}" y2="${y(d.tahmin)}" stroke="var(--tahmin)" stroke-width="2"/>
+      <text x="${cx}" y="${H - alt + 16}" text-anchor="middle" font-size="11" fill="var(--text-secondary)">${d.aralik}</text>
+      <text x="${cx}" y="${H - alt + 30}" text-anchor="middle" font-size="10" fill="var(--text-secondary)">${d.n} sinyal</text>
+      <rect x="${cx - gw / 2}" y="${ust}" width="${gw}" height="${H - ust - alt}" fill="transparent" data-i="${i}"/>`;
+  });
+  kap.innerHTML = svg + `</svg>`;
+  const ip = $("#ipucu");
+  kap.querySelectorAll("rect[data-i]").forEach(el => {
+    el.onmousemove = e => { const d = k[+el.dataset.i];
+      ip.innerHTML = `<b>${d.aralik} aralığı</b><br>Tahmin ${yz(d.tahmin)} · Gerçekleşen ${yz(d.gercek)}<br>${d.n} sonuçlanmış sinyal`;
+      ip.style.left = (e.pageX + 12) + "px"; ip.style.top = (e.pageY - 10) + "px"; ip.style.opacity = 1; };
+    el.onmouseleave = () => ip.style.opacity = 0;
+  });
+}
+
+$("#bYenile").onclick = yukle; $("#gun").onchange = yukle; $("#seviye").onchange = yukle; $("#surum").onchange = yukle;
+$("#bCsv").onclick = () => location.href = `/api/rapor.csv?gun=${$("#gun").value}`;
+window.addEventListener("resize", () => { clearTimeout(window._rz); window._rz = setTimeout(yukle, 300); });
+yukle();
+</script>
+</body>
+</html>

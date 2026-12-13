@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spor Toto Robotu · Maç Analist</title>
+<link rel="icon" href="/icon-192.png">
+<style>
+  :root{
+    --surface-0:#eef3fa; --surface-1:#ffffff; --line:#d6e0ee; --grid:#eef1f5;
+    --text-primary:#0d1b33; --text-secondary:#5d6877; --accent:#0f4fa8; --accent-bg:#e6effb;
+    --good:#0a7f2e; --good-bg:#e5f5ea; --bad:#b42318; --bad-bg:#fdecea; --warn:#9a6700; --warn-bg:#fff6dc;
+    --neutral-bg:#eef1f5;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--surface-0);color:var(--text-primary);
+       font:14px/1.5 "Segoe UI Variable","Segoe UI",Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+  .sayfa{max-width:1120px;margin:0 auto;padding:24px 18px 60px}
+  .ust{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .ust img{width:44px;height:44px;border-radius:11px}
+  .ust h1{margin:0;font-size:24px;letter-spacing:-.02em}
+  .ust .alt{color:var(--text-secondary);font-size:13px}
+  .ust .sp{flex:1}
+  input,select,button,textarea{font:inherit;color:var(--text-primary);background:var(--surface-1);border:1px solid var(--line);border-radius:9px;padding:7px 11px}
+  button{cursor:pointer} button:disabled{opacity:.55;cursor:default}
+  button.ana{background:var(--text-primary);color:#fff;border-color:var(--text-primary)}
+  textarea{width:100%;min-height:150px;resize:vertical;font-size:13px}
+  .kart{background:var(--surface-1);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:16px}
+  .kart h2{margin:0 0 4px;font-size:16px}
+  .aciklama{color:var(--text-secondary);font-size:13px;margin:0 0 12px}
+  .kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px}
+  .tile{background:var(--surface-1);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+  .tile .e{font-size:11.5px;color:var(--text-secondary);text-transform:uppercase;letter-spacing:.05em}
+  .tile .d{font-size:26px;font-weight:800;letter-spacing:-.02em;margin-top:2px;font-variant-numeric:tabular-nums}
+  .tile .a{font-size:12px;color:var(--text-secondary)}
+  .tile.vurgu{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+  table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+  th{font-size:12px;color:var(--text-secondary);font-weight:600;text-align:left;padding:7px 6px;border-bottom:1px solid var(--line)}
+  td{padding:7px 6px;border-bottom:1px solid var(--grid);font-size:13px;vertical-align:middle}
+  td.s,th.s{text-align:right}
+  .mac{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .mac img{width:18px;height:18px;object-fit:contain}
+  .mac .lig{color:var(--text-secondary);font-size:11.5px;width:100%}
+  .olas{display:flex;gap:4px}
+  .ob{width:58px;border-radius:8px;border:1px solid var(--line);padding:3px 4px;text-align:center;cursor:pointer;user-select:none;background:var(--surface-1);position:relative;overflow:hidden}
+  .ob .bar{position:absolute;left:0;bottom:0;height:3px;background:#9aa6b5}
+  .ob b{display:block;font-size:13px}
+  .ob small{font-size:11px;color:var(--text-secondary)}
+  .ob.sec{background:var(--accent-bg);border-color:var(--accent)}
+  .ob.sec .bar{background:var(--accent)}
+  .ob.kilit{box-shadow:0 0 0 2px var(--text-primary) inset}
+  .ob.dogru{background:var(--good-bg);border-color:var(--good)}
+  .ob.yanlis{opacity:.45}
+  .chip{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;border-radius:20px;padding:2px 9px;white-space:nowrap}
+  .chip.tek{background:var(--neutral-bg);color:var(--text-primary)} .chip.cift{background:var(--warn-bg);color:var(--warn)}
+  .chip.uclu{background:var(--bad-bg);color:var(--bad)} .chip.k{background:var(--good-bg);color:var(--good)}
+  .chip.x{background:var(--bad-bg);color:var(--bad)} .chip.i{background:var(--neutral-bg);color:var(--text-secondary)}
+  .kucuk{font-size:11.5px;color:var(--text-secondary)}
+  .uyari{font-size:11.5px;color:var(--warn)}
+  .satir{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .izgara{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .cubuk{height:8px;background:var(--grid);border-radius:4px;overflow:hidden;min-width:60px}
+  .cubuk i{display:block;height:100%;background:var(--accent);border-radius:4px}
+  tr.secili td{background:var(--accent-bg)}
+  .dizi{font-family:ui-monospace,Consolas,monospace;letter-spacing:.06em}
+  .bilgi{background:var(--warn-bg);color:#5c4300;border-radius:12px;padding:10px 14px;font-size:13px;margin-top:14px}
+  .durum{font-size:12px;color:var(--text-secondary)}
+  .oranlar input{width:56px;padding:3px 5px;font-size:12px}
+  details summary{cursor:pointer;font-size:12px;color:var(--text-secondary)}
+  .bos{color:var(--text-secondary);text-align:center;padding:26px}
+  #bildirim{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--text-primary);color:#fff;padding:10px 16px;border-radius:10px;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
+  @media(max-width:780px){.izgara{grid-template-columns:1fr}.gizle-m{display:none}.ob{width:38px;padding:2px}.ob small{font-size:10px}.olas{gap:2px}.tile .d{font-size:22px}td,th{padding:6px 3px}.kart{padding:14px 12px}.oranlar input{width:44px}.sayfa{padding:18px 10px 50px}}
+
+  /* lacivert tema */
+  .ust{background:linear-gradient(90deg,#082c66,#0b3a82 55%,#0f4fa8);color:#fff;border-radius:14px;padding:12px 16px;box-shadow:0 4px 14px #0b3a8230}
+  .ust h1{color:#fff} .ust .alt,.ust .durum,.ust .kucuk{color:#c7d6ee}
+  .ust button,.ust select,.ust input{background:#ffffff1f;border-color:#ffffff40;color:#fff}
+  .ust select option{color:#0d1b33}
+  button.ana{background:#0b3a82;border-color:#0b3a82;color:#fff}
+  .kart h2{color:#0b3a82}
+</style>
+</head>
+<body>
+<div class="sayfa">
+  <div class="ust">
+    <img src="/icon-192.png" alt="">
+    <div><h1>🎯 Spor Toto Robotu</h1><div class="alt" id="altBaslik">Haftalık program · bütçeye göre en iyi tek/çift/üçlü seçimi</div></div>
+    <div class="sp"></div>
+    <span class="durum" id="durumYazi"></span>
+    <button onclick="resmiCek(false)" id="resmiBtn">📥 Resmi programı çek</button>
+    <button onclick="yenile(true)">↻ Olasılıkları tazele</button>
+    <a href="/" style="text-decoration:none"><button>← Canlı analiz</button></a>
+  </div>
+
+  <div class="bilgi">
+    <b>Dürüst not:</b> 15'te 15 (ve 13'te 13) kimse tarafından garanti edilemez. Robot, bütçenize göre hangi maçın tek, çift ya da üçlü oynanacağını
+    <b>matematiksel olarak en iyi</b> şekilde seçer: tüm maçları tutturma ihtimalini en yükseğe çıkarır ve 14, 13, 12 doğru ihtimallerini gösterir.
+    İkramiye kademeleri: <b>15 · 14 · 13 · 12 doğru</b>. Ertelenen maçın sonucu noter huzurunda çekilişle belirlenir.
+  </div>
+
+  <!-- PROGRAM YÜKLEME -->
+  <details class="kart" id="programKart">
+    <summary style="font-size:15px;font-weight:700;color:var(--text-primary)">📋 Programı elle yükle (yedek yol)</summary>
+    <p class="aciklama" style="margin-top:8px">Robot programı her hafta sportoto.gov.tr resmi listesinden kendisi çeker. Siteye ulaşılamazsa buradan
+      bültenin ekran görüntüsünü yükleyin ya da maçları her satıra bir maç olacak şekilde yapıştırın
+      (ör. <code>1 Galatasaray - Kasımpaşa 07.12</code>). Robot maçları canlı veriyle eşleştirip olasılıkları hesaplar.</p>
+    <textarea id="programMetin" placeholder="1 Galatasaray - Kasımpaşa&#10;2 Fenerbahçe - Konyaspor&#10;3 Rizespor - Beşiktaş&#10;..."></textarea>
+    <div class="satir" style="margin-top:10px">
+      <input id="haftaAd" placeholder="Hafta adı (isteğe bağlı)" style="width:200px">
+      <label class="kucuk">Kapanış: <input id="kapanis" type="datetime-local"></label>
+      <label><input type="file" id="resim" accept="image/*" style="display:none" onchange="resimSecildi(this)">
+        <span style="border:1px solid var(--line);border-radius:9px;padding:7px 11px;cursor:pointer;background:var(--surface-1)">📷 Ekran görüntüsü</span></label>
+      <span class="kucuk" id="resimAd"></span>
+      <div style="flex:1"></div>
+      <button class="ana" id="yukleBtn" onclick="programYukle()">Programı yükle ve analiz et</button>
+    </div>
+  </details>
+
+  <div id="hesapBant" class="bilgi" style="display:none;background:var(--accent-bg);color:#123c6b"></div>
+  <div id="icerik"><div class="kart bos">Bu haftanın Spor Toto programı resmi siteden getiriliyor…</div></div>
+</div>
+<div id="bildirim"></div>
+
+<script>
+let VERI = null, RESIM = null, ACIK_ORAN = new Set();
+const $ = s => document.querySelector(s);
+const yuzde = (p, h = 1) => p == null ? "–" : (p * 100 < 0.1 && p > 0 ? "<0,1" : (p * 100).toFixed(h).replace(".", ",")) + "%";
+const tl = x => (Math.round(x * 100) / 100).toLocaleString("tr-TR") + " TL";
+const birKac = p => { if (!p) return "–"; if (p >= 0.5) return yuzde(p); const n = Math.round(1 / p); return "1/" + n.toLocaleString("tr-TR"); };
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function bildir(m) { const b = $("#bildirim"); b.textContent = m; b.style.opacity = 1; clearTimeout(bildir.t); bildir.t = setTimeout(() => b.style.opacity = 0, 3200); }
+
+function ayarOku() {
+  try { return JSON.parse(localStorage.getItem("toto_ayar") || "{}"); } catch (e) { return {}; }
+}
+function ayarYaz(a) { try { localStorage.setItem("toto_ayar", JSON.stringify(a)); } catch (e) {} }
+
+async function yukle(param = "") {
+  try {
+    const r = await fetch("/api/toto" + param);
+    VERI = await r.json();
+    if (VERI.hata) throw new Error(VERI.hata);
+    ciz();
+  } catch (e) { $("#durumYazi").textContent = "Bağlantı hatası: " + e.message; }
+}
+
+async function yenile(zorla) {
+  if (zorla) { await fetch("/api/toto/guncelle", {method: "POST", body: "{}"}); bildir("Olasılıklar arka planda tazeleniyor…"); }
+  setTimeout(() => yukle(), zorla ? 2500 : 0);
+}
+
+function resimSecildi(inp) {
+  const f = inp.files[0]; if (!f) return;
+  $("#resimAd").textContent = f.name;
+  const img = new Image(), fr = new FileReader();
+  fr.onload = () => { img.onload = () => {
+      const k = Math.min(1, 1800 / Math.max(img.width, img.height)), c = document.createElement("canvas");
+      c.width = img.width * k; c.height = img.height * k; c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+      RESIM = c.toDataURL("image/jpeg", 0.88);
+    }; img.src = fr.result; };
+  fr.readAsDataURL(f);
+}
+
+async function programYukle() {
+  const metin = $("#programMetin").value.trim();
+  if (!metin && !RESIM) return bildir("Önce program metnini yapıştırın ya da ekran görüntüsü seçin.");
+  if (VERI?.durum?.maclar?.length && !confirm("Mevcut hafta arşivlenip yeni program yüklenecek. Devam edilsin mi?")) return;
+  const b = $("#yukleBtn"); b.disabled = true; b.textContent = "Maçlar eşleştiriliyor ve hesaplanıyor… (1-2 dk sürebilir)";
+  try {
+    const r = await (await fetch("/api/toto/program", {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({metin, resim: RESIM, hafta: $("#haftaAd").value || null,
+                            kapanis: $("#kapanis").value ? $("#kapanis").value.replace("T", " ") : null})})).json();
+    if (!r.ok) { bildir(r.mesaj || "Yüklenemedi"); return; }
+    bildir(`${r.mac_sayisi} maç yüklendi` + (r.eslesmeyen.length ? ` · ${r.eslesmeyen.length} maç eşleşmedi, oran girin` : ""));
+    $("#programKart").open = false; RESIM = null; $("#resimAd").textContent = "";
+    await yukle("?yenileme=0");
+  } catch (e) { bildir("Hata: " + e.message); }
+  finally { b.disabled = false; b.textContent = "Programı yükle ve analiz et"; }
+}
+
+let RESMI_DENENDI = false;
+async function tarayicidanResmi() {           // sunucu siteye ulaşamazsa: tarayıcı doğrudan resmi veriyi alır
+  const B = "https://webapi.sportoto.gov.tr/", g = u => fetch(B + u).then(r => r.json());
+  const bugun = new Date(), y = bugun.getFullYear(), sezon = bugun.getMonth() >= 6 ? `${y}/${y + 1}` : `${y - 1}/${y}`;
+  const adlar = ((await g(`api/GameRound/GetGameRoundNamesByYear?year=${sezon}`)).object || []).filter(a => a.isPublished !== false);
+  if (!adlar.length) throw new Error("Bu sezon yayımlanmış program yok");
+  const no = a => parseInt(a.name) || -1;
+  const son = adlar.reduce((a, b) => (no(b) > no(a) || (no(b) === no(a) && b.id > a.id)) ? b : a);
+  const nesneler = (await g(`api/GameMatch/GetGameMatches/?gameRoundId=${son.id}`)).object || [];
+  let kapanis = null;
+  try { const r = ((await g("api/GameRound")).object || []).find(x => x.id === son.id); kapanis = r && r.roundCloseDate ? r.roundCloseDate.replace("T", " ").slice(0, 16) : null; } catch (e) {}
+  return {resmi_id: son.id, hafta: `${sezon} ${son.name}`, kapanis, nesneler};
+}
+
+async function resmiCek(zorla) {
+  RESMI_DENENDI = true;
+  const b = $("#resmiBtn"); b.disabled = true; b.textContent = "⏳ Resmi program alınıyor…";
+  const gonder = veri => fetch("/api/toto/resmi", {method: "POST", headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({zorla, veri})}).then(r => r.json());
+  try {
+    let r = await gonder(null);
+    if (!r.ok && r.sunucu_erisemedi) r = await gonder(await tarayicidanResmi());
+    if (!r.ok) throw new Error(r.mesaj || "alınamadı");
+    bildir(r.yeni ? `${r.hafta}: ${r.mac_sayisi} maç yüklendi. Olasılıklar hesaplanıyor…` :
+           (r.islenen_sonuc ? `${r.islenen_sonuc} maçın resmi sonucu işlendi.` : `${r.hafta} güncel.`));
+    await yukle("?yenileme=0");
+  } catch (e) {
+    bildir("Resmi program alınamadı: " + e.message + ". Elle yükleyebilirsiniz.");
+    $("#programKart").open = true;
+    if (!VERI?.durum?.maclar?.length) $("#icerik").innerHTML = `<div class="kart bos">Resmi siteye ulaşılamadı. Yukarıdan programı elle yükleyin.</div>`;
+  } finally { b.disabled = false; b.textContent = "📥 Resmi programı çek"; }
+}
+
+async function macGonder(veri) {
+  await fetch("/api/toto/mac", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(veri)});
+  await yukle("?yenileme=0");
+}
+
+function kilitle(sira, s) {
+  const m = VERI.durum.maclar.find(x => x.sira === sira);
+  let z = new Set(m.zorunlu || []);
+  z.has(s) ? z.delete(s) : z.add(s);
+  macGonder({sira, zorunlu: [...z]});
+}
+
+function oranKaydet(sira) {
+  const o = {};
+  for (const k of ["1", "0", "2"]) { const v = document.getElementById(`o_${sira}_${k}`).value.replace(",", "."); if (v) o[k] = parseFloat(v); }
+  macGonder({sira, oranlar: o});
+}
+
+function butceUygula() {
+  const butce = parseFloat($("#butce").value), fiyat = parseFloat($("#fiyat").value.replace(",", "."));
+  if (!(butce > 0) || !(fiyat > 0)) return bildir("Bütçe ve kolon fiyatını girin.");
+  ayarYaz({butce, fiyat});
+  yukle(`?yenileme=0&butce=${butce}&fiyat=${fiyat}`);
+}
+
+function butceSec(tutar) { $("#butce").value = tutar; butceUygula(); }
+
+async function oyna() {
+  const h = VERI.hesap;
+  if (!confirm(`Bu kuponu (${h.kolon} kolon, ${tl(h.tutar)}) oynadığınız kupon olarak kaydedeyim mi? Maçlar oynandıkça kaç doğru gittiğini takip edeceğim.`)) return;
+  const r = await (await fetch("/api/toto/oyna", {method: "POST", headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({secimler: h.secimler, tutar: h.tutar, kolon: h.kolon})})).json();
+  bildir(r.mesaj); yukle("?yenileme=0");
+}
+
+function kolonIndir() {
+  const h = VERI.hesap, d = VERI.durum;
+  const bas = d.maclar.map(m => `${m.sira}. ${m.ev} - ${m.dep}`).join("\n");
+  const txt = `Spor Toto · ${d.hafta || ""}\n${bas}\n\nToplam ${h.kolon_toplam} kolon\n` + h.kolonlar.map((k, i) => `${String(i + 1).padStart(4)}: ${k}`).join("\n") +
+    (h.kolon_toplam > h.kolonlar.length ? `\n… (ilk ${h.kolonlar.length} kolon gösterildi)` : "");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([txt], {type: "text/plain;charset=utf-8"})); a.download = "spor_toto_kolonlar.txt"; a.click();
+}
+
+function sureMetni(iso) {
+  if (!iso) return null;
+  const t = new Date(iso.length <= 16 ? iso.replace(" ", "T") : iso);
+  if (isNaN(t)) return iso;
+  const fark = t - new Date();
+  const tarih = t.toLocaleString("tr-TR", {weekday: "short", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit"});
+  if (fark <= 0) return `${tarih} · kapandı`;
+  const s = Math.floor(fark / 3600000), dk = Math.floor(fark / 60000) % 60;
+  return `${tarih} · ${s >= 24 ? Math.floor(s / 24) + " gün " + (s % 24) + " sa" : s + " sa " + dk + " dk"} kaldı`;
+}
+
+function ciz() {
+  const d = VERI.durum, h = VERI.hesap;
+  const guncel = d.guncelleme ? new Date(d.guncelleme * 1000).toLocaleTimeString("tr-TR", {hour: "2-digit", minute: "2-digit"}) : "–";
+  $("#durumYazi").textContent = (VERI.yenileniyor ? "⏳ tazeleniyor · " : "") + "son hesap " + guncel;
+  const bant = $("#hesapBant");
+  if (VERI.yenileniyor) {
+    bant.style.display = ""; bant.innerHTML = "⏳ <b>Robot çalışıyor:</b> maçlar canlı veriyle eşleştiriliyor, her maç için model ve piyasa oranları hesaplanıyor. Bu ilk seferde 1-3 dakika sürebilir; sayfa kendiliğinden güncellenecek.";
+    clearTimeout(ciz.t); ciz.t = setTimeout(() => yukle("?yenileme=0"), 5000);
+  } else bant.style.display = "none";
+  if (!d.maclar || !d.maclar.length || h.bos) { if (!RESMI_DENENDI) resmiCek(false); return; }
+  const n = h.n, ayar = ayarOku();
+  $("#altBaslik").textContent = `${d.hafta || "Bu hafta"} · ${n} maç` + (d.kapanis ? ` · kapanış ${sureMetni(d.kapanis)}` : "") +
+    (d.resmi_id ? " · kaynak: sportoto.gov.tr" : "");
+  const secMap = Object.fromEntries(h.secimler.map(s => [s.id, s]));
+  const oyn = d.oynanan ? Object.fromEntries(d.oynanan.secimler.map(s => [s.id, s.sonuclar])) : null;
+  const k = h.kademe;
+
+  let html = `
+  <div class="kart"><div class="satir">
+    <label>Bütçe <input id="butce" type="number" min="1" step="1" style="width:110px" value="${h.ayar.butce}"> TL</label>
+    <label>Kolon fiyatı <input id="fiyat" style="width:70px" value="${String(h.ayar.kolon_fiyat).replace(".", ",")}"> TL</label>
+    <button class="ana" onclick="butceUygula()">Hesapla</button>
+    <span class="kucuk">En fazla ${h.max_kolon.toLocaleString("tr-TR")} kolon. Kolon fiyatını Spor Toto kuponundaki güncel fiyata göre düzeltin.</span>
+  </div></div>
+  <div class="kpi">
+    <div class="tile"><div class="e">Kupon</div><div class="d">${h.kolon.toLocaleString("tr-TR")} kolon</div><div class="a">${tl(h.tutar)} · ${h.secimler.filter(s => s.tur === "çift").length} çift, ${h.secimler.filter(s => s.tur === "üçlü").length} üçlü</div></div>
+    <div class="tile vurgu"><div class="e">${n}'te ${n}</div><div class="d">${yuzde(h.p_tam, 2)}</div><div class="a">≈ ${birKac(h.p_tam)} · tek kolon: ${birKac(h.tek_kolon_p)}</div></div>
+    ${[n - 1, n - 2, n - 3].filter(x => x >= 1).map(x => `<div class="tile"><div class="e">En az ${x} doğru</div><div class="d">${yuzde(k[x])}</div><div class="a">≈ ${birKac(k[x])}</div></div>`).join("")}
+    <div class="tile"><div class="e">Beklenen doğru</div><div class="d">${h.beklenen_dogru.toFixed(1).replace(".", ",")}</div><div class="a">${n} maç içinde</div></div>
+  </div>`;
+
+  if (h.tazelik && h.tazelik.maclar.length) {
+    html += `<div class="kart" style="border-left:5px solid #d97706"><h2>⚠️ Kuponu kapanıştan önce gözden geçirin</h2>
+      <p class="aciklama">Kuponu ${esc(h.tazelik.zaman || "")} tarihinde kaydettiniz; o zamandan beri şu maçlarda seçtiğiniz sonuçların tutma olasılığı belirgin düştü:</p>
+      <table><tbody>${h.tazelik.maclar.map(x => `<tr><td>${x.sira}</td><td>${esc(x.mac)}</td><td class="s">${yuzde(x.once)} → <b>${yuzde(x.simdi)}</b></td></tr>`).join("")}</tbody></table>
+      <p class="kucuk">Kadro, sakatlık ya da oran değişimi olabilir. "Önerilen kupon" güncel olasılıklarla yeniden hesaplandı; karşılaştırıp karar verin.</p></div>`;
+  }
+  if (h.denetim && h.denetim.biten) {
+    const dn = h.denetim, oy = x => x ? x.join("/") : "–";
+    html += `<div class="kart" style="border-left:5px solid #0b3a82"><h2>🔎 Hafta denetimi (kapanıştaki olasılıklarla)</h2>
+      ${(dn.yorum || []).map(t => `<p class="aciklama" style="margin:4px 0">• ${esc(t)}</p>`).join("")}
+      <div class="kpi" style="margin-top:8px">
+        ${d.oynanan ? `<div class="tile"><div class="e">Oynanan kupon</div><div class="d">${dn.oyn_tutan}/${dn.biten}</div><div class="a">beklenen ~${dn.oyn_bek.toFixed(1).replace(".", ",")} · en fazla ${dn.oyn_en_fazla}/${dn.n}</div></div>` : ""}
+        <div class="tile"><div class="e">Robotun kapanış önerisi</div><div class="d">${dn.onr_tutan}/${dn.biten}</div><div class="a">beklenen ~${dn.onr_bek.toFixed(1).replace(".", ",")}</div></div>
+        <div class="tile"><div class="e">Tek tahmin (favori)</div><div class="d">${dn.fav_tutan}/${dn.biten}</div><div class="a">beklenen ~${dn.fav_bek.toFixed(1).replace(".", ",")}</div></div>
+        <div class="tile"><div class="e">Beraberlik</div><div class="d">${dn.ber}/${dn.biten}</div><div class="a">beklenen ~${dn.ber_bek.toFixed(1).replace(".", ",")}</div></div>
+      </div>
+      <table style="margin-top:8px"><thead><tr><th>#</th><th>Maç</th><th class="s">1 · 0 · 2 (kapanış)</th><th class="s">Oynanan</th><th class="s gizle-m">Robot</th><th class="s">Sonuç</th></tr></thead><tbody>
+      ${dn.satirlar.map(r => `<tr><td>${r.sira}</td><td>${esc(r.mac)}</td><td class="s kucuk">${["1","0","2"].map(k => `<span style="${k === r.fav ? "font-weight:700" : ""}">${Math.round(r.p[k] * 100)}</span>`).join(" · ")}</td>
+        <td class="s">${oy(r.oynanan)}</td><td class="s gizle-m">${oy(r.oneri)}</td>
+        <td class="s">${r.sonuc ? `${r.oyn_tuttu === true ? "✅" : r.oyn_tuttu === false ? "❌" : ""} <b>${r.sonuc}</b> <span class="kucuk">${esc(r.skor || "")}</span>` : "⏳"}</td></tr>`).join("")}
+      </tbody></table>
+      <p class="kucuk">Kapanıştaki olasılık = kupon kapanmadan önceki son hesap (sonradan değiştirilmez). Kalın yazılan sonuç o maçın favorisiydi.</p></div>`;
+  }
+  if (h.canli_takip) {
+    const c = h.canli_takip;
+    html += `<div class="kart"><h2>📡 Oynadığınız kupon · canlı takip</h2>
+      <p class="aciklama">${c.biten} maç bitti · ${c.tutan} tuttu${c.yatan.length ? " · yatan: " + c.yatan.map(y => typeof y === "object" ? (y.id ?? y.sira) : y).join(", ") + ". maç" : " · yatan yok"}</p>
+      <div class="satir">${Object.entries(c.p_kademe).sort((a, b) => b[0] - a[0]).map(([kk, p]) => `<span class="chip ${p > 0.5 ? "k" : p > 0 ? "i" : "x"}">${kk} doğru: ${yuzde(p)}</span>`).join("")}</div></div>`;
+  } else if (d.oynanan) {
+    html += `<div class="kart"><h2>📡 Oynadığınız kupon kaydedildi</h2><p class="aciklama">${d.oynanan.zaman} · ${d.oynanan.kolon} kolon. Maçlar bittikçe kaç doğru gittiği burada görünecek.</p></div>`;
+  }
+
+  html += `<div class="kart"><div class="satir"><h2 style="flex:1">🧮 Önerilen kupon</h2>
+      <button onclick="kolonIndir()">⬇ Kolonları indir (.txt)</button><button class="ana" onclick="oyna()">✅ Bu kuponu oynadım</button></div>
+    <p class="aciklama">Mavi kutular robotun seçtiği sonuçlar. Bir sonucu <b>sabitlemek</b> için kutusuna tıklayın (siyah çerçeve); robot kalanları buna göre yeniden dağıtır.
+      Yüzdeler model + piyasa oranlarıyla hesaplanır; hafta boyunca ve maç oynanırken güncellenir.</p>
+    <table><thead><tr><th>#</th><th>Maç</th><th>1 · 0 · 2</th><th>Seçim</th><th class="s gizle-m">Tutma</th><th class="gizle-m">Durum</th></tr></thead><tbody>`;
+  for (const m of d.maclar) {
+    const s = secMap[m.sira] || {sonuclar: [], tur: "tek", kapsama: 0};
+    const z = new Set(m.zorunlu || []);
+    const kutu = x => {
+      let cls = "ob";
+      if (s.sonuclar.includes(x)) cls += " sec";
+      if (z.has(x)) cls += " kilit";
+      if (m.sonuc) cls += m.sonuc === x ? " dogru" : " yanlis";
+      const p = m.p ? m.p[x] : 0;
+      return `<div class="${cls}" title="Sabitle / kaldır" onclick="kilitle(${m.sira},'${x}')"><b>${x}</b><small>${yuzde(p, 0)}</small><span class="bar" style="width:${Math.round(p * 100)}%"></span></div>`;
+    };
+    let durum = "";
+    if (m.sonuc) {
+      const ok = oyn ? (oyn[m.sira] || []).includes(m.sonuc) : s.sonuclar.includes(m.sonuc);
+      durum = `<span class="chip ${ok ? "k" : "x"}">${m.skor || ""} → ${m.sonuc} ${ok ? "✓" : "✗"}</span>`;
+    } else if (["1H", "HT", "2H", "ET", "P", "BT", "LIVE"].includes(m.durum)) {
+      durum = `<span class="chip i">🔴 ${m.dakika || ""}' ${m.skor || ""}</span>`;
+    } else if (m.baslama || m.tarih) {
+      durum = m.baslama ? `<span class="kucuk">${new Date(m.baslama).toLocaleString("tr-TR", {weekday: "short", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit"})}</span>` : `<span class="kucuk">${m.tarih} ${m.saat || ""}</span>`;
+    }
+    const turCls = {"tek": "tek", "çift": "cift", "üçlü": "uclu"}[s.tur] || "tek";
+    const oranAcik = ACIK_ORAN.has(m.sira) || !m.fid;
+    html += `<tr><td>${m.sira}</td>
+      <td><div class="mac">${m.logo_ev ? `<img src="${esc(m.logo_ev)}" alt="">` : ""}<b>${esc(m.ev)}</b> – ${m.logo_dep ? `<img src="${esc(m.logo_dep)}" alt="">` : ""}<b>${esc(m.dep)}</b>
+        <span class="lig">${esc(m.lig || "")}${m.kaynak ? " · " + esc(m.kaynak) : ""}${m.api_ev && m.fid ? ` · eşleşme: ${esc(m.api_ev)} – ${esc(m.api_dep)}` : ""}</span></div>
+        ${m.piyasa_p && m.model_p && !m.sonuc ? `<div class="kucuk">piyasa ${["1","0","2"].map(x => Math.round(m.piyasa_p[x]*100)).join("/")} · model ${["1","0","2"].map(x => Math.round(m.model_p[x]*100)).join("/")}</div>` : ""}
+        ${m.uyari ? `<div class="uyari">⚠ ${esc(m.uyari)}</div>` : ""}
+        <details ${oranAcik ? "open" : ""} ontoggle="this.open?ACIK_ORAN.add(${m.sira}):ACIK_ORAN.delete(${m.sira})"><summary>İddaa/Toto oranı gir</summary>
+          <div class="oranlar satir" style="gap:4px;margin-top:4px">${["1", "0", "2"].map(x => `<label class="kucuk">${x} <input id="o_${m.sira}_${x}" value="${m.oranlar && m.oranlar[x] ? m.oranlar[x] : ""}" inputmode="decimal"></label>`).join("")}
+          <button style="padding:3px 8px;font-size:12px" onclick="oranKaydet(${m.sira})">Kaydet</button></div></details></td>
+      <td><div class="olas">${kutu("1")}${kutu("0")}${kutu("2")}</div></td>
+      <td><span class="chip ${turCls}">${s.sonuclar.join("") || "–"} · ${s.tur}</span></td>
+      <td class="s gizle-m">${yuzde(s.kapsama, 0)}</td><td class="gizle-m">${durum}</td></tr>`;
+  }
+  html += `</tbody></table></div>`;
+
+  // Bütçe tablosu
+  html += `<div class="izgara"><div class="kart"><h2>💰 Bütçe – olasılık tablosu</h2>
+    <p class="aciklama">Her bütçe için en iyi tek/çift/üçlü dağılımı. Satıra tıklayınca o bütçeyle hesaplar.</p>
+    <table><thead><tr><th class="s">Tutar</th><th class="s">Kolon</th><th>Ç/Ü</th><th class="s">${n}/${n}</th><th class="s">≥${n - 1}</th><th class="s">≥${n - 2}</th></tr></thead><tbody>
+    ${h.butce_tablosu.filter((r, i, a) => i === 0 || r.kolon !== a[i - 1].kolon).map(r => `<tr class="${r.kolon === h.kolon ? "secili" : ""}" style="cursor:pointer" onclick="butceSec(${r.tutar})">
+      <td class="s">${tl(r.tutar)}</td><td class="s">${r.kolon.toLocaleString("tr-TR")}</td><td>${r.cift}/${r.uclu}</td>
+      <td class="s"><b>${yuzde(r.p_tam, 2)}</b></td><td class="s">${yuzde(r.p_en_az_n_1)}</td><td class="s">${yuzde(r.p_en_az_n_2)}</td></tr>`).join("")}
+    </tbody></table></div>`;
+
+  // Banko / riskli
+  const bitenSet = new Set(d.maclar.filter(m => m.sonuc).map(m => m.sira));
+  const br = {banko: h.banko_riskli.banko.filter(b => !bitenSet.has(b.id)), riskli: h.banko_riskli.riskli.filter(b => !bitenSet.has(b.id))};
+  html += `<div class="kart"><h2>🧱 Banko ve riskli maçlar</h2>
+    <p class="aciklama">Banko: en olası sonucu %60 ve üzeri. Riskli: hiçbir sonuç %45'e ulaşmıyor (üçlüye aday).</p>
+    <div class="kucuk" style="margin-bottom:4px">BANKO ADAYLARI</div>
+    ${br.banko.length ? br.banko.map(b => `<div class="satir" style="justify-content:space-between;border-bottom:1px solid var(--grid);padding:4px 0"><span>${b.id}. ${esc(b.ev)} – ${esc(b.dep)}</span><span class="chip k">${b.en_olasi} · ${yuzde(b.p_en_olasi, 0)}</span></div>`).join("") : `<div class="kucuk">Bu hafta net banko yok.</div>`}
+    <div class="kucuk" style="margin:12px 0 4px">RİSKLİ (SÜRPRİZE AÇIK)</div>
+    ${br.riskli.length ? br.riskli.map(b => `<div class="satir" style="justify-content:space-between;border-bottom:1px solid var(--grid);padding:4px 0"><span>${b.id}. ${esc(b.ev)} – ${esc(b.dep)}</span><span class="chip x">en olası ${b.en_olasi} · ${yuzde(b.p_en_olasi, 0)}</span></div>`).join("") : `<div class="kucuk">Riskli maç yok.</div>`}
+  </div></div>`;
+
+  // Senaryolar
+  html += `<div class="kart"><h2>🔮 En olası senaryolar</h2>
+    <p class="aciklama">${n} maçın birlikte gerçekleşme ihtimali en yüksek ${h.senaryolar.length} sonuç dizisi (1 · 0 · 2 sırasıyla, maç 1'den ${n}'e).</p>
+    <table><thead><tr><th>#</th><th>Sonuç dizisi</th><th class="s">Olasılık</th><th class="s gizle-m">≈</th></tr></thead><tbody>
+    ${h.senaryolar.map(sc => `<tr><td>${sc.sira}</td><td class="dizi">${sc.dizi}</td><td class="s">${yuzde(sc.olasilik, 3)}</td><td class="s gizle-m">${birKac(sc.olasilik)}</td></tr>`).join("")}
+    </tbody></table></div>`;
+
+  // Karne
+  if (VERI.karne && VERI.karne.length) {
+    html += `<div class="kart"><h2>📒 Geçmiş haftalar</h2><table><thead><tr><th>Hafta</th><th class="s">Kolon</th><th class="s">Tutan maç</th><th class="s">Beklenen</th><th class="s gizle-m">Beraberlik</th><th>Not</th></tr></thead><tbody>
+      ${VERI.karne.slice().reverse().map(g => `<tr><td>${esc(g.hafta)}</td><td class="s">${g.oynanan ? g.oynanan.kolon : "–"}</td><td class="s">${g.sonuc.tutan_mac}/${g.sonuc.toplam_mac}</td>
+        <td class="s">${g.denetim ? "~" + (g.denetim.oyn_bek || 0).toFixed(1) : "–"}</td><td class="s gizle-m">${g.denetim ? g.denetim.ber + " (~" + g.denetim.ber_bek.toFixed(1) + ")" : "–"}</td><td class="kucuk">${esc(g.sonuc.mesaj || "")}</td></tr>`).join("")}
+      </tbody></table></div>`;
+  }
+  $("#icerik").innerHTML = html;
+}
+
+(function baslat() {
+  const a = ayarOku();
+  yukle(a.butce ? `?butce=${a.butce}&fiyat=${a.fiyat}` : "");
+  setInterval(() => { if (!document.hidden) yukle(); }, 60000);
+})();
+</script>
+</body>
+</html>

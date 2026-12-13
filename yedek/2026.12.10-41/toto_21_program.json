@@ -1,0 +1,1662 @@
+{
+ "maclar": [
+  {
+   "sira": 1,
+   "ev": "AEK Athens",
+   "dep": "Galatasaray",
+   "tarih": "2026-12-08",
+   "saat": "23:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/575.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/645.png",
+   "fid": 1635608,
+   "api_ev": "AEK Athens FC",
+   "api_dep": "Galatasaray",
+   "baslama": "2026-12-08T23:00:00+03:00",
+   "lig": "UEFA Champions League",
+   "eslesme_puan": 1.05,
+   "p": {
+    "1": 0.0,
+    "0": 1.0,
+    "2": 0.0
+   },
+   "kaynak": "bitti",
+   "tarihce": [
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.438,
+      "0": 0.239,
+      "2": 0.323
+     }
+    },
+    {
+     "zaman": "06.12 20:48",
+     "p": {
+      "1": 0.3934,
+      "0": 0.2517,
+      "2": 0.355
+     }
+    },
+    {
+     "zaman": "08.12 21:33",
+     "p": {
+      "1": 0.408,
+      "0": 0.2687,
+      "2": 0.3234
+     }
+    },
+    {
+     "zaman": "09.12 00:27",
+     "p": {
+      "1": 0.076,
+      "0": 0.2274,
+      "2": 0.6966
+     }
+    }
+   ],
+   "durum": "FT",
+   "dakika": 90,
+   "skor": "3-3",
+   "model_p": {
+    "1": 0.089,
+    "0": 0.245,
+    "2": 0.667
+   },
+   "piyasa_p": {
+    "1": 0.063,
+    "0": 0.21,
+    "2": 0.727
+   },
+   "sonuc": "0",
+   "kapanis_p": {
+    "1": 0.408,
+    "0": 0.2687,
+    "2": 0.3234
+   }
+  },
+  {
+   "sira": 2,
+   "ev": "AS Roma",
+   "dep": "Sporting Lizbon",
+   "tarih": "2026-12-08",
+   "saat": "23:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/497.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/228.png",
+   "fid": 1635615,
+   "api_ev": "AS Roma",
+   "api_dep": "Sporting CP",
+   "baslama": "2026-12-08T23:00:00+03:00",
+   "lig": "UEFA Champions League",
+   "eslesme_puan": 1.05,
+   "p": {
+    "1": 0.0,
+    "0": 1.0,
+    "2": 0.0
+   },
+   "kaynak": "bitti",
+   "tarihce": [
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.522,
+      "0": 0.226,
+      "2": 0.252
+     }
+    },
+    {
+     "zaman": "06.12 20:48",
+     "p": {
+      "1": 0.5867,
+      "0": 0.2143,
+      "2": 0.1991
+     }
+    },
+    {
+     "zaman": "08.12 21:33",
+     "p": {
+      "1": 0.5828,
+      "0": 0.2134,
+      "2": 0.2038
+     }
+    },
+    {
+     "zaman": "09.12 00:27",
+     "p": {
+      "1": 0.3065,
+      "0": 0.4895,
+      "2": 0.204
+     }
+    }
+   ],
+   "durum": "FT",
+   "dakika": 90,
+   "skor": "0-0",
+   "model_p": {
+    "1": 0.201,
+    "0": 0.548,
+    "2": 0.25
+   },
+   "piyasa_p": {
+    "1": 0.412,
+    "0": 0.43,
+    "2": 0.158
+   },
+   "sonuc": "0",
+   "kapanis_p": {
+    "1": 0.5828,
+    "0": 0.2134,
+    "2": 0.2038
+   }
+  },
+  {
+   "sira": 3,
+   "ev": "Aston Villa",
+   "dep": "Paris Saint Germain",
+   "tarih": "2026-12-08",
+   "saat": "23:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/66.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/85.png",
+   "fid": 1635618,
+   "api_ev": "Aston Villa",
+   "api_dep": "Paris Saint Germain",
+   "baslama": "2026-12-08T23:00:00+03:00",
+   "lig": "UEFA Champions League",
+   "eslesme_puan": 1.05,
+   "p": {
+    "1": 0.0,
+    "0": 1.0,
+    "2": 0.0
+   },
+   "kaynak": "bitti",
+   "tarihce": [
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.446,
+      "0": 0.271,
+      "2": 0.283
+     }
+    },
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.3467,
+      "0": 0.2178,
+      "2": 0.4356
+     }
+    },
+    {
+     "zaman": "06.12 20:48",
+     "p": {
+      "1": 0.2847,
+      "0": 0.2323,
+      "2": 0.483
+     }
+    },
+    {
+     "zaman": "08.12 21:33",
+     "p": {
+      "1": 0.2987,
+      "0": 0.2406,
+      "2": 0.4606
+     }
+    },
+    {
+     "zaman": "09.12 00:27",
+     "p": {
+      "1": 0.7225,
+      "0": 0.2127,
+      "2": 0.0647
+     }
+    }
+   ],
+   "durum": "FT",
+   "dakika": 90,
+   "skor": "1-1",
+   "model_p": {
+    "1": 0.785,
+    "0": 0.179,
+    "2": 0.037
+   },
+   "piyasa_p": {
+    "1": 0.661,
+    "0": 0.247,
+    "2": 0.093
+   },
+   "sonuc": "0",
+   "kapanis_p": {
+    "1": 0.2987,
+    "0": 0.2406,
+    "2": 0.4606
+   }
+  },
+  {
+   "sira": 4,
+   "ev": "Barcelona",
+   "dep": "Manchester City",
+   "tarih": "2026-12-08",
+   "saat": "23:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/529.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/50.png",
+   "fid": 1635626,
+   "api_ev": "Barcelona",
+   "api_dep": "Manchester City",
+   "baslama": "2026-12-08T23:00:00+03:00",
+   "lig": "UEFA Champions League",
+   "eslesme_puan": 1.05,
+   "p": {
+    "1": 1.0,
+    "0": 0.0,
+    "2": 0.0
+   },
+   "kaynak": "bitti",
+   "tarihce": [
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.446,
+      "0": 0.271,
+      "2": 0.283
+     }
+    },
+    {
+     "zaman": "06.12 20:48",
+     "p": {
+      "1": 0.5044,
+      "0": 0.2142,
+      "2": 0.2814
+     }
+    },
+    {
+     "zaman": "08.12 21:33",
+     "p": {
+      "1": 0.4807,
+      "0": 0.2292,
+      "2": 0.2901
+     }
+    },
+    {
+     "zaman": "09.12 00:27",
+     "p": {
+      "1": 0.7766,
+      "0": 0.1806,
+      "2": 0.0427
+     }
+    }
+   ],
+   "durum": "FT",
+   "dakika": 90,
+   "skor": "2-1",
+   "model_p": {
+    "1": 0.824,
+    "0": 0.153,
+    "2": 0.023
+   },
+   "piyasa_p": {
+    "1": 0.729,
+    "0": 0.208,
+    "2": 0.062
+   },
+   "sonuc": "1",
+   "kapanis_p": {
+    "1": 0.4807,
+    "0": 0.2292,
+    "2": 0.2901
+   }
+  },
+  {
+   "sira": 5,
+   "ev": "Manchester United",
+   "dep": "Leipzig",
+   "tarih": "2026-12-08",
+   "saat": "23:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/33.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/173.png",
+   "fid": 1635696,
+   "api_ev": "Manchester United",
+   "api_dep": "RB Leipzig",
+   "baslama": "2026-12-08T23:00:00+03:00",
+   "lig": "UEFA Champions League",
+   "eslesme_puan": 0.97,
+   "p": {
+    "1": 0.0,
+    "0": 1.0,
+    "2": 0.0
+   },
+   "kaynak": "bitti",
+   "tarihce": [
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.612,
+      "0": 0.193,
+      "2": 0.195
+     }
+    },
+    {
+     "zaman": "06.12 20:48",
+     "p": {
+      "1": 0.5198,
+      "0": 0.22,
+      "2": 0.2601
+     }
+    },
+    {
+     "zaman": "08.12 21:33",
+     "p": {
+      "1": 0.5132,
+      "0": 0.219,
+      "2": 0.2678
+     }
+    },
+    {
+     "zaman": "09.12 00:27",
+     "p": {
+      "1": 0.2637,
+      "0": 0.4586,
+      "2": 0.2776
+     }
+    }
+   ],
+   "durum": "FT",
+   "dakika": 90,
+   "skor": "1-1",
+   "model_p": {
+    "1": 0.249,
+    "0": 0.487,
+    "2": 0.264
+   },
+   "piyasa_p": {
+    "1": 0.278,
+    "0": 0.43,
+    "2": 0.291
+   },
+   "sonuc": "0",
+   "kapanis_p": {
+    "1": 0.5132,
+    "0": 0.219,
+    "2": 0.2678
+   }
+  },
+  {
+   "sira": 6,
+   "ev": "Napoli",
+   "dep": "Club Brugge",
+   "tarih": "2026-12-08",
+   "saat": "23:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/492.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/569.png",
+   "fid": 1635699,
+   "api_ev": "Napoli",
+   "api_dep": "Club Brugge KV",
+   "baslama": "2026-12-08T23:00:00+03:00",
+   "lig": "UEFA Champions League",
+   "eslesme_puan": 1.05,
+   "p": {
+    "1": 1.0,
+    "0": 0.0,
+    "2": 0.0
+   },
+   "kaynak": "bitti",
+   "tarihce": [
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.446,
+      "0": 0.271,
+      "2": 0.283
+     }
+    },
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.452,
+      "0": 0.225,
+      "2": 0.323
+     }
+    },
+    {
+     "zaman": "06.12 20:48",
+     "p": {
+      "1": 0.5029,
+      "0": 0.2296,
+      "2": 0.2675
+     }
+    },
+    {
+     "zaman": "08.12 21:33",
+     "p": {
+      "1": 0.4905,
+      "0": 0.2275,
+      "2": 0.282
+     }
+    },
+    {
+     "zaman": "09.12 00:27",
+     "p": {
+      "1": 0.2908,
+      "0": 0.4817,
+      "2": 0.2275
+     }
+    }
+   ],
+   "durum": "FT",
+   "dakika": 90,
+   "skor": "2-1",
+   "model_p": {
+    "1": 0.235,
+    "0": 0.53,
+    "2": 0.235
+   },
+   "piyasa_p": {
+    "1": 0.347,
+    "0": 0.433,
+    "2": 0.22
+   },
+   "sonuc": "1",
+   "kapanis_p": {
+    "1": 0.4905,
+    "0": 0.2275,
+    "2": 0.282
+   }
+  },
+  {
+   "sira": 7,
+   "ev": "Real Betis",
+   "dep": "Como 1907",
+   "tarih": "2026-12-09",
+   "saat": "20:45",
+   "logo_ev": "https://media.api-sports.io/football/teams/543.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/895.png",
+   "fid": 1635637,
+   "api_ev": "Real Betis",
+   "api_dep": "Como",
+   "baslama": "2026-12-09T20:45:00+03:00",
+   "lig": "UEFA Champions League",
+   "eslesme_puan": 1.05,
+   "p": {
+    "1": 0.0,
+    "0": 1.0,
+    "2": 0.0
+   },
+   "kaynak": "bitti",
+   "tarihce": [
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.3313,
+      "0": 0.2272,
+      "2": 0.4414
+     }
+    },
+    {
+     "zaman": "06.12 20:48",
+     "p": {
+      "1": 0.3485,
+      "0": 0.2475,
+      "2": 0.404
+     }
+    },
+    {
+     "zaman": "08.12 21:33",
+     "p": {
+      "1": 0.3487,
+      "0": 0.2473,
+      "2": 0.4041
+     }
+    }
+   ],
+   "durum": "FT",
+   "dakika": 90,
+   "skor": "0-0",
+   "model_p": {
+    "1": 0.31,
+    "0": 0.222,
+    "2": 0.469
+   },
+   "piyasa_p": {
+    "1": 0.358,
+    "0": 0.254,
+    "2": 0.388
+   },
+   "sonuc": "0",
+   "zorunlu": [
+    "0"
+   ],
+   "kapanis_p": {
+    "1": 0.3487,
+    "0": 0.2473,
+    "2": 0.4041
+   }
+  },
+  {
+   "sira": 8,
+   "ev": "Arsenal",
+   "dep": "Real Madrid",
+   "tarih": "2026-12-09",
+   "saat": "23:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/42.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/541.png",
+   "fid": 1635610,
+   "api_ev": "Arsenal",
+   "api_dep": "Real Madrid",
+   "baslama": "2026-12-09T23:00:00+03:00",
+   "lig": "UEFA Champions League",
+   "eslesme_puan": 1.05,
+   "p": {
+    "1": 0.0,
+    "0": 0.0,
+    "2": 1.0
+   },
+   "kaynak": "bitti",
+   "tarihce": [
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.448,
+      "0": 0.231,
+      "2": 0.321
+     }
+    },
+    {
+     "zaman": "06.12 20:48",
+     "p": {
+      "1": 0.44,
+      "0": 0.2373,
+      "2": 0.3226
+     }
+    },
+    {
+     "zaman": "08.12 21:33",
+     "p": {
+      "1": 0.4376,
+      "0": 0.2429,
+      "2": 0.3195
+     }
+    },
+    {
+     "zaman": "09.12 00:27",
+     "p": {
+      "1": 0.4411,
+      "0": 0.2448,
+      "2": 0.314
+     }
+    }
+   ],
+   "durum": "FT",
+   "dakika": 90,
+   "skor": "2-4",
+   "model_p": {
+    "1": 0.437,
+    "0": 0.242,
+    "2": 0.321
+   },
+   "piyasa_p": {
+    "1": 0.442,
+    "0": 0.246,
+    "2": 0.312
+   },
+   "sonuc": "2",
+   "kapanis_p": {
+    "1": 0.4376,
+    "0": 0.2429,
+    "2": 0.3195
+   }
+  },
+  {
+   "sira": 9,
+   "ev": "B. Dortmund",
+   "dep": "Inter",
+   "tarih": "2026-12-09",
+   "saat": "23:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/165.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/505.png",
+   "fid": 1635650,
+   "api_ev": "Borussia Dortmund",
+   "api_dep": "Inter",
+   "baslama": "2026-12-09T23:00:00+03:00",
+   "lig": "UEFA Champions League",
+   "eslesme_puan": 1.05,
+   "p": {
+    "1": 1.0,
+    "0": 0.0,
+    "2": 0.0
+   },
+   "kaynak": "bitti",
+   "tarihce": [
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.398,
+      "0": 0.251,
+      "2": 0.351
+     }
+    },
+    {
+     "zaman": "06.12 20:48",
+     "p": {
+      "1": 0.3818,
+      "0": 0.2563,
+      "2": 0.3619
+     }
+    },
+    {
+     "zaman": "08.12 21:33",
+     "p": {
+      "1": 0.3809,
+      "0": 0.2549,
+      "2": 0.3642
+     }
+    },
+    {
+     "zaman": "09.12 00:27",
+     "p": {
+      "1": 0.3831,
+      "0": 0.2538,
+      "2": 0.3631
+     }
+    }
+   ],
+   "durum": "FT",
+   "dakika": 90,
+   "skor": "2-1",
+   "model_p": {
+    "1": 0.406,
+    "0": 0.26,
+    "2": 0.334
+   },
+   "piyasa_p": {
+    "1": 0.377,
+    "0": 0.252,
+    "2": 0.37
+   },
+   "sonuc": "1",
+   "kapanis_p": {
+    "1": 0.3809,
+    "0": 0.2549,
+    "2": 0.3642
+   }
+  },
+  {
+   "sira": 10,
+   "ev": "LASK",
+   "dep": "Fenerbahçe",
+   "tarih": "2026-12-09",
+   "saat": "23:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/1026.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/611.png",
+   "fid": 1635676,
+   "api_ev": "Lask Linz",
+   "api_dep": "Fenerbahçe",
+   "baslama": "2026-12-09T23:00:00+03:00",
+   "lig": "UEFA Champions League",
+   "eslesme_puan": 0.97,
+   "p": {
+    "1": 0.0,
+    "0": 1.0,
+    "2": 0.0
+   },
+   "kaynak": "bitti",
+   "tarihce": [
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.46,
+      "0": 0.229,
+      "2": 0.311
+     }
+    },
+    {
+     "zaman": "06.12 20:48",
+     "p": {
+      "1": 0.3764,
+      "0": 0.2524,
+      "2": 0.3712
+     }
+    },
+    {
+     "zaman": "08.12 21:33",
+     "p": {
+      "1": 0.3786,
+      "0": 0.2476,
+      "2": 0.3738
+     }
+    }
+   ],
+   "durum": "FT",
+   "dakika": 90,
+   "skor": "2-2",
+   "model_p": {
+    "1": 0.541,
+    "0": 0.219,
+    "2": 0.24
+   },
+   "piyasa_p": {
+    "1": 0.338,
+    "0": 0.255,
+    "2": 0.407
+   },
+   "sonuc": "0",
+   "kapanis_p": {
+    "1": 0.3786,
+    "0": 0.2476,
+    "2": 0.3738
+   }
+  },
+  {
+   "sira": 11,
+   "ev": "PSV",
+   "dep": "Atletico Madrid",
+   "tarih": "2026-12-09",
+   "saat": "23:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/197.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/530.png",
+   "fid": 1635706,
+   "api_ev": "PSV Eindhoven",
+   "api_dep": "Atletico Madrid",
+   "baslama": "2026-12-09T23:00:00+03:00",
+   "lig": "UEFA Champions League",
+   "eslesme_puan": 0.97,
+   "p": {
+    "1": 0.0,
+    "0": 1.0,
+    "2": 0.0
+   },
+   "kaynak": "bitti",
+   "tarihce": [
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.343,
+      "0": 0.257,
+      "2": 0.4
+     }
+    },
+    {
+     "zaman": "06.12 20:48",
+     "p": {
+      "1": 0.2998,
+      "0": 0.2447,
+      "2": 0.4556
+     }
+    },
+    {
+     "zaman": "08.12 21:33",
+     "p": {
+      "1": 0.3001,
+      "0": 0.2437,
+      "2": 0.4562
+     }
+    },
+    {
+     "zaman": "09.12 00:27",
+     "p": {
+      "1": 0.3,
+      "0": 0.244,
+      "2": 0.456
+     }
+    }
+   ],
+   "durum": "FT",
+   "dakika": 90,
+   "skor": "1-1",
+   "model_p": {
+    "1": 0.396,
+    "0": 0.286,
+    "2": 0.319
+   },
+   "piyasa_p": {
+    "1": 0.276,
+    "0": 0.234,
+    "2": 0.49
+   },
+   "sonuc": "0",
+   "kapanis_p": {
+    "1": 0.3001,
+    "0": 0.2437,
+    "2": 0.4562
+   }
+  },
+  {
+   "sira": 12,
+   "ev": "RC Lens",
+   "dep": "Bodo Glimt",
+   "tarih": "2026-12-09",
+   "saat": "23:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/116.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/327.png",
+   "fid": 1635680,
+   "api_ev": "Lens",
+   "api_dep": "Bodo/Glimt",
+   "baslama": "2026-12-09T23:00:00+03:00",
+   "lig": "UEFA Champions League",
+   "eslesme_puan": 1.05,
+   "p": {
+    "1": 1.0,
+    "0": 0.0,
+    "2": 0.0
+   },
+   "kaynak": "bitti",
+   "tarihce": [
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.334,
+      "0": 0.215,
+      "2": 0.451
+     }
+    },
+    {
+     "zaman": "06.12 20:48",
+     "p": {
+      "1": 0.3952,
+      "0": 0.2397,
+      "2": 0.3652
+     }
+    },
+    {
+     "zaman": "08.12 21:33",
+     "p": {
+      "1": 0.3798,
+      "0": 0.2379,
+      "2": 0.3824
+     }
+    }
+   ],
+   "durum": "FT",
+   "dakika": 90,
+   "skor": "4-0",
+   "model_p": {
+    "1": 0.257,
+    "0": 0.205,
+    "2": 0.538
+   },
+   "piyasa_p": {
+    "1": 0.41,
+    "0": 0.246,
+    "2": 0.343
+   },
+   "sonuc": "1",
+   "kapanis_p": {
+    "1": 0.3798,
+    "0": 0.2379,
+    "2": 0.3824
+   }
+  },
+  {
+   "sira": 13,
+   "ev": "Stuttgart",
+   "dep": "Lille",
+   "tarih": "2026-12-09",
+   "saat": "23:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/172.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/79.png",
+   "fid": 1635740,
+   "api_ev": "VfB Stuttgart",
+   "api_dep": "Lille",
+   "baslama": "2026-12-09T23:00:00+03:00",
+   "lig": "UEFA Champions League",
+   "eslesme_puan": 1.05,
+   "p": {
+    "1": 0.0,
+    "0": 0.0,
+    "2": 1.0
+   },
+   "kaynak": "bitti",
+   "tarihce": [
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.5656,
+      "0": 0.2422,
+      "2": 0.1922
+     }
+    },
+    {
+     "zaman": "06.12 20:48",
+     "p": {
+      "1": 0.5544,
+      "0": 0.2326,
+      "2": 0.213
+     }
+    },
+    {
+     "zaman": "08.12 21:33",
+     "p": {
+      "1": 0.5141,
+      "0": 0.2481,
+      "2": 0.2378
+     }
+    }
+   ],
+   "durum": "FT",
+   "dakika": 90,
+   "skor": "0-1",
+   "model_p": {
+    "1": 0.537,
+    "0": 0.271,
+    "2": 0.193
+   },
+   "piyasa_p": {
+    "1": 0.508,
+    "0": 0.242,
+    "2": 0.249
+   },
+   "sonuc": "2",
+   "kapanis_p": {
+    "1": 0.5141,
+    "0": 0.2481,
+    "2": 0.2378
+   }
+  },
+  {
+   "sira": 14,
+   "ev": "B. Leverkusen",
+   "dep": "Beşiktaş",
+   "tarih": "2026-12-10",
+   "saat": "23:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/168.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/549.png",
+   "fid": 1636226,
+   "api_ev": "Bayer Leverkusen",
+   "api_dep": "Beşiktaş",
+   "baslama": "2026-12-10T23:00:00+03:00",
+   "lig": "UEFA Europa League",
+   "eslesme_puan": 1.05,
+   "p": {
+    "1": 0.6536,
+    "0": 0.1886,
+    "2": 0.1579
+   },
+   "kaynak": "piyasa %90 + model %10",
+   "tarihce": [
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.507,
+      "0": 0.249,
+      "2": 0.244
+     }
+    },
+    {
+     "zaman": "06.12 20:48",
+     "p": {
+      "1": 0.5698,
+      "0": 0.2234,
+      "2": 0.2068
+     }
+    },
+    {
+     "zaman": "08.12 21:33",
+     "p": {
+      "1": 0.5717,
+      "0": 0.2223,
+      "2": 0.206
+     }
+    },
+    {
+     "zaman": "10.12 19:35",
+     "p": {
+      "1": 0.6251,
+      "0": 0.2005,
+      "2": 0.1744
+     }
+    },
+    {
+     "zaman": "10.12 19:51",
+     "p": {
+      "1": 0.6536,
+      "0": 0.1886,
+      "2": 0.1579
+     }
+    }
+   ],
+   "durum": "NS",
+   "dakika": null,
+   "skor": null,
+   "model_p": {
+    "1": 0.397,
+    "0": 0.296,
+    "2": 0.307
+   },
+   "piyasa_p": {
+    "1": 0.682,
+    "0": 0.177,
+    "2": 0.141
+   },
+   "kapanis_p": {
+    "1": 0.5717,
+    "0": 0.2223,
+    "2": 0.206
+   }
+  },
+  {
+   "sira": 15,
+   "ev": "Trabzonspor",
+   "dep": "Jablonec",
+   "tarih": "2026-12-10",
+   "saat": "20:45",
+   "logo_ev": "https://media.api-sports.io/football/teams/998.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/1122.png",
+   "fid": 1636477,
+   "api_ev": "Trabzonspor",
+   "api_dep": "FK Jablonec",
+   "baslama": "2026-12-10T20:45:00+03:00",
+   "lig": "UEFA Europa Conference League",
+   "eslesme_puan": 1.05,
+   "p": {
+    "1": 0.6624,
+    "0": 0.1933,
+    "2": 0.1443
+   },
+   "kaynak": "piyasa %90 + model %10",
+   "tarihce": [
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.532,
+      "0": 0.24,
+      "2": 0.228
+     }
+    },
+    {
+     "zaman": "06.12 20:46",
+     "p": {
+      "1": 0.5395,
+      "0": 0.2428,
+      "2": 0.2178
+     }
+    },
+    {
+     "zaman": "06.12 20:48",
+     "p": {
+      "1": 0.5876,
+      "0": 0.2219,
+      "2": 0.1904
+     }
+    },
+    {
+     "zaman": "08.12 21:33",
+     "p": {
+      "1": 0.6182,
+      "0": 0.2083,
+      "2": 0.1735
+     }
+    },
+    {
+     "zaman": "10.12 19:35",
+     "p": {
+      "1": 0.638,
+      "0": 0.2035,
+      "2": 0.1585
+     }
+    },
+    {
+     "zaman": "10.12 19:51",
+     "p": {
+      "1": 0.6624,
+      "0": 0.1933,
+      "2": 0.1443
+     }
+    }
+   ],
+   "durum": "NS",
+   "dakika": null,
+   "skor": null,
+   "model_p": {
+    "1": 0.443,
+    "0": 0.285,
+    "2": 0.272
+   },
+   "piyasa_p": {
+    "1": 0.687,
+    "0": 0.183,
+    "2": 0.13
+   },
+   "zorunlu": null,
+   "kapanis_p": {
+    "1": 0.6182,
+    "0": 0.2083,
+    "2": 0.1735
+   }
+  }
+ ],
+ "gecmis": [
+  {
+   "hafta": "2026/2027 21. Oyun Programı",
+   "n": 15,
+   "sonuclar": {
+    "1": null,
+    "2": null,
+    "3": null,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": null,
+    "10": null,
+    "11": null,
+    "12": null,
+    "13": null,
+    "14": null,
+    "15": null
+   },
+   "maclar": [
+    "AEK Athens - Galatasaray",
+    "AS Roma - Sporting Lizbon",
+    "Aston Villa - Paris Saint Germain",
+    "Barcelona - Manchester City",
+    "Manchester United - Leipzig",
+    "Napoli - Club Brugge",
+    "Real Betis - Como 1907",
+    "Arsenal - Real Madrid",
+    "B. Dortmund - Inter",
+    "LASK - Fenerbahçe",
+    "PSV - Atletico Madrid",
+    "RC Lens - Bodo Glimt",
+    "Stuttgart - Lille",
+    "B. Leverkusen - Beşiktaş",
+    "Trabzonspor - Jablonec"
+   ]
+  },
+  {
+   "hafta": "2026/2027 21. Oyun Programı",
+   "n": 15,
+   "sonuclar": {
+    "1": null,
+    "2": null,
+    "3": null,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": null,
+    "10": null,
+    "11": null,
+    "12": null,
+    "13": null,
+    "14": null,
+    "15": null
+   },
+   "maclar": [
+    "AEK Athens - Galatasaray",
+    "AS Roma - Sporting Lizbon",
+    "Aston Villa - Paris Saint Germain",
+    "Barcelona - Manchester City",
+    "Manchester United - Leipzig",
+    "Napoli - Club Brugge",
+    "Real Betis - Como 1907",
+    "Arsenal - Real Madrid",
+    "B. Dortmund - Inter",
+    "LASK - Fenerbahçe",
+    "PSV - Atletico Madrid",
+    "RC Lens - Bodo Glimt",
+    "Stuttgart - Lille",
+    "B. Leverkusen - Beşiktaş",
+    "Trabzonspor - Jablonec"
+   ]
+  }
+ ],
+ "ayar": {
+  "kolon_fiyat": 10.0,
+  "butce": 960.0
+ },
+ "hafta": "2026/2027 21. Oyun Programı",
+ "kapanis": "2026-12-08 22:55",
+ "oynanan": {
+  "secimler": [
+   {
+    "id": 1,
+    "ev": "AEK Athens",
+    "dep": "Galatasaray",
+    "sonuclar": [
+     "1",
+     "2"
+    ],
+    "tur": "çift",
+    "kapsama": 0.7483251674832517
+   },
+   {
+    "id": 2,
+    "ev": "AS Roma",
+    "dep": "Sporting Lizbon",
+    "sonuclar": [
+     "1"
+    ],
+    "tur": "tek",
+    "kapsama": 0.5866413358664133
+   },
+   {
+    "id": 3,
+    "ev": "Aston Villa",
+    "dep": "Paris Saint Germain",
+    "sonuclar": [
+     "2"
+    ],
+    "tur": "tek",
+    "kapsama": 0.483
+   },
+   {
+    "id": 4,
+    "ev": "Barcelona",
+    "dep": "Manchester City",
+    "sonuclar": [
+     "1"
+    ],
+    "tur": "tek",
+    "kapsama": 0.5044
+   },
+   {
+    "id": 5,
+    "ev": "Manchester United",
+    "dep": "Leipzig",
+    "sonuclar": [
+     "1"
+    ],
+    "tur": "tek",
+    "kapsama": 0.5198519851985199
+   },
+   {
+    "id": 6,
+    "ev": "Napoli",
+    "dep": "Club Brugge",
+    "sonuclar": [
+     "1"
+    ],
+    "tur": "tek",
+    "kapsama": 0.5029
+   },
+   {
+    "id": 7,
+    "ev": "Real Betis",
+    "dep": "Como 1907",
+    "sonuclar": [
+     "2",
+     "1"
+    ],
+    "tur": "çift",
+    "kapsama": 0.7525
+   },
+   {
+    "id": 8,
+    "ev": "Arsenal",
+    "dep": "Real Madrid",
+    "sonuclar": [
+     "1",
+     "2"
+    ],
+    "tur": "çift",
+    "kapsama": 0.7626762676267627
+   },
+   {
+    "id": 9,
+    "ev": "B. Dortmund",
+    "dep": "Inter",
+    "sonuclar": [
+     "1",
+     "2",
+     "0"
+    ],
+    "tur": "üçlü",
+    "kapsama": 1
+   },
+   {
+    "id": 10,
+    "ev": "LASK",
+    "dep": "Fenerbahçe",
+    "sonuclar": [
+     "1",
+     "2"
+    ],
+    "tur": "çift",
+    "kapsama": 0.7476
+   },
+   {
+    "id": 11,
+    "ev": "PSV",
+    "dep": "Atletico Madrid",
+    "sonuclar": [
+     "2"
+    ],
+    "tur": "tek",
+    "kapsama": 0.45555444455554445
+   },
+   {
+    "id": 12,
+    "ev": "RC Lens",
+    "dep": "Bodo Glimt",
+    "sonuclar": [
+     "1",
+     "2"
+    ],
+    "tur": "çift",
+    "kapsama": 0.7603239676032397
+   },
+   {
+    "id": 13,
+    "ev": "Stuttgart",
+    "dep": "Lille",
+    "sonuclar": [
+     "1"
+    ],
+    "tur": "tek",
+    "kapsama": 0.5544
+   },
+   {
+    "id": 14,
+    "ev": "B. Leverkusen",
+    "dep": "Beşiktaş",
+    "sonuclar": [
+     "1"
+    ],
+    "tur": "tek",
+    "kapsama": 0.5698
+   },
+   {
+    "id": 15,
+    "ev": "Trabzonspor",
+    "dep": "Jablonec",
+    "sonuclar": [
+     "1"
+    ],
+    "tur": "tek",
+    "kapsama": 0.5876587658765877
+   }
+  ],
+  "kolon": 96,
+  "tutar": 960,
+  "zaman": "06.12.2026 21:47"
+ },
+ "yuklenme": 1796579138.8898034,
+ "resmi_id": 1548,
+ "guncelleme": 1796922835.4737146,
+ "resmi_kontrol": 1796921492.9612892,
+ "kapanis_resmi": true,
+ "resmi_hata": "HTTP Error 522: <none>",
+ "kapanis_oneri": {
+  "secimler": [
+   {
+    "id": 1,
+    "ev": "AEK Athens",
+    "dep": "Galatasaray",
+    "sonuclar": [
+     "1",
+     "2",
+     "0"
+    ],
+    "tur": "üçlü",
+    "kapsama": 1.0
+   },
+   {
+    "id": 2,
+    "ev": "AS Roma",
+    "dep": "Sporting Lizbon",
+    "sonuclar": [
+     "1"
+    ],
+    "tur": "tek",
+    "kapsama": 0.5828
+   },
+   {
+    "id": 3,
+    "ev": "Aston Villa",
+    "dep": "Paris Saint Germain",
+    "sonuclar": [
+     "2"
+    ],
+    "tur": "tek",
+    "kapsama": 0.4606460646064606
+   },
+   {
+    "id": 4,
+    "ev": "Barcelona",
+    "dep": "Manchester City",
+    "sonuclar": [
+     "1"
+    ],
+    "tur": "tek",
+    "kapsama": 0.4807
+   },
+   {
+    "id": 5,
+    "ev": "Manchester United",
+    "dep": "Leipzig",
+    "sonuclar": [
+     "1"
+    ],
+    "tur": "tek",
+    "kapsama": 0.5132
+   },
+   {
+    "id": 6,
+    "ev": "Napoli",
+    "dep": "Club Brugge",
+    "sonuclar": [
+     "1"
+    ],
+    "tur": "tek",
+    "kapsama": 0.4905
+   },
+   {
+    "id": 7,
+    "ev": "Real Betis",
+    "dep": "Como 1907",
+    "sonuclar": [
+     "2",
+     "1"
+    ],
+    "tur": "çift",
+    "kapsama": 0.7527247275272473
+   },
+   {
+    "id": 8,
+    "ev": "Arsenal",
+    "dep": "Real Madrid",
+    "sonuclar": [
+     "1",
+     "2"
+    ],
+    "tur": "çift",
+    "kapsama": 0.7571
+   },
+   {
+    "id": 9,
+    "ev": "B. Dortmund",
+    "dep": "Inter",
+    "sonuclar": [
+     "1",
+     "2"
+    ],
+    "tur": "çift",
+    "kapsama": 0.7451000000000001
+   },
+   {
+    "id": 10,
+    "ev": "LASK",
+    "dep": "Fenerbahçe",
+    "sonuclar": [
+     "1",
+     "2"
+    ],
+    "tur": "çift",
+    "kapsama": 0.7524
+   },
+   {
+    "id": 11,
+    "ev": "PSV",
+    "dep": "Atletico Madrid",
+    "sonuclar": [
+     "2"
+    ],
+    "tur": "tek",
+    "kapsama": 0.4562
+   },
+   {
+    "id": 12,
+    "ev": "RC Lens",
+    "dep": "Bodo Glimt",
+    "sonuclar": [
+     "2",
+     "1"
+    ],
+    "tur": "çift",
+    "kapsama": 0.7621237876212379
+   },
+   {
+    "id": 13,
+    "ev": "Stuttgart",
+    "dep": "Lille",
+    "sonuclar": [
+     "1"
+    ],
+    "tur": "tek",
+    "kapsama": 0.5141
+   },
+   {
+    "id": 14,
+    "ev": "B. Leverkusen",
+    "dep": "Beşiktaş",
+    "sonuclar": [
+     "1"
+    ],
+    "tur": "tek",
+    "kapsama": 0.5717
+   },
+   {
+    "id": 15,
+    "ev": "Trabzonspor",
+    "dep": "Jablonec",
+    "sonuclar": [
+     "1"
+    ],
+    "tur": "tek",
+    "kapsama": 0.6182
+   }
+  ],
+  "kolon": 96,
+  "beklenen_dogru": 9.457494579754945
+ },
+ "kapanis_donduruldu": 1796921471.1382444
+}

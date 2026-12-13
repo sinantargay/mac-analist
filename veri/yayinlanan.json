@@ -1,0 +1,6792 @@
+{
+ "kayitlar": [
+  {
+   "anahtar": "1635610|yorumcu_iyms|",
+   "fid": 1635610,
+   "mac": "Arsenal - Real Madrid",
+   "saat": "2026-12-09T20:00:00+00:00",
+   "kaynak": "yorumcu_iyms",
+   "baslik": "İY/MS 1/1",
+   "kural": {
+    "pazar": "İY/MS",
+    "secim": "1/1",
+    "cizgi": null
+   },
+   "oran": 3.6,
+   "p": 0.233,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1796845643.0656946,
+   "skor": "İY 2-4 · MS 2-4",
+   "cozum": 1796920226.906401
+  },
+  {
+   "anahtar": "1635610|yorumcu_cift|",
+   "fid": 1635610,
+   "mac": "Arsenal - Real Madrid",
+   "saat": "2026-12-09T20:00:00+00:00",
+   "kaynak": "yorumcu_cift",
+   "baslik": "İY/MS 1/1 + 0/1",
+   "kural": {
+    "tip": "veya",
+    "kurallar": [
+     {
+      "pazar": "İY/MS",
+      "secim": "1/1",
+      "cizgi": null
+     },
+     {
+      "pazar": "İY/MS",
+      "secim": "X/1",
+      "cizgi": null
+     }
+    ]
+   },
+   "oran": 2.25,
+   "p": 0.376,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1796845643.0908535,
+   "skor": "İY 2-4 · MS 2-4",
+   "cozum": 1796920226.9064982
+  },
+  {
+   "anahtar": "1635650|yorumcu_iyms|",
+   "fid": 1635650,
+   "mac": "Borussia Dortmund - Inter",
+   "saat": "2026-12-09T20:00:00+00:00",
+   "kaynak": "yorumcu_iyms",
+   "baslik": "İY/MS 2/2",
+   "kural": {
+    "pazar": "İY/MS",
+    "secim": "2/2",
+    "cizgi": null
+   },
+   "oran": 3.8,
+   "p": 0.217,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1796845644.702687,
+   "skor": "İY 0-1 · MS 2-1",
+   "cozum": 1796920226.906534
+  },
+  {
+   "anahtar": "1635650|yorumcu_cift|",
+   "fid": 1635650,
+   "mac": "Borussia Dortmund - Inter",
+   "saat": "2026-12-09T20:00:00+00:00",
+   "kaynak": "yorumcu_cift",
+   "baslik": "İY/MS 2/2 + 0/2",
+   "kural": {
+    "tip": "veya",
+    "kurallar": [
+     {
+      "pazar": "İY/MS",
+      "secim": "2/2",
+      "cizgi": null
+     },
+     {
+      "pazar": "İY/MS",
+      "secim": "X/2",
+      "cizgi": null
+     }
+    ]
+   },
+   "oran": 2.4,
+   "p": 0.349,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1796845644.7210724,
+   "skor": "İY 0-1 · MS 2-1",
+   "cozum": 1796920226.9065983
+  },
+  {
+   "anahtar": "1635676|yorumcu_iyms|",
+   "fid": 1635676,
+   "mac": "Lask Linz - Fenerbahçe",
+   "saat": "2026-12-09T20:00:00+00:00",
+   "kaynak": "yorumcu_iyms",
+   "baslik": "İY/MS 2/2",
+   "kural": {
+    "pazar": "İY/MS",
+    "secim": "2/2",
+    "cizgi": null
+   },
+   "oran": 3.6,
+   "p": 0.225,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1796845646.193005,
+   "skor": "İY 0-1 · MS 2-2",
+   "cozum": 1796920226.9066365
+  },
+  {
+   "anahtar": "1635676|yorumcu_cift|",
+   "fid": 1635676,
+   "mac": "Lask Linz - Fenerbahçe",
+   "saat": "2026-12-09T20:00:00+00:00",
+   "kaynak": "yorumcu_cift",
+   "baslik": "İY/MS 2/2 + 0/2",
+   "kural": {
+    "tip": "veya",
+    "kurallar": [
+     {
+      "pazar": "İY/MS",
+      "secim": "2/2",
+      "cizgi": null
+     },
+     {
+      "pazar": "İY/MS",
+      "secim": "X/2",
+      "cizgi": null
+     }
+    ]
+   },
+   "oran": 2.32,
+   "p": 0.354,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1796845646.2220914,
+   "skor": "İY 0-1 · MS 2-2",
+   "cozum": 1796920226.9067054
+  },
+  {
+   "anahtar": "1635680|yorumcu_iyms|",
+   "fid": 1635680,
+   "mac": "Lens - Bodo/Glimt",
+   "saat": "2026-12-09T20:00:00+00:00",
+   "kaynak": "yorumcu_iyms",
+   "baslik": "İY/MS 1/1",
+   "kural": {
+    "pazar": "İY/MS",
+    "secim": "1/1",
+    "cizgi": null
+   },
+   "oran": 3.75,
+   "p": 0.217,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1796845648.9485042,
+   "skor": "İY 2-0 · MS 4-0",
+   "cozum": 1796920226.9067495
+  },
+  {
+   "anahtar": "1635680|yorumcu_cift|",
+   "fid": 1635680,
+   "mac": "Lens - Bodo/Glimt",
+   "saat": "2026-12-09T20:00:00+00:00",
+   "kaynak": "yorumcu_cift",
+   "baslik": "İY/MS 1/1 + 0/1",
+   "kural": {
+    "tip": "veya",
+    "kurallar": [
+     {
+      "pazar": "İY/MS",
+      "secim": "1/1",
+      "cizgi": null
+     },
+     {
+      "pazar": "İY/MS",
+      "secim": "X/1",
+      "cizgi": null
+     }
+    ]
+   },
+   "oran": 2.38,
+   "p": 0.346,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1796845648.9727068,
+   "skor": "İY 2-0 · MS 4-0",
+   "cozum": 1796920226.9068089
+  },
+  {
+   "anahtar": "1635687|yorumcu_iyms|",
+   "fid": 1635687,
+   "mac": "Liverpool - FC Porto",
+   "saat": "2026-12-09T20:00:00+00:00",
+   "kaynak": "yorumcu_iyms",
+   "baslik": "İY/MS 1/1",
+   "kural": {
+    "pazar": "İY/MS",
+    "secim": "1/1",
+    "cizgi": null
+   },
+   "oran": 2.45,
+   "p": 0.339,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1796845650.0032969,
+   "skor": "İY 0-0 · MS 1-2",
+   "cozum": 1796920226.9068415
+  },
+  {
+   "anahtar": "1635687|yorumcu_cift|",
+   "fid": 1635687,
+   "mac": "Liverpool - FC Porto",
+   "saat": "2026-12-09T20:00:00+00:00",
+   "kaynak": "yorumcu_cift",
+   "baslik": "İY/MS 1/1 + 0/1",
+   "kural": {
+    "tip": "veya",
+    "kurallar": [
+     {
+      "pazar": "İY/MS",
+      "secim": "1/1",
+      "cizgi": null
+     },
+     {
+      "pazar": "İY/MS",
+      "secim": "X/1",
+      "cizgi": null
+     }
+    ]
+   },
+   "oran": 1.64,
+   "p": 0.514,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1796845650.0394602,
+   "skor": "İY 0-0 · MS 1-2",
+   "cozum": 1796920226.9068975
+  },
+  {
+   "anahtar": "1635706|yorumcu_iyms|",
+   "fid": 1635706,
+   "mac": "PSV Eindhoven - Atletico Madrid",
+   "saat": "2026-12-09T20:00:00+00:00",
+   "kaynak": "yorumcu_iyms",
+   "baslik": "İY/MS 2/2",
+   "kural": {
+    "pazar": "İY/MS",
+    "secim": "2/2",
+    "cizgi": null
+   },
+   "oran": 2.75,
+   "p": 0.3,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1796845651.6192956,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1796920226.906949
+  },
+  {
+   "anahtar": "1635706|yorumcu_cift|",
+   "fid": 1635706,
+   "mac": "PSV Eindhoven - Atletico Madrid",
+   "saat": "2026-12-09T20:00:00+00:00",
+   "kaynak": "yorumcu_cift",
+   "baslik": "İY/MS 2/2 + 0/2",
+   "kural": {
+    "tip": "veya",
+    "kurallar": [
+     {
+      "pazar": "İY/MS",
+      "secim": "2/2",
+      "cizgi": null
+     },
+     {
+      "pazar": "İY/MS",
+      "secim": "X/2",
+      "cizgi": null
+     }
+    ]
+   },
+   "oran": 1.86,
+   "p": 0.452,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1796845651.651811,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1796920226.9070284
+  },
+  {
+   "anahtar": "1635740|yorumcu_iyms|",
+   "fid": 1635740,
+   "mac": "VfB Stuttgart - Lille",
+   "saat": "2026-12-09T20:00:00+00:00",
+   "kaynak": "yorumcu_iyms",
+   "baslik": "İY/MS 1/1",
+   "kural": {
+    "pazar": "İY/MS",
+    "secim": "1/1",
+    "cizgi": null
+   },
+   "oran": 3.25,
+   "p": 0.266,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1796845653.4727356,
+   "skor": "İY 0-1 · MS 0-1",
+   "cozum": 1796920226.9070601
+  },
+  {
+   "anahtar": "1635740|yorumcu_cift|",
+   "fid": 1635740,
+   "mac": "VfB Stuttgart - Lille",
+   "saat": "2026-12-09T20:00:00+00:00",
+   "kaynak": "yorumcu_cift",
+   "baslik": "İY/MS 1/1 + 0/1",
+   "kural": {
+    "tip": "veya",
+    "kurallar": [
+     {
+      "pazar": "İY/MS",
+      "secim": "1/1",
+      "cizgi": null
+     },
+     {
+      "pazar": "İY/MS",
+      "secim": "X/1",
+      "cizgi": null
+     }
+    ]
+   },
+   "oran": 2.12,
+   "p": 0.414,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1796845653.4904733,
+   "skor": "İY 0-1 · MS 0-1",
+   "cozum": 1796920226.9071133
+  },
+  {
+   "anahtar": "1635740|on_karar|",
+   "fid": 1635740,
+   "mac": "VfB Stuttgart - Lille",
+   "saat": "2026-12-09T20:00:00+00:00",
+   "kaynak": "on_karar",
+   "baslik": "3.5 Alt/Üst: Alt",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Alt",
+    "cizgi": 3.5
+   },
+   "oran": 1.79,
+   "p": 0.582,
+   "not": "izle",
+   "durum": "kazandi",
+   "zaman": 1796845653.510914,
+   "skor": "İY 0-1 · MS 0-1",
+   "cozum": 1796920226.9071324
+  },
+  {
+   "anahtar": "1636214|ist_gol|",
+   "fid": 1636214,
+   "mac": "Anderlecht - 1899 Hoffenheim",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.14,
+   "p": 0.76,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920324.9438438,
+   "skor": "İY 0-3 · MS 1-4",
+   "cozum": 1797087482.748527
+  },
+  {
+   "anahtar": "1636214|ist_korner|",
+   "fid": 1636214,
+   "mac": "Anderlecht - 1899 Hoffenheim",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.22,
+   "p": 0.77,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920324.965239,
+   "skor": "İY 0-3 · MS 1-4",
+   "cozum": 1797087482.7485979
+  },
+  {
+   "anahtar": "1636214|ist_kart|",
+   "fid": 1636214,
+   "mac": "Anderlecht - 1899 Hoffenheim",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 3.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 3.5,
+    "secim": "Üst"
+   },
+   "oran": 1.32,
+   "p": 0.73,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796920324.9909086,
+   "skor": "İY 0-3 · MS 1-4",
+   "cozum": 1797087482.748647
+  },
+  {
+   "anahtar": "1636216|ist_gol|",
+   "fid": 1636216,
+   "mac": "Ararat-Armenia - NEC Nijmegen",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.14,
+   "p": 0.82,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920327.1710389,
+   "skor": "İY 2-1 · MS 2-3",
+   "cozum": 1797087482.7487168
+  },
+  {
+   "anahtar": "1636216|ist_kart|",
+   "fid": 1636216,
+   "mac": "Ararat-Armenia - NEC Nijmegen",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": 1.33,
+   "p": 0.731,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796924177.0886953,
+   "skor": "İY 2-1 · MS 2-3",
+   "cozum": 1797087482.7487526
+  },
+  {
+   "anahtar": "1636221|ist_gol|",
+   "fid": 1636221,
+   "mac": "AZ Alkmaar - Sturm Graz",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.44,
+   "p": 0.661,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796920328.2193232,
+   "skor": "İY 0-0 · MS 1-0",
+   "cozum": 1797087482.7487729
+  },
+  {
+   "anahtar": "1636221|ist_korner|",
+   "fid": 1636221,
+   "mac": "AZ Alkmaar - Sturm Graz",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.21,
+   "p": 0.796,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796920328.2828362,
+   "skor": "İY 0-0 · MS 1-0",
+   "cozum": 1797087482.7488003
+  },
+  {
+   "anahtar": "1636221|ist_kart|",
+   "fid": 1636221,
+   "mac": "AZ Alkmaar - Sturm Graz",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": 1.28,
+   "p": 0.782,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920328.3167536,
+   "skor": "İY 0-0 · MS 1-0",
+   "cozum": 1797087482.7488296
+  },
+  {
+   "anahtar": "1636240|ist_gol|",
+   "fid": 1636240,
+   "mac": "Celje - Olympiakos Piraeus",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.21,
+   "p": 0.795,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920329.2142491,
+   "skor": "İY 1-0 · MS 1-1",
+   "cozum": 1797087482.748847
+  },
+  {
+   "anahtar": "1636240|ist_kart|",
+   "fid": 1636240,
+   "mac": "Celje - Olympiakos Piraeus",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.19,
+   "p": 0.8,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920329.2839246,
+   "skor": "İY 1-0 · MS 1-1",
+   "cozum": 1797087482.74888
+  },
+  {
+   "anahtar": "1636263|ist_gol|",
+   "fid": 1636263,
+   "mac": "Hapoel Beer Sheva - Juventus",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.14,
+   "p": 0.788,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920330.3327725,
+   "skor": "İY 0-3 · MS 1-5",
+   "cozum": 1797087482.748896
+  },
+  {
+   "anahtar": "1636263|ist_korner|",
+   "fid": 1636263,
+   "mac": "Hapoel Beer Sheva - Juventus",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.29,
+   "p": 0.754,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920330.38039,
+   "skor": "İY 0-3 · MS 1-5",
+   "cozum": 1797087482.7489192
+  },
+  {
+   "anahtar": "1636263|ist_kart|",
+   "fid": 1636263,
+   "mac": "Hapoel Beer Sheva - Juventus",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.09,
+   "p": 0.813,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920330.423049,
+   "skor": "İY 0-3 · MS 1-5",
+   "cozum": 1797087482.7489464
+  },
+  {
+   "anahtar": "1636271|ist_gol|",
+   "fid": 1636271,
+   "mac": "Jagiellonia - Crystal Palace",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.2,
+   "p": 0.796,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920331.5159893,
+   "skor": "İY 2-1 · MS 2-2",
+   "cozum": 1797087482.7489636
+  },
+  {
+   "anahtar": "1636271|ist_korner|",
+   "fid": 1636271,
+   "mac": "Jagiellonia - Crystal Palace",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.34,
+   "p": 0.752,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796924178.9062843,
+   "skor": "İY 2-1 · MS 2-2",
+   "cozum": 1797087482.7489889
+  },
+  {
+   "anahtar": "1636271|ist_kart|",
+   "fid": 1636271,
+   "mac": "Jagiellonia - Crystal Palace",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.25,
+   "p": 0.793,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920331.605075,
+   "skor": "İY 2-1 · MS 2-2",
+   "cozum": 1797087482.7490218
+  },
+  {
+   "anahtar": "1636297|ist_gol|",
+   "fid": 1636297,
+   "mac": "Marseille - Celta Vigo",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.28,
+   "p": 0.758,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920332.7938628,
+   "skor": "İY 0-0 · MS 1-1",
+   "cozum": 1797087482.749061
+  },
+  {
+   "anahtar": "1636297|ist_korner|",
+   "fid": 1636297,
+   "mac": "Marseille - Celta Vigo",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.16,
+   "p": 0.817,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920332.847446,
+   "skor": "İY 0-0 · MS 1-1",
+   "cozum": 1797087482.74912
+  },
+  {
+   "anahtar": "1636297|ist_kart|",
+   "fid": 1636297,
+   "mac": "Marseille - Celta Vigo",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.22,
+   "p": 0.785,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920332.8974264,
+   "skor": "İY 0-0 · MS 1-1",
+   "cozum": 1797087482.749149
+  },
+  {
+   "anahtar": "1636313|ist_gol|",
+   "fid": 1636313,
+   "mac": "Omonia Nicosia - Celtic",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.17,
+   "p": 0.805,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920334.13971,
+   "skor": "İY 2-1 · MS 2-3",
+   "cozum": 1797087482.7491653
+  },
+  {
+   "anahtar": "1636313|ist_korner|",
+   "fid": 1636313,
+   "mac": "Omonia Nicosia - Celtic",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.36,
+   "p": 0.786,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796920334.216523,
+   "skor": "İY 2-1 · MS 2-3",
+   "cozum": 1797087482.7491887
+  },
+  {
+   "anahtar": "1636313|ist_kart|",
+   "fid": 1636313,
+   "mac": "Omonia Nicosia - Celtic",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 4.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 4.5,
+    "secim": "Alt"
+   },
+   "oran": 1.35,
+   "p": 0.717,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920334.272716,
+   "skor": "İY 2-1 · MS 2-3",
+   "cozum": 1797087482.7492173
+  },
+  {
+   "anahtar": "1636323|ist_gol|",
+   "fid": 1636323,
+   "mac": "Rennes - Dinamo Zagreb",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.46,
+   "p": 0.66,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920336.8863204,
+   "skor": "İY 0-1 · MS 2-1",
+   "cozum": 1797087482.7492344
+  },
+  {
+   "anahtar": "1636323|ist_korner|",
+   "fid": 1636323,
+   "mac": "Rennes - Dinamo Zagreb",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.19,
+   "p": 0.793,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920336.9248078,
+   "skor": "İY 0-1 · MS 2-1",
+   "cozum": 1797087482.7492592
+  },
+  {
+   "anahtar": "1636323|ist_kart|",
+   "fid": 1636323,
+   "mac": "Rennes - Dinamo Zagreb",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.21,
+   "p": 0.766,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796920336.9621797,
+   "skor": "İY 0-1 · MS 2-1",
+   "cozum": 1797087482.7492867
+  },
+  {
+   "anahtar": "1636209|ist_gol|",
+   "fid": 1636209,
+   "mac": "AC Milan - Sunderland",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.31,
+   "p": 0.73,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920337.9212384,
+   "skor": "İY 3-0 · MS 3-0",
+   "cozum": 1797087482.749305
+  },
+  {
+   "anahtar": "1636209|ist_korner|",
+   "fid": 1636209,
+   "mac": "AC Milan - Sunderland",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.11,
+   "p": 0.811,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920337.9646196,
+   "skor": "İY 3-0 · MS 3-0",
+   "cozum": 1797087482.7494442
+  },
+  {
+   "anahtar": "1636209|ist_kart|",
+   "fid": 1636209,
+   "mac": "AC Milan - Sunderland",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.2,
+   "p": 0.803,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920338.0028293,
+   "skor": "İY 3-0 · MS 3-0",
+   "cozum": 1797087482.7494767
+  },
+  {
+   "anahtar": "1636226|ist_gol|",
+   "fid": 1636226,
+   "mac": "Bayer Leverkusen - Beşiktaş",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.34,
+   "p": 0.745,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920339.0116985,
+   "skor": "İY 1-0 · MS 4-0",
+   "cozum": 1797087482.7494938
+  },
+  {
+   "anahtar": "1636226|ist_korner|",
+   "fid": 1636226,
+   "mac": "Bayer Leverkusen - Beşiktaş",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.25,
+   "p": 0.775,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920339.0341816,
+   "skor": "İY 1-0 · MS 4-0",
+   "cozum": 1797087482.7495196
+  },
+  {
+   "anahtar": "1636226|ist_kart|",
+   "fid": 1636226,
+   "mac": "Bayer Leverkusen - Beşiktaş",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.19,
+   "p": 0.801,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920339.0577846,
+   "skor": "İY 1-0 · MS 4-0",
+   "cozum": 1797087482.7495496
+  },
+  {
+   "anahtar": "1636230|ist_gol|",
+   "fid": 1636230,
+   "mac": "Benfica - OFI",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.24,
+   "p": 0.657,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920340.1409838,
+   "skor": "İY 3-0 · MS 6-1",
+   "cozum": 1797087482.7495656
+  },
+  {
+   "anahtar": "1636230|ist_korner|",
+   "fid": 1636230,
+   "mac": "Benfica - OFI",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.13,
+   "p": 0.784,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796920340.175537,
+   "skor": "İY 3-0 · MS 6-1",
+   "cozum": 1797087482.7495883
+  },
+  {
+   "anahtar": "1636230|ist_kart|",
+   "fid": 1636230,
+   "mac": "Benfica - OFI",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.17,
+   "p": 0.785,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920340.2053158,
+   "skor": "İY 3-0 · MS 6-1",
+   "cozum": 1797087482.7496161
+  },
+  {
+   "anahtar": "1636237|ist_gol|",
+   "fid": 1636237,
+   "mac": "Bournemouth - Plzen",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.14,
+   "p": 0.774,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920474.8804853,
+   "skor": "İY 2-1 · MS 2-3",
+   "cozum": 1797087482.749632
+  },
+  {
+   "anahtar": "1636237|ist_korner|",
+   "fid": 1636237,
+   "mac": "Bournemouth - Plzen",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.25,
+   "p": 0.758,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920474.9064453,
+   "skor": "İY 2-1 · MS 2-3",
+   "cozum": 1797087482.750041
+  },
+  {
+   "anahtar": "1636237|ist_kart|",
+   "fid": 1636237,
+   "mac": "Bournemouth - Plzen",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.33,
+   "p": 0.739,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920474.9315624,
+   "skor": "İY 2-1 · MS 2-3",
+   "cozum": 1797087482.750098
+  },
+  {
+   "anahtar": "1636281|ist_gol|",
+   "fid": 1636281,
+   "mac": "Lech Poznan - Ferencvarosi TC",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.22,
+   "p": 0.779,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920475.5965405,
+   "skor": "İY 1-1 · MS 2-1",
+   "cozum": 1797087482.7501538
+  },
+  {
+   "anahtar": "1636281|ist_korner|",
+   "fid": 1636281,
+   "mac": "Lech Poznan - Ferencvarosi TC",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.16,
+   "p": 0.798,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920475.6205587,
+   "skor": "İY 1-1 · MS 2-1",
+   "cozum": 1797087482.7501934
+  },
+  {
+   "anahtar": "1636281|ist_kart|",
+   "fid": 1636281,
+   "mac": "Lech Poznan - Ferencvarosi TC",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.27,
+   "p": 0.814,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796920475.6406138,
+   "skor": "İY 1-1 · MS 2-1",
+   "cozum": 1797087482.7502232
+  },
+  {
+   "anahtar": "1636284|ist_gol|",
+   "fid": 1636284,
+   "mac": "Levski Sofia - Lillestrom",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 3.5 Alt",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Alt",
+    "cizgi": 3.5
+   },
+   "oran": 1.33,
+   "p": 0.751,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796920476.3147085,
+   "skor": "İY 1-1 · MS 3-3",
+   "cozum": 1797087482.75024
+  },
+  {
+   "anahtar": "1636284|ist_korner|",
+   "fid": 1636284,
+   "mac": "Levski Sofia - Lillestrom",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.31,
+   "p": 0.745,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796920476.3376195,
+   "skor": "İY 1-1 · MS 3-3",
+   "cozum": 1797087482.7502668
+  },
+  {
+   "anahtar": "1636284|ist_kart|",
+   "fid": 1636284,
+   "mac": "Levski Sofia - Lillestrom",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.16,
+   "p": 0.815,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920476.3616369,
+   "skor": "İY 1-1 · MS 3-3",
+   "cozum": 1797087482.7502947
+  },
+  {
+   "anahtar": "1636292|ist_gol|",
+   "fid": 1636292,
+   "mac": "Lyon - Union St. Gilloise",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.26,
+   "p": 0.76,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920477.045464,
+   "skor": "İY 1-1 · MS 2-2",
+   "cozum": 1797087482.7503114
+  },
+  {
+   "anahtar": "1636292|ist_korner|",
+   "fid": 1636292,
+   "mac": "Lyon - Union St. Gilloise",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.15,
+   "p": 0.801,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920477.0694857,
+   "skor": "İY 1-1 · MS 2-2",
+   "cozum": 1797087482.7503364
+  },
+  {
+   "anahtar": "1636292|ist_kart|",
+   "fid": 1636292,
+   "mac": "Lyon - Union St. Gilloise",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.36,
+   "p": 0.751,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796920477.0907981,
+   "skor": "İY 1-1 · MS 2-2",
+   "cozum": 1797087482.7503672
+  },
+  {
+   "anahtar": "1636322|ist_gol|",
+   "fid": 1636322,
+   "mac": "Real Sociedad - Torreense",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.3,
+   "p": 0.695,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920477.9408174,
+   "skor": "İY 0-1 · MS 3-2",
+   "cozum": 1797087482.750386
+  },
+  {
+   "anahtar": "1636322|ist_korner|",
+   "fid": 1636322,
+   "mac": "Real Sociedad - Torreense",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.23,
+   "p": 0.815,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796921598.95605,
+   "skor": "İY 0-1 · MS 3-2",
+   "cozum": 1797087482.750462
+  },
+  {
+   "anahtar": "1636322|ist_kart|",
+   "fid": 1636322,
+   "mac": "Real Sociedad - Torreense",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.18,
+   "p": 0.781,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796921599.0042117,
+   "skor": "İY 0-1 · MS 3-2",
+   "cozum": 1797087482.7504914
+  },
+  {
+   "anahtar": "1636331|ist_gol|",
+   "fid": 1636331,
+   "mac": "Red Bull Salzburg - Sparta Praha",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.48,
+   "p": 0.628,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796920478.7024524,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1797087482.7505093
+  },
+  {
+   "anahtar": "1636331|ist_korner|",
+   "fid": 1636331,
+   "mac": "Red Bull Salzburg - Sparta Praha",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.2,
+   "p": 0.781,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796924187.6977572,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1797087482.7505317
+  },
+  {
+   "anahtar": "1636331|ist_kart|",
+   "fid": 1636331,
+   "mac": "Red Bull Salzburg - Sparta Praha",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": 1.14,
+   "p": 0.814,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920478.7416675,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1797087482.7505598
+  },
+  {
+   "anahtar": "1636391|ist_gol|",
+   "fid": 1636391,
+   "mac": "Brann - SC Braga",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.16,
+   "p": 0.809,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796920479.5564907,
+   "skor": "İY 0-0 · MS 1-0",
+   "cozum": 1797087482.750577
+  },
+  {
+   "anahtar": "1636391|ist_korner|",
+   "fid": 1636391,
+   "mac": "Brann - SC Braga",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.25,
+   "p": 0.753,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920479.596911,
+   "skor": "İY 0-0 · MS 1-0",
+   "cozum": 1797087482.750605
+  },
+  {
+   "anahtar": "1636391|ist_kart|",
+   "fid": 1636391,
+   "mac": "Brann - SC Braga",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.26,
+   "p": 0.762,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920479.6440465,
+   "skor": "İY 0-0 · MS 1-0",
+   "cozum": 1797087482.750649
+  },
+  {
+   "anahtar": "1636407|ist_gol|",
+   "fid": 1636407,
+   "mac": "FC Copenhagen - FC Lugano",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.24,
+   "p": 0.754,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920480.4103215,
+   "skor": "İY 1-1 · MS 1-1",
+   "cozum": 1797087482.7506652
+  },
+  {
+   "anahtar": "1636407|ist_korner|",
+   "fid": 1636407,
+   "mac": "FC Copenhagen - FC Lugano",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.17,
+   "p": 0.796,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920480.4540586,
+   "skor": "İY 1-1 · MS 1-1",
+   "cozum": 1797087482.7506907
+  },
+  {
+   "anahtar": "1636407|ist_kart|",
+   "fid": 1636407,
+   "mac": "FC Copenhagen - FC Lugano",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.22,
+   "p": 0.786,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920480.501127,
+   "skor": "İY 1-1 · MS 1-1",
+   "cozum": 1797087482.750727
+  },
+  {
+   "anahtar": "1636409|ist_gol|",
+   "fid": 1636409,
+   "mac": "SC Freiburg - Panathinaikos",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.22,
+   "p": 0.785,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920481.2583146,
+   "skor": "İY 0-1 · MS 2-1",
+   "cozum": 1797087482.7507446
+  },
+  {
+   "anahtar": "1636409|ist_korner|",
+   "fid": 1636409,
+   "mac": "SC Freiburg - Panathinaikos",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.17,
+   "p": 0.811,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920481.3034575,
+   "skor": "İY 0-1 · MS 2-1",
+   "cozum": 1797087482.7507699
+  },
+  {
+   "anahtar": "1636409|ist_kart|",
+   "fid": 1636409,
+   "mac": "SC Freiburg - Panathinaikos",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.25,
+   "p": 0.78,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920481.3450503,
+   "skor": "İY 0-1 · MS 2-1",
+   "cozum": 1797087482.7508016
+  },
+  {
+   "anahtar": "1636417|ist_gol|",
+   "fid": 1636417,
+   "mac": "Getafe - Inter Club d'Escaldes",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.22,
+   "p": 0.757,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920482.1303976,
+   "skor": "İY 0-1 · MS 4-1",
+   "cozum": 1797087482.7508197
+  },
+  {
+   "anahtar": "1636417|ist_kart|",
+   "fid": 1636417,
+   "mac": "Getafe - Inter Club d'Escaldes",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.25,
+   "p": 0.805,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920482.172439,
+   "skor": "İY 0-1 · MS 4-1",
+   "cozum": 1797087482.7508588
+  },
+  {
+   "anahtar": "1636425|ist_gol|",
+   "fid": 1636425,
+   "mac": "FC Iberia 1999 - FK Crvena Zvezda",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.18,
+   "p": 0.77,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796920483.036971,
+   "skor": "İY 0-0 · MS 0-1",
+   "cozum": 1797087482.7508776
+  },
+  {
+   "anahtar": "1636425|ist_korner|",
+   "fid": 1636425,
+   "mac": "FC Iberia 1999 - FK Crvena Zvezda",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.18,
+   "p": 0.771,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920483.0814667,
+   "skor": "İY 0-0 · MS 0-1",
+   "cozum": 1797087482.750909
+  },
+  {
+   "anahtar": "1636425|ist_kart|",
+   "fid": 1636425,
+   "mac": "FC Iberia 1999 - FK Crvena Zvezda",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.36,
+   "p": 0.746,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796920483.1292686,
+   "skor": "İY 0-0 · MS 0-1",
+   "cozum": 1797087482.7509437
+  },
+  {
+   "anahtar": "1636441|ist_gol|",
+   "fid": 1636441,
+   "mac": "KuPS - CSKA Sofia",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.22,
+   "p": 0.766,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796920483.9739466,
+   "skor": "İY 0-1 · MS 0-1",
+   "cozum": 1797087482.750962
+  },
+  {
+   "anahtar": "1636441|ist_korner|",
+   "fid": 1636441,
+   "mac": "KuPS - CSKA Sofia",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.14,
+   "p": 0.797,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920484.0223558,
+   "skor": "İY 0-1 · MS 0-1",
+   "cozum": 1797087482.7509885
+  },
+  {
+   "anahtar": "1636441|ist_kart|",
+   "fid": 1636441,
+   "mac": "KuPS - CSKA Sofia",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": 1.22,
+   "p": 0.78,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920484.0726273,
+   "skor": "İY 0-1 · MS 0-1",
+   "cozum": 1797087482.7510173
+  },
+  {
+   "anahtar": "1636443|ist_gol|",
+   "fid": 1636443,
+   "mac": "Lincoln Red Imps FC - FC Midtjylland",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.12,
+   "p": 0.811,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920484.8462613,
+   "skor": "İY 0-1 · MS 0-4",
+   "cozum": 1797087482.7510328
+  },
+  {
+   "anahtar": "1636467|ist_gol|",
+   "fid": 1636467,
+   "mac": "Riga - Atalanta",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.17,
+   "p": 0.803,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920485.6051538,
+   "skor": "İY 0-2 · MS 1-6",
+   "cozum": 1797087482.7510476
+  },
+  {
+   "anahtar": "1636467|ist_korner|",
+   "fid": 1636467,
+   "mac": "Riga - Atalanta",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.17,
+   "p": 0.761,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920485.6471457,
+   "skor": "İY 0-2 · MS 1-6",
+   "cozum": 1797087482.75107
+  },
+  {
+   "anahtar": "1636467|ist_kart|",
+   "fid": 1636467,
+   "mac": "Riga - Atalanta",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.13,
+   "p": 0.788,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920485.6900015,
+   "skor": "İY 0-2 · MS 1-6",
+   "cozum": 1797087482.7510982
+  },
+  {
+   "anahtar": "1636477|ist_gol|",
+   "fid": 1636477,
+   "mac": "Trabzonspor - FK Jablonec",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.14,
+   "p": 0.771,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920486.556106,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1797087482.751117
+  },
+  {
+   "anahtar": "1636477|ist_korner|",
+   "fid": 1636477,
+   "mac": "Trabzonspor - FK Jablonec",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.19,
+   "p": 0.792,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796920486.6146946,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1797087482.7511394
+  },
+  {
+   "anahtar": "1636477|ist_kart|",
+   "fid": 1636477,
+   "mac": "Trabzonspor - FK Jablonec",
+   "saat": "2026-12-10T20:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.39,
+   "p": 0.74,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920486.669132,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1797087482.7511673
+  },
+  {
+   "anahtar": "1636377|ist_gol|",
+   "fid": 1636377,
+   "mac": "Aarhus - Twente",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.17,
+   "p": 0.809,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796920487.5528235,
+   "skor": "İY 0-0 · MS 1-0",
+   "cozum": 1797087482.7511852
+  },
+  {
+   "anahtar": "1636377|ist_korner|",
+   "fid": 1636377,
+   "mac": "Aarhus - Twente",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.18,
+   "p": 0.795,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920487.5919406,
+   "skor": "İY 0-0 · MS 1-0",
+   "cozum": 1797087482.7512057
+  },
+  {
+   "anahtar": "1636377|ist_kart|",
+   "fid": 1636377,
+   "mac": "Aarhus - Twente",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.17,
+   "p": 0.781,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920487.642983,
+   "skor": "İY 0-0 · MS 1-0",
+   "cozum": 1797087482.7512338
+  },
+  {
+   "anahtar": "1636394|ist_gol|",
+   "fid": 1636394,
+   "mac": "Brighton - Monaco",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.22,
+   "p": 0.734,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920488.5300941,
+   "skor": "İY 1-0 · MS 2-2",
+   "cozum": 1797087482.7512505
+  },
+  {
+   "anahtar": "1636394|ist_korner|",
+   "fid": 1636394,
+   "mac": "Brighton - Monaco",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.24,
+   "p": 0.768,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920488.576981,
+   "skor": "İY 1-0 · MS 2-2",
+   "cozum": 1797087482.7512925
+  },
+  {
+   "anahtar": "1636394|ist_kart|",
+   "fid": 1636394,
+   "mac": "Brighton - Monaco",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": 1.29,
+   "p": 0.729,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796920488.6205637,
+   "skor": "İY 1-0 · MS 2-2",
+   "cozum": 1797087482.751317
+  },
+  {
+   "anahtar": "1636403|ist_gol|",
+   "fid": 1636403,
+   "mac": "Egnatia Rrogozhinë - Kauno Žalgiris",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.24,
+   "p": 0.766,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920489.4290752,
+   "skor": "İY 1-0 · MS 3-1",
+   "cozum": 1797087482.751331
+  },
+  {
+   "anahtar": "1636403|ist_kart|",
+   "fid": 1636403,
+   "mac": "Egnatia Rrogozhinë - Kauno Žalgiris",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": 1.18,
+   "p": 0.794,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796920489.478844,
+   "skor": "İY 1-0 · MS 3-1",
+   "cozum": 1797087482.7513616
+  },
+  {
+   "anahtar": "1636418|ist_gol|",
+   "fid": 1636418,
+   "mac": "HNK Hajduk Split - FC Nordsjaelland",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.25,
+   "p": 0.784,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796925044.9312198,
+   "skor": "İY 0-2 · MS 0-4",
+   "cozum": 1797087482.7513766
+  },
+  {
+   "anahtar": "1636418|ist_korner|",
+   "fid": 1636418,
+   "mac": "HNK Hajduk Split - FC Nordsjaelland",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.15,
+   "p": 0.797,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796925044.9851003,
+   "skor": "İY 0-2 · MS 0-4",
+   "cozum": 1797087482.7513978
+  },
+  {
+   "anahtar": "1636418|ist_kart|",
+   "fid": 1636418,
+   "mac": "HNK Hajduk Split - FC Nordsjaelland",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.26,
+   "p": 0.796,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796925045.0289032,
+   "skor": "İY 0-2 · MS 0-4",
+   "cozum": 1797087482.7514224
+  },
+  {
+   "anahtar": "1636422|ist_gol|",
+   "fid": 1636422,
+   "mac": "Heart Of Midlothian - Borac Banja Luka",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.6,
+   "p": 0.656,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796925046.0473006,
+   "skor": "İY 0-0 · MS 1-0",
+   "cozum": 1797087482.7514367
+  },
+  {
+   "anahtar": "1636422|ist_korner|",
+   "fid": 1636422,
+   "mac": "Heart Of Midlothian - Borac Banja Luka",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.25,
+   "p": 0.755,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796925046.101728,
+   "skor": "İY 0-0 · MS 1-0",
+   "cozum": 1797087482.7514594
+  },
+  {
+   "anahtar": "1636422|ist_kart|",
+   "fid": 1636422,
+   "mac": "Heart Of Midlothian - Borac Banja Luka",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": 1.18,
+   "p": 0.807,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796925046.149215,
+   "skor": "İY 0-0 · MS 1-0",
+   "cozum": 1797087482.7514944
+  },
+  {
+   "anahtar": "1636451|ist_gol|",
+   "fid": 1636451,
+   "mac": "Mjallby AIF - Pafos",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 3.5 Alt",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Alt",
+    "cizgi": 3.5
+   },
+   "oran": 1.33,
+   "p": 0.777,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796925046.9231715,
+   "skor": "İY 0-1 · MS 0-1",
+   "cozum": 1797087482.751509
+  },
+  {
+   "anahtar": "1636451|ist_korner|",
+   "fid": 1636451,
+   "mac": "Mjallby AIF - Pafos",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.25,
+   "p": 0.779,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796925046.9737124,
+   "skor": "İY 0-1 · MS 0-1",
+   "cozum": 1797087482.75153
+  },
+  {
+   "anahtar": "1636451|ist_kart|",
+   "fid": 1636451,
+   "mac": "Mjallby AIF - Pafos",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.25,
+   "p": 0.81,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796925047.0177455,
+   "skor": "İY 0-1 · MS 0-1",
+   "cozum": 1797087482.7515638
+  },
+  {
+   "anahtar": "1636470|ist_gol|",
+   "fid": 1636470,
+   "mac": "St. Truiden - Ajax",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.57,
+   "p": 0.666,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796925047.9167721,
+   "skor": "İY 0-0 · MS 2-0",
+   "cozum": 1797087482.7516046
+  },
+  {
+   "anahtar": "1636470|ist_korner|",
+   "fid": 1636470,
+   "mac": "St. Truiden - Ajax",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.19,
+   "p": 0.77,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796925047.947851,
+   "skor": "İY 0-0 · MS 2-0",
+   "cozum": 1797087482.7516549
+  },
+  {
+   "anahtar": "1636470|ist_kart|",
+   "fid": 1636470,
+   "mac": "St. Truiden - Ajax",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.22,
+   "p": 0.791,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796925047.979587,
+   "skor": "İY 0-0 · MS 2-0",
+   "cozum": 1797087482.7520518
+  },
+  {
+   "anahtar": "1636472|ist_gol|",
+   "fid": 1636472,
+   "mac": "FC Thun - Gent",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.55,
+   "p": 0.624,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796925048.992282,
+   "skor": "İY 2-2 · MS 2-3",
+   "cozum": 1797087482.7520878
+  },
+  {
+   "anahtar": "1636472|ist_korner|",
+   "fid": 1636472,
+   "mac": "FC Thun - Gent",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.19,
+   "p": 0.764,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1796925049.0466118,
+   "skor": "İY 2-2 · MS 2-3",
+   "cozum": 1797087482.7521284
+  },
+  {
+   "anahtar": "1636472|ist_kart|",
+   "fid": 1636472,
+   "mac": "FC Thun - Gent",
+   "saat": "2026-12-10T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.3,
+   "p": 0.748,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1796925049.10144,
+   "skor": "İY 2-2 · MS 2-3",
+   "cozum": 1797087482.7521625
+  },
+  {
+   "anahtar": "1584496|ist_gol|",
+   "fid": 1584496,
+   "mac": "Eyüpspor - Galatasaray",
+   "saat": "2026-12-12T19:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.33,
+   "p": 0.706,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085156.7194414,
+   "skor": "İY 0-3 · MS 0-4",
+   "cozum": 1797145547.1445832
+  },
+  {
+   "anahtar": "1584496|ist_korner|",
+   "fid": 1584496,
+   "mac": "Eyüpspor - Galatasaray",
+   "saat": "2026-12-12T19:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.2,
+   "p": 0.785,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085156.9074295,
+   "skor": "İY 0-3 · MS 0-4",
+   "cozum": 1797145547.1446528
+  },
+  {
+   "anahtar": "1584496|ist_kart|",
+   "fid": 1584496,
+   "mac": "Eyüpspor - Galatasaray",
+   "saat": "2026-12-12T19:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": null,
+   "p": 0.795,
+   "not": "yalnız istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085157.0711093,
+   "skor": "İY 0-3 · MS 0-4",
+   "cozum": 1797145547.1446946
+  },
+  {
+   "anahtar": "1557511|ist_gol|",
+   "fid": 1557511,
+   "mac": "Fulham - Brentford",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.25,
+   "p": 0.746,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085158.6705012,
+   "skor": "İY 0-2 · MS 0-2",
+   "cozum": 1797145547.144716
+  },
+  {
+   "anahtar": "1557511|ist_korner|",
+   "fid": 1557511,
+   "mac": "Fulham - Brentford",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.25,
+   "p": 0.797,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085158.719116,
+   "skor": "İY 0-2 · MS 0-2",
+   "cozum": 1797145547.14475
+  },
+  {
+   "anahtar": "1557511|ist_kart|",
+   "fid": 1557511,
+   "mac": "Fulham - Brentford",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.17,
+   "p": 0.809,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085158.7668142,
+   "skor": "İY 0-2 · MS 0-2",
+   "cozum": 1797145547.1447804
+  },
+  {
+   "anahtar": "1557513|ist_gol|",
+   "fid": 1557513,
+   "mac": "Ipswich - Newcastle",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.2,
+   "p": 0.775,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085161.3728852,
+   "skor": "İY 0-3 · MS 0-3",
+   "cozum": 1797145547.1447997
+  },
+  {
+   "anahtar": "1557513|ist_korner|",
+   "fid": 1557513,
+   "mac": "Ipswich - Newcastle",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.19,
+   "p": 0.802,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085161.4556363,
+   "skor": "İY 0-3 · MS 0-3",
+   "cozum": 1797145547.1448421
+  },
+  {
+   "anahtar": "1557513|ist_kart|",
+   "fid": 1557513,
+   "mac": "Ipswich - Newcastle",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": 1.19,
+   "p": 0.811,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085161.5152738,
+   "skor": "İY 0-3 · MS 0-3",
+   "cozum": 1797145547.1448703
+  },
+  {
+   "anahtar": "1557514|ist_gol|",
+   "fid": 1557514,
+   "mac": "Liverpool - Leeds",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.22,
+   "p": 0.763,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085162.6207893,
+   "skor": "İY 0-0 · MS 0-0",
+   "cozum": 1797145547.14489
+  },
+  {
+   "anahtar": "1557514|ist_korner|",
+   "fid": 1557514,
+   "mac": "Liverpool - Leeds",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.2,
+   "p": 0.771,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085162.679614,
+   "skor": "İY 0-0 · MS 0-0",
+   "cozum": 1797145547.1449354
+  },
+  {
+   "anahtar": "1557514|ist_kart|",
+   "fid": 1557514,
+   "mac": "Liverpool - Leeds",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.2,
+   "p": 0.785,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085162.8038676,
+   "skor": "İY 0-0 · MS 0-0",
+   "cozum": 1797145547.1449664
+  },
+  {
+   "anahtar": "1557515|ist_gol|",
+   "fid": 1557515,
+   "mac": "Manchester City - Chelsea",
+   "saat": "2026-12-12T20:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.14,
+   "p": 0.804,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085164.4115665,
+   "skor": "İY 0-1 · MS 3-3",
+   "cozum": 1797145547.1449847
+  },
+  {
+   "anahtar": "1557515|ist_korner|",
+   "fid": 1557515,
+   "mac": "Manchester City - Chelsea",
+   "saat": "2026-12-12T20:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.26,
+   "p": 0.771,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085164.4609165,
+   "skor": "İY 0-1 · MS 3-3",
+   "cozum": 1797145547.1450248
+  },
+  {
+   "anahtar": "1557515|ist_kart|",
+   "fid": 1557515,
+   "mac": "Manchester City - Chelsea",
+   "saat": "2026-12-12T20:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.37,
+   "p": 0.731,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797088285.3518474,
+   "skor": "İY 0-1 · MS 3-3",
+   "cozum": 1797145547.1450565
+  },
+  {
+   "anahtar": "1570492|ist_gol|",
+   "fid": 1570492,
+   "mac": "Villarreal - Rayo Vallecano",
+   "saat": "2026-12-12T18:15:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.44,
+   "p": 0.668,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085165.622468,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1797145547.1450744
+  },
+  {
+   "anahtar": "1570492|ist_korner|",
+   "fid": 1570492,
+   "mac": "Villarreal - Rayo Vallecano",
+   "saat": "2026-12-12T18:15:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.11,
+   "p": 0.817,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085165.6697745,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1797145547.1451073
+  },
+  {
+   "anahtar": "1570492|ist_kart|",
+   "fid": 1570492,
+   "mac": "Villarreal - Rayo Vallecano",
+   "saat": "2026-12-12T18:15:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.26,
+   "p": 0.72,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085165.7533069,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1797145547.1451344
+  },
+  {
+   "anahtar": "1570489|ist_gol|",
+   "fid": 1570489,
+   "mac": "Malaga - Barcelona",
+   "saat": "2026-12-12T20:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.21,
+   "p": 0.792,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797090963.4439576,
+   "skor": "İY 0-3 · MS 0-6",
+   "cozum": 1797145547.1451507
+  },
+  {
+   "anahtar": "1570489|ist_korner|",
+   "fid": 1570489,
+   "mac": "Malaga - Barcelona",
+   "saat": "2026-12-12T20:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.24,
+   "p": 0.774,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085167.3558626,
+   "skor": "İY 0-3 · MS 0-6",
+   "cozum": 1797145547.1451833
+  },
+  {
+   "anahtar": "1570489|ist_kart|",
+   "fid": 1570489,
+   "mac": "Malaga - Barcelona",
+   "saat": "2026-12-12T20:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.13,
+   "p": 0.753,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085167.437151,
+   "skor": "İY 0-3 · MS 0-6",
+   "cozum": 1797145547.145211
+  },
+  {
+   "anahtar": "1570484|ist_gol|",
+   "fid": 1570484,
+   "mac": "Real Betis - Racing Santander",
+   "saat": "2026-12-12T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.29,
+   "p": 0.697,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085169.3162103,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1797145547.1452274
+  },
+  {
+   "anahtar": "1570484|ist_korner|",
+   "fid": 1570484,
+   "mac": "Real Betis - Racing Santander",
+   "saat": "2026-12-12T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 8.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 8.5,
+    "secim": "Üst"
+   },
+   "oran": 1.25,
+   "p": 0.763,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085169.6375158,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1797145547.1452603
+  },
+  {
+   "anahtar": "1570484|ist_kart|",
+   "fid": 1570484,
+   "mac": "Real Betis - Racing Santander",
+   "saat": "2026-12-12T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": 1.18,
+   "p": 0.815,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085169.9427135,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1797145547.1452918
+  },
+  {
+   "anahtar": "1550233|ist_gol|",
+   "fid": 1550233,
+   "mac": "Lecce - Sassuolo",
+   "saat": "2026-12-12T20:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.27,
+   "p": 0.765,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085171.7487836,
+   "skor": "İY 0-1 · MS 0-1",
+   "cozum": 1797145547.1453087
+  },
+  {
+   "anahtar": "1550233|ist_korner|",
+   "fid": 1550233,
+   "mac": "Lecce - Sassuolo",
+   "saat": "2026-12-12T20:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.18,
+   "p": 0.764,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085171.7902317,
+   "skor": "İY 0-1 · MS 0-1",
+   "cozum": 1797145547.14535
+  },
+  {
+   "anahtar": "1550233|ist_kart|",
+   "fid": 1550233,
+   "mac": "Lecce - Sassuolo",
+   "saat": "2026-12-12T20:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 4.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 4.5,
+    "secim": "Alt"
+   },
+   "oran": 1.39,
+   "p": 0.708,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085171.838365,
+   "skor": "İY 0-1 · MS 0-1",
+   "cozum": 1797145547.145389
+  },
+  {
+   "anahtar": "1550229|ist_gol|",
+   "fid": 1550229,
+   "mac": "Como - Bologna",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.24,
+   "p": 0.724,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085175.9665647,
+   "skor": "İY 0-1 · MS 2-1",
+   "cozum": 1797145547.145408
+  },
+  {
+   "anahtar": "1550229|ist_korner|",
+   "fid": 1550229,
+   "mac": "Como - Bologna",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.16,
+   "p": 0.791,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085176.0178487,
+   "skor": "İY 0-1 · MS 2-1",
+   "cozum": 1797145547.1454425
+  },
+  {
+   "anahtar": "1550229|ist_kart|",
+   "fid": 1550229,
+   "mac": "Como - Bologna",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.22,
+   "p": 0.769,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085176.0786684,
+   "skor": "İY 0-1 · MS 2-1",
+   "cozum": 1797145547.1454706
+  },
+  {
+   "anahtar": "1575250|ist_gol|",
+   "fid": 1575250,
+   "mac": "Borussia Dortmund - FC Augsburg",
+   "saat": "2026-12-12T17:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.38,
+   "p": 0.71,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085177.6482542,
+   "skor": "İY 4-0 · MS 4-2",
+   "cozum": 1797094640.511603
+  },
+  {
+   "anahtar": "1575250|ist_korner|",
+   "fid": 1575250,
+   "mac": "Borussia Dortmund - FC Augsburg",
+   "saat": "2026-12-12T17:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.27,
+   "p": 0.768,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085177.8338416,
+   "skor": "İY 4-0 · MS 4-2",
+   "cozum": 1797094640.5116386
+  },
+  {
+   "anahtar": "1575250|ist_kart|",
+   "fid": 1575250,
+   "mac": "Borussia Dortmund - FC Augsburg",
+   "saat": "2026-12-12T17:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.16,
+   "p": 0.782,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085177.9215605,
+   "skor": "İY 4-0 · MS 4-2",
+   "cozum": 1797094640.5116608
+  },
+  {
+   "anahtar": "1575251|ist_gol|",
+   "fid": 1575251,
+   "mac": "VfB Stuttgart - Union Berlin",
+   "saat": "2026-12-12T17:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.1,
+   "p": 0.815,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085179.5213788,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1797094640.511671
+  },
+  {
+   "anahtar": "1575251|ist_korner|",
+   "fid": 1575251,
+   "mac": "VfB Stuttgart - Union Berlin",
+   "saat": "2026-12-12T17:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.12,
+   "p": 0.799,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085179.5913732,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1797094640.511685
+  },
+  {
+   "anahtar": "1575251|ist_kart|",
+   "fid": 1575251,
+   "mac": "VfB Stuttgart - Union Berlin",
+   "saat": "2026-12-12T17:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.27,
+   "p": 0.762,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085179.646368,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1797094640.5116985
+  },
+  {
+   "anahtar": "1575254|ist_gol|",
+   "fid": 1575254,
+   "mac": "1. FC Köln - RB Leipzig",
+   "saat": "2026-12-12T17:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.36,
+   "p": 0.709,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085181.1263561,
+   "skor": "İY 3-1 · MS 4-1",
+   "cozum": 1797094640.511707
+  },
+  {
+   "anahtar": "1575254|ist_korner|",
+   "fid": 1575254,
+   "mac": "1. FC Köln - RB Leipzig",
+   "saat": "2026-12-12T17:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.16,
+   "p": 0.793,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085181.185656,
+   "skor": "İY 3-1 · MS 4-1",
+   "cozum": 1797094640.5117204
+  },
+  {
+   "anahtar": "1575254|ist_kart|",
+   "fid": 1575254,
+   "mac": "1. FC Köln - RB Leipzig",
+   "saat": "2026-12-12T17:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": 1.42,
+   "p": 0.734,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085181.254805,
+   "skor": "İY 3-1 · MS 4-1",
+   "cozum": 1797094640.511734
+  },
+  {
+   "anahtar": "1575256|ist_gol|",
+   "fid": 1575256,
+   "mac": "SC Paderborn 07 - SV Elversberg",
+   "saat": "2026-12-12T17:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.44,
+   "p": 0.684,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085182.9886374,
+   "skor": "İY 0-2 · MS 1-4",
+   "cozum": 1797094640.5117414
+  },
+  {
+   "anahtar": "1575256|ist_korner|",
+   "fid": 1575256,
+   "mac": "SC Paderborn 07 - SV Elversberg",
+   "saat": "2026-12-12T17:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.15,
+   "p": 0.789,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085183.046554,
+   "skor": "İY 0-2 · MS 1-4",
+   "cozum": 1797094640.5117526
+  },
+  {
+   "anahtar": "1575256|ist_kart|",
+   "fid": 1575256,
+   "mac": "SC Paderborn 07 - SV Elversberg",
+   "saat": "2026-12-12T17:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.24,
+   "p": 0.806,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085183.1106474,
+   "skor": "İY 0-2 · MS 1-4",
+   "cozum": 1797094640.5117662
+  },
+  {
+   "anahtar": "1575249|ist_gol|",
+   "fid": 1575249,
+   "mac": "Borussia Mönchengladbach - Eintracht Frankfurt",
+   "saat": "2026-12-12T20:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.34,
+   "p": 0.647,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085185.8125553,
+   "skor": "İY 1-1 · MS 2-2",
+   "cozum": 1797145547.1455016
+  },
+  {
+   "anahtar": "1575249|ist_korner|",
+   "fid": 1575249,
+   "mac": "Borussia Mönchengladbach - Eintracht Frankfurt",
+   "saat": "2026-12-12T20:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.15,
+   "p": 0.796,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085185.8635995,
+   "skor": "İY 1-1 · MS 2-2",
+   "cozum": 1797145547.145529
+  },
+  {
+   "anahtar": "1575249|ist_kart|",
+   "fid": 1575249,
+   "mac": "Borussia Mönchengladbach - Eintracht Frankfurt",
+   "saat": "2026-12-12T20:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.37,
+   "p": 0.753,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797090971.8179805,
+   "skor": "İY 1-1 · MS 2-2",
+   "cozum": 1797145547.1458411
+  },
+  {
+   "anahtar": "1552852|ist_gol|",
+   "fid": 1552852,
+   "mac": "Paris Saint Germain - Paris FC",
+   "saat": "2026-12-12T19:15:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.14,
+   "p": 0.775,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085187.4831457,
+   "skor": "İY 2-0 · MS 2-0",
+   "cozum": 1797145547.1458824
+  },
+  {
+   "anahtar": "1552852|ist_korner|",
+   "fid": 1552852,
+   "mac": "Paris Saint Germain - Paris FC",
+   "saat": "2026-12-12T19:15:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.22,
+   "p": 0.774,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085187.569986,
+   "skor": "İY 2-0 · MS 2-0",
+   "cozum": 1797145547.145922
+  },
+  {
+   "anahtar": "1552852|ist_kart|",
+   "fid": 1552852,
+   "mac": "Paris Saint Germain - Paris FC",
+   "saat": "2026-12-12T19:15:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.15,
+   "p": 0.806,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085187.615318,
+   "skor": "İY 2-0 · MS 2-0",
+   "cozum": 1797145547.1459577
+  },
+  {
+   "anahtar": "1552846|ist_gol|",
+   "fid": 1552846,
+   "mac": "Angers - Strasbourg",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.22,
+   "p": 0.813,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085190.1267138,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1797145547.1459794
+  },
+  {
+   "anahtar": "1552846|ist_korner|",
+   "fid": 1552846,
+   "mac": "Angers - Strasbourg",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.21,
+   "p": 0.785,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085190.2442584,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1797145547.1460142
+  },
+  {
+   "anahtar": "1552846|ist_kart|",
+   "fid": 1552846,
+   "mac": "Angers - Strasbourg",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.25,
+   "p": 0.785,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085190.5151212,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1797145547.1460598
+  },
+  {
+   "anahtar": "1552848|ist_gol|",
+   "fid": 1552848,
+   "mac": "Stade Brestois 29 - Estac Troyes",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.24,
+   "p": 0.769,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085193.632442,
+   "skor": "İY 0-0 · MS 0-1",
+   "cozum": 1797145547.146081
+  },
+  {
+   "anahtar": "1552848|ist_korner|",
+   "fid": 1552848,
+   "mac": "Stade Brestois 29 - Estac Troyes",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.18,
+   "p": 0.765,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085193.6864984,
+   "skor": "İY 0-0 · MS 0-1",
+   "cozum": 1797145547.1461112
+  },
+  {
+   "anahtar": "1552848|ist_kart|",
+   "fid": 1552848,
+   "mac": "Stade Brestois 29 - Estac Troyes",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.27,
+   "p": 0.754,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085193.7483153,
+   "skor": "İY 0-0 · MS 0-1",
+   "cozum": 1797145547.1461504
+  },
+  {
+   "anahtar": "1552849|ist_gol|",
+   "fid": 1552849,
+   "mac": "Le Havre - Le Mans",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.29,
+   "p": 0.776,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085194.8047388,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1797145547.1461704
+  },
+  {
+   "anahtar": "1552849|ist_korner|",
+   "fid": 1552849,
+   "mac": "Le Havre - Le Mans",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.23,
+   "p": 0.792,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085194.8461266,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1797145547.1461957
+  },
+  {
+   "anahtar": "1552849|ist_kart|",
+   "fid": 1552849,
+   "mac": "Le Havre - Le Mans",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.2,
+   "p": 0.804,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085194.9100735,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1797145547.1462286
+  },
+  {
+   "anahtar": "1552851|ist_gol|",
+   "fid": 1552851,
+   "mac": "Nice - Lens",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.67,
+   "p": 0.653,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085196.3216813,
+   "skor": "İY 0-1 · MS 1-2",
+   "cozum": 1797145547.146249
+  },
+  {
+   "anahtar": "1552851|ist_korner|",
+   "fid": 1552851,
+   "mac": "Nice - Lens",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.19,
+   "p": 0.769,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085196.3796911,
+   "skor": "İY 0-1 · MS 1-2",
+   "cozum": 1797145547.1462753
+  },
+  {
+   "anahtar": "1552851|ist_kart|",
+   "fid": 1552851,
+   "mac": "Nice - Lens",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.21,
+   "p": 0.789,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085196.4387548,
+   "skor": "İY 0-1 · MS 1-2",
+   "cozum": 1797145547.1463032
+  },
+  {
+   "anahtar": "1575566|ist_gol|",
+   "fid": 1575566,
+   "mac": "Estoril - Santa Clara",
+   "saat": "2026-12-12T18:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.3,
+   "p": 0.728,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085197.848151,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1797145547.1463203
+  },
+  {
+   "anahtar": "1575566|ist_korner|",
+   "fid": 1575566,
+   "mac": "Estoril - Santa Clara",
+   "saat": "2026-12-12T18:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.25,
+   "p": 0.773,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085197.9075427,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1797145547.1463454
+  },
+  {
+   "anahtar": "1575566|ist_kart|",
+   "fid": 1575566,
+   "mac": "Estoril - Santa Clara",
+   "saat": "2026-12-12T18:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": null,
+   "p": 0.765,
+   "not": "yalnız istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085197.9803097,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1797145547.1463752
+  },
+  {
+   "anahtar": "1575569|ist_gol|",
+   "fid": 1575569,
+   "mac": "Maritimo - Rio Ave",
+   "saat": "2026-12-12T21:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 3.5 Alt",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Alt",
+    "cizgi": 3.5
+   },
+   "oran": 1.22,
+   "p": 0.804,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797088317.6899688,
+   "skor": "İY 0-1 · MS 1-2",
+   "cozum": 1797145547.146393
+  },
+  {
+   "anahtar": "1575569|ist_korner|",
+   "fid": 1575569,
+   "mac": "Maritimo - Rio Ave",
+   "saat": "2026-12-12T21:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.19,
+   "p": 0.795,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085200.0068905,
+   "skor": "İY 0-1 · MS 1-2",
+   "cozum": 1797145547.1464272
+  },
+  {
+   "anahtar": "1575569|ist_kart|",
+   "fid": 1575569,
+   "mac": "Maritimo - Rio Ave",
+   "saat": "2026-12-12T21:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": null,
+   "p": 0.819,
+   "not": "yalnız istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085200.1129794,
+   "skor": "İY 0-1 · MS 1-2",
+   "cozum": 1797145547.1464572
+  },
+  {
+   "anahtar": "1575568|ist_gol|",
+   "fid": 1575568,
+   "mac": "GIL Vicente - Sporting CP",
+   "saat": "2026-12-12T23:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 3.5 Alt",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Alt",
+    "cizgi": 3.5
+   },
+   "oran": 1.33,
+   "p": 0.752,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085204.1465294,
+   "skor": "İY 0-0 · MS 0-4",
+   "cozum": 1797145547.1464736
+  },
+  {
+   "anahtar": "1575568|ist_korner|",
+   "fid": 1575568,
+   "mac": "GIL Vicente - Sporting CP",
+   "saat": "2026-12-12T23:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.2,
+   "p": 0.791,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085204.2247663,
+   "skor": "İY 0-0 · MS 0-4",
+   "cozum": 1797145547.146497
+  },
+  {
+   "anahtar": "1575568|ist_kart|",
+   "fid": 1575568,
+   "mac": "GIL Vicente - Sporting CP",
+   "saat": "2026-12-12T23:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.31,
+   "p": 0.758,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085204.301083,
+   "skor": "İY 0-0 · MS 0-4",
+   "cozum": 1797145547.1465247
+  },
+  {
+   "anahtar": "1552258|ist_gol|",
+   "fid": 1552258,
+   "mac": "Utrecht - Fortuna Sittard",
+   "saat": "2026-12-12T18:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.17,
+   "p": 0.818,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085205.7563713,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1797145547.1465425
+  },
+  {
+   "anahtar": "1552258|ist_korner|",
+   "fid": 1552258,
+   "mac": "Utrecht - Fortuna Sittard",
+   "saat": "2026-12-12T18:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.17,
+   "p": 0.791,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085205.888196,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1797145547.146566
+  },
+  {
+   "anahtar": "1552258|ist_kart|",
+   "fid": 1552258,
+   "mac": "Utrecht - Fortuna Sittard",
+   "saat": "2026-12-12T18:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.806,
+   "not": "yalnız istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085205.9641392,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1797145547.1465943
+  },
+  {
+   "anahtar": "1552255|ist_gol|",
+   "fid": 1552255,
+   "mac": "Heerenveen - GO Ahead Eagles",
+   "saat": "2026-12-12T20:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.39,
+   "p": 0.689,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085209.7388937,
+   "skor": "İY 0-0 · MS 3-0",
+   "cozum": 1797145547.14661
+  },
+  {
+   "anahtar": "1552255|ist_korner|",
+   "fid": 1552255,
+   "mac": "Heerenveen - GO Ahead Eagles",
+   "saat": "2026-12-12T20:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.13,
+   "p": 0.803,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085209.805875,
+   "skor": "İY 0-0 · MS 3-0",
+   "cozum": 1797145547.1466398
+  },
+  {
+   "anahtar": "1552255|ist_kart|",
+   "fid": 1552255,
+   "mac": "Heerenveen - GO Ahead Eagles",
+   "saat": "2026-12-12T20:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 4.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 4.5,
+    "secim": "Alt"
+   },
+   "oran": 1.37,
+   "p": 0.78,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085209.880938,
+   "skor": "İY 0-0 · MS 3-0",
+   "cozum": 1797145547.1466665
+  },
+  {
+   "anahtar": "1552260|ist_gol|",
+   "fid": 1552260,
+   "mac": "PEC Zwolle - Excelsior",
+   "saat": "2026-12-12T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.25,
+   "p": 0.751,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085214.6420934,
+   "skor": "İY 0-2 · MS 0-2",
+   "cozum": 1797145547.1466835
+  },
+  {
+   "anahtar": "1552260|ist_korner|",
+   "fid": 1552260,
+   "mac": "PEC Zwolle - Excelsior",
+   "saat": "2026-12-12T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.25,
+   "p": 0.765,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085214.716325,
+   "skor": "İY 0-2 · MS 0-2",
+   "cozum": 1797145547.1467073
+  },
+  {
+   "anahtar": "1552260|ist_kart|",
+   "fid": 1552260,
+   "mac": "PEC Zwolle - Excelsior",
+   "saat": "2026-12-12T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 4.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 4.5,
+    "secim": "Alt"
+   },
+   "oran": 1.33,
+   "p": 0.706,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085214.785585,
+   "skor": "İY 0-2 · MS 0-2",
+   "cozum": 1797145547.1467361
+  },
+  {
+   "anahtar": "1585861|ist_gol|",
+   "fid": 1585861,
+   "mac": "Bodrum FK - Iğdır FK",
+   "saat": "2026-12-12T19:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 3.5 Alt",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Alt",
+    "cizgi": 3.5
+   },
+   "oran": 1.28,
+   "p": 0.736,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085220.1425745,
+   "skor": "İY 1-0 · MS 1-2",
+   "cozum": 1797145547.1467547
+  },
+  {
+   "anahtar": "1585861|ist_korner|",
+   "fid": 1585861,
+   "mac": "Bodrum FK - Iğdır FK",
+   "saat": "2026-12-12T19:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.21,
+   "p": 0.776,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085220.2084758,
+   "skor": "İY 1-0 · MS 1-2",
+   "cozum": 1797145547.1467803
+  },
+  {
+   "anahtar": "1585861|ist_kart|",
+   "fid": 1585861,
+   "mac": "Bodrum FK - Iğdır FK",
+   "saat": "2026-12-12T19:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.741,
+   "not": "yalnız istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797085220.2687228,
+   "skor": "İY 1-0 · MS 1-2",
+   "cozum": 1797145547.1468086
+  },
+  {
+   "anahtar": "1558703|ist_gol|",
+   "fid": 1558703,
+   "mac": "Kortrijk - Lommel United",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.18,
+   "p": 0.787,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085223.583211,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1797145547.146827
+  },
+  {
+   "anahtar": "1558703|ist_korner|",
+   "fid": 1558703,
+   "mac": "Kortrijk - Lommel United",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.17,
+   "p": 0.788,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085223.683853,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1797145547.1468644
+  },
+  {
+   "anahtar": "1558703|ist_kart|",
+   "fid": 1558703,
+   "mac": "Kortrijk - Lommel United",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.31,
+   "p": 0.728,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797086509.7061155,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1797145547.1468933
+  },
+  {
+   "anahtar": "1558705|ist_gol|",
+   "fid": 1558705,
+   "mac": "RAAL La Louvière - Antwerp",
+   "saat": "2026-12-12T20:15:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.3,
+   "p": 0.757,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085225.9238534,
+   "skor": "İY 1-0 · MS 2-2",
+   "cozum": 1797145547.146912
+  },
+  {
+   "anahtar": "1558705|ist_korner|",
+   "fid": 1558705,
+   "mac": "RAAL La Louvière - Antwerp",
+   "saat": "2026-12-12T20:15:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.18,
+   "p": 0.792,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085225.9862013,
+   "skor": "İY 1-0 · MS 2-2",
+   "cozum": 1797145547.1469398
+  },
+  {
+   "anahtar": "1558705|ist_kart|",
+   "fid": 1558705,
+   "mac": "RAAL La Louvière - Antwerp",
+   "saat": "2026-12-12T20:15:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": 1.17,
+   "p": 0.814,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085226.0400178,
+   "skor": "İY 1-0 · MS 2-2",
+   "cozum": 1797145547.1469736
+  },
+  {
+   "anahtar": "1558699|ist_gol|",
+   "fid": 1558699,
+   "mac": "SK Beveren - Cercle Brugge",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.2,
+   "p": 0.783,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085232.057524,
+   "skor": "İY 1-0 · MS 3-0",
+   "cozum": 1797145547.1469884
+  },
+  {
+   "anahtar": "1558699|ist_korner|",
+   "fid": 1558699,
+   "mac": "SK Beveren - Cercle Brugge",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.23,
+   "p": 0.767,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085232.3158062,
+   "skor": "İY 1-0 · MS 3-0",
+   "cozum": 1797145547.1470127
+  },
+  {
+   "anahtar": "1558699|ist_kart|",
+   "fid": 1558699,
+   "mac": "SK Beveren - Cercle Brugge",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.34,
+   "p": 0.737,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797085232.5430267,
+   "skor": "İY 1-0 · MS 3-0",
+   "cozum": 1797145547.1470397
+  },
+  {
+   "anahtar": "1584497|yorumcu_iyms|",
+   "fid": 1584497,
+   "mac": "Fenerbahçe - Trabzonspor",
+   "saat": "2026-12-13T16:00:00+00:00",
+   "kaynak": "yorumcu_iyms",
+   "baslik": "İY/MS 1/1",
+   "kural": {
+    "pazar": "İY/MS",
+    "secim": "1/1",
+    "cizgi": null
+   },
+   "oran": 2.75,
+   "p": 0.304,
+   "not": "",
+   "durum": "bekliyor",
+   "zaman": 1797086325.8158758
+  },
+  {
+   "anahtar": "1584497|yorumcu_cift|",
+   "fid": 1584497,
+   "mac": "Fenerbahçe - Trabzonspor",
+   "saat": "2026-12-13T16:00:00+00:00",
+   "kaynak": "yorumcu_cift",
+   "baslik": "İY/MS 1/1 + 0/1",
+   "kural": {
+    "tip": "veya",
+    "kurallar": [
+     {
+      "pazar": "İY/MS",
+      "secim": "1/1",
+      "cizgi": null
+     },
+     {
+      "pazar": "İY/MS",
+      "secim": "X/1",
+      "cizgi": null
+     }
+    ]
+   },
+   "oran": 1.83,
+   "p": 0.461,
+   "not": "",
+   "durum": "bekliyor",
+   "zaman": 1797086325.897848
+  },
+  {
+   "anahtar": "1558706|ist_gol|",
+   "fid": 1558706,
+   "mac": "Zulte Waregem - Standard Liege",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.3,
+   "p": 0.749,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797088345.4285324,
+   "skor": "İY 3-1 · MS 4-2",
+   "cozum": 1797145547.1470966
+  },
+  {
+   "anahtar": "1558706|ist_korner|",
+   "fid": 1558706,
+   "mac": "Zulte Waregem - Standard Liege",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.18,
+   "p": 0.783,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797086521.2545292,
+   "skor": "İY 3-1 · MS 4-2",
+   "cozum": 1797145547.1471221
+  },
+  {
+   "anahtar": "1558706|ist_kart|",
+   "fid": 1558706,
+   "mac": "Zulte Waregem - Standard Liege",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.31,
+   "p": 0.762,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797086521.3341355,
+   "skor": "İY 3-1 · MS 4-2",
+   "cozum": 1797145547.1471493
+  },
+  {
+   "anahtar": "1563323|ist_gol|",
+   "fid": 1563323,
+   "mac": "Blackburn - Derby",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.29,
+   "p": 0.739,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797086524.0696974,
+   "skor": "İY 0-0 · MS 0-1",
+   "cozum": 1797145547.1472006
+  },
+  {
+   "anahtar": "1563323|ist_korner|",
+   "fid": 1563323,
+   "mac": "Blackburn - Derby",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.14,
+   "p": 0.808,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797086524.1404746,
+   "skor": "İY 0-0 · MS 0-1",
+   "cozum": 1797145547.1472218
+  },
+  {
+   "anahtar": "1563323|ist_kart|",
+   "fid": 1563323,
+   "mac": "Blackburn - Derby",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.33,
+   "p": 0.737,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797086524.2036455,
+   "skor": "İY 0-0 · MS 0-1",
+   "cozum": 1797145547.1472487
+  },
+  {
+   "anahtar": "1563325|ist_gol|",
+   "fid": 1563325,
+   "mac": "Cardiff - Southampton",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": null,
+   "p": 0.725,
+   "not": "yalnız istatistik",
+   "durum": "kazandi",
+   "zaman": 1797086527.0257082,
+   "skor": "İY 0-0 · MS 4-1",
+   "cozum": 1797145547.1472616
+  },
+  {
+   "anahtar": "1563325|ist_korner|",
+   "fid": 1563325,
+   "mac": "Cardiff - Southampton",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 9.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 9.5,
+    "secim": "Üst"
+   },
+   "oran": null,
+   "p": 0.745,
+   "not": "yalnız istatistik",
+   "durum": "kazandi",
+   "zaman": 1797086527.100624,
+   "skor": "İY 0-0 · MS 4-1",
+   "cozum": 1797145547.1472833
+  },
+  {
+   "anahtar": "1563325|ist_kart|",
+   "fid": 1563325,
+   "mac": "Cardiff - Southampton",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": null,
+   "p": 0.753,
+   "not": "yalnız istatistik",
+   "durum": "kazandi",
+   "zaman": 1797086527.1672754,
+   "skor": "İY 0-0 · MS 4-1",
+   "cozum": 1797145547.1473086
+  },
+  {
+   "anahtar": "1563326|ist_gol|",
+   "fid": 1563326,
+   "mac": "Charlton - Swansea",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.28,
+   "p": 0.782,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797086531.82495,
+   "skor": "İY 1-0 · MS 1-1",
+   "cozum": 1797145547.1473227
+  },
+  {
+   "anahtar": "1563326|ist_korner|",
+   "fid": 1563326,
+   "mac": "Charlton - Swansea",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.18,
+   "p": 0.775,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797086531.8907151,
+   "skor": "İY 1-0 · MS 1-1",
+   "cozum": 1797145547.1473432
+  },
+  {
+   "anahtar": "1563326|ist_kart|",
+   "fid": 1563326,
+   "mac": "Charlton - Swansea",
+   "saat": "2026-12-12T18:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.781,
+   "not": "yalnız istatistik",
+   "durum": "kazandi",
+   "zaman": 1797086531.952727,
+   "skor": "İY 1-0 · MS 1-1",
+   "cozum": 1797145547.147369
+  },
+  {
+   "anahtar": "1584496|yorumcu_iyms|",
+   "fid": 1584496,
+   "mac": "Eyüpspor - Galatasaray",
+   "saat": "2026-12-12T16:00:00+00:00",
+   "kaynak": "yorumcu_iyms",
+   "baslik": "İY/MS 2/2",
+   "kural": {
+    "pazar": "İY/MS",
+    "secim": "2/2",
+    "cizgi": null
+   },
+   "oran": 1.53,
+   "p": 0.542,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797087329.0040333,
+   "skor": "İY 0-3 · MS 0-4",
+   "cozum": 1797145547.1474779
+  },
+  {
+   "anahtar": "1570489|yorumcu_iyms|",
+   "fid": 1570489,
+   "mac": "Malaga - Barcelona",
+   "saat": "2026-12-12T17:30:00+00:00",
+   "kaynak": "yorumcu_iyms",
+   "baslik": "İY/MS 2/2",
+   "kural": {
+    "pazar": "İY/MS",
+    "secim": "2/2",
+    "cizgi": null
+   },
+   "oran": 1.55,
+   "p": 0.533,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797087329.0761604,
+   "skor": "İY 0-3 · MS 0-6",
+   "cozum": 1797145547.147534
+  },
+  {
+   "anahtar": "1575249|yorumcu_iyms|",
+   "fid": 1575249,
+   "mac": "Borussia Mönchengladbach - Eintracht Frankfurt",
+   "saat": "2026-12-12T17:30:00+00:00",
+   "kaynak": "yorumcu_iyms",
+   "baslik": "İY/MS 2/2",
+   "kural": {
+    "pazar": "İY/MS",
+    "secim": "2/2",
+    "cizgi": null
+   },
+   "oran": 3.5,
+   "p": 0.238,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1797087329.150541,
+   "skor": "İY 1-1 · MS 2-2",
+   "cozum": 1797145547.1475792
+  },
+  {
+   "anahtar": "1584496|yorumcu_cift|",
+   "fid": 1584496,
+   "mac": "Eyüpspor - Galatasaray",
+   "saat": "2026-12-12T16:00:00+00:00",
+   "kaynak": "yorumcu_cift",
+   "baslik": "İY/MS 2/2 + 0/2",
+   "kural": {
+    "tip": "veya",
+    "kurallar": [
+     {
+      "pazar": "İY/MS",
+      "secim": "2/2",
+      "cizgi": null
+     },
+     {
+      "pazar": "İY/MS",
+      "secim": "X/2",
+      "cizgi": null
+     }
+    ]
+   },
+   "oran": 1.14,
+   "p": 0.737,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797087329.2177608,
+   "skor": "İY 0-3 · MS 0-4",
+   "cozum": 1797145547.1476567
+  },
+  {
+   "anahtar": "1570489|yorumcu_cift|",
+   "fid": 1570489,
+   "mac": "Malaga - Barcelona",
+   "saat": "2026-12-12T17:30:00+00:00",
+   "kaynak": "yorumcu_cift",
+   "baslik": "İY/MS 2/2 + 0/2",
+   "kural": {
+    "tip": "veya",
+    "kurallar": [
+     {
+      "pazar": "İY/MS",
+      "secim": "2/2",
+      "cizgi": null
+     },
+     {
+      "pazar": "İY/MS",
+      "secim": "X/2",
+      "cizgi": null
+     }
+    ]
+   },
+   "oran": 1.18,
+   "p": 0.707,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797087329.2982814,
+   "skor": "İY 0-3 · MS 0-6",
+   "cozum": 1797145547.1477184
+  },
+  {
+   "anahtar": "1575249|yorumcu_cift|",
+   "fid": 1575249,
+   "mac": "Borussia Mönchengladbach - Eintracht Frankfurt",
+   "saat": "2026-12-12T17:30:00+00:00",
+   "kaynak": "yorumcu_cift",
+   "baslik": "İY/MS 2/2 + 0/2",
+   "kural": {
+    "tip": "veya",
+    "kurallar": [
+     {
+      "pazar": "İY/MS",
+      "secim": "2/2",
+      "cizgi": null
+     },
+     {
+      "pazar": "İY/MS",
+      "secim": "X/2",
+      "cizgi": null
+     }
+    ]
+   },
+   "oran": 2.23,
+   "p": 0.377,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1797087329.3747323,
+   "skor": "İY 1-1 · MS 2-2",
+   "cozum": 1797145547.1480095
+  },
+  {
+   "anahtar": "1557515|yorumcu_iyms|",
+   "fid": 1557515,
+   "mac": "Manchester City - Chelsea",
+   "saat": "2026-12-12T17:30:00+00:00",
+   "kaynak": "yorumcu_iyms",
+   "baslik": "İY/MS 1/1",
+   "kural": {
+    "pazar": "İY/MS",
+    "secim": "1/1",
+    "cizgi": null
+   },
+   "oran": 2.45,
+   "p": 0.341,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1797087330.4326472,
+   "skor": "İY 0-1 · MS 3-3",
+   "cozum": 1797145547.1480582
+  },
+  {
+   "anahtar": "1552255|yorumcu_iyms|",
+   "fid": 1552255,
+   "mac": "Heerenveen - GO Ahead Eagles",
+   "saat": "2026-12-12T17:45:00+00:00",
+   "kaynak": "yorumcu_iyms",
+   "baslik": "İY/MS 1/1",
+   "kural": {
+    "pazar": "İY/MS",
+    "secim": "1/1",
+    "cizgi": null
+   },
+   "oran": 2.47,
+   "p": 0.336,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1797087330.88642,
+   "skor": "İY 0-0 · MS 3-0",
+   "cozum": 1797145547.1480966
+  },
+  {
+   "anahtar": "1557515|yorumcu_cift|",
+   "fid": 1557515,
+   "mac": "Manchester City - Chelsea",
+   "saat": "2026-12-12T17:30:00+00:00",
+   "kaynak": "yorumcu_cift",
+   "baslik": "İY/MS 1/1 + 0/1",
+   "kural": {
+    "tip": "veya",
+    "kurallar": [
+     {
+      "pazar": "İY/MS",
+      "secim": "1/1",
+      "cizgi": null
+     },
+     {
+      "pazar": "İY/MS",
+      "secim": "X/1",
+      "cizgi": null
+     }
+    ]
+   },
+   "oran": 1.66,
+   "p": 0.511,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1797087331.2526104,
+   "skor": "İY 0-1 · MS 3-3",
+   "cozum": 1797145547.1481574
+  },
+  {
+   "anahtar": "1552255|yorumcu_cift|",
+   "fid": 1552255,
+   "mac": "Heerenveen - GO Ahead Eagles",
+   "saat": "2026-12-12T17:45:00+00:00",
+   "kaynak": "yorumcu_cift",
+   "baslik": "İY/MS 1/1 + 0/1",
+   "kural": {
+    "tip": "veya",
+    "kurallar": [
+     {
+      "pazar": "İY/MS",
+      "secim": "1/1",
+      "cizgi": null
+     },
+     {
+      "pazar": "İY/MS",
+      "secim": "X/1",
+      "cizgi": null
+     }
+    ]
+   },
+   "oran": 1.66,
+   "p": 0.506,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797087331.5296535,
+   "skor": "İY 0-0 · MS 3-0",
+   "cozum": 1797145547.1482341
+  },
+  {
+   "anahtar": "1552852|yorumcu_iyms|",
+   "fid": 1552852,
+   "mac": "Paris Saint Germain - Paris FC",
+   "saat": "2026-12-12T16:15:00+00:00",
+   "kaynak": "yorumcu_iyms",
+   "baslik": "İY/MS 1/1",
+   "kural": {
+    "pazar": "İY/MS",
+    "secim": "1/1",
+    "cizgi": null
+   },
+   "oran": 2.2,
+   "p": 0.372,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797087332.0172858,
+   "skor": "İY 2-0 · MS 2-0",
+   "cozum": 1797145547.1482742
+  },
+  {
+   "anahtar": "1550229|yorumcu_iyms|",
+   "fid": 1550229,
+   "mac": "Como - Bologna",
+   "saat": "2026-12-12T19:45:00+00:00",
+   "kaynak": "yorumcu_iyms",
+   "baslik": "İY/MS 1/1",
+   "kural": {
+    "pazar": "İY/MS",
+    "secim": "1/1",
+    "cizgi": null
+   },
+   "oran": 2.42,
+   "p": 0.341,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1797087332.3161077,
+   "skor": "İY 0-1 · MS 2-1",
+   "cozum": 1797145547.1483123
+  },
+  {
+   "anahtar": "1552852|yorumcu_cift|",
+   "fid": 1552852,
+   "mac": "Paris Saint Germain - Paris FC",
+   "saat": "2026-12-12T16:15:00+00:00",
+   "kaynak": "yorumcu_cift",
+   "baslik": "İY/MS 1/1 + 0/1",
+   "kural": {
+    "tip": "veya",
+    "kurallar": [
+     {
+      "pazar": "İY/MS",
+      "secim": "1/1",
+      "cizgi": null
+     },
+     {
+      "pazar": "İY/MS",
+      "secim": "X/1",
+      "cizgi": null
+     }
+    ]
+   },
+   "oran": 1.51,
+   "p": 0.552,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797087332.5278141,
+   "skor": "İY 2-0 · MS 2-0",
+   "cozum": 1797145547.1483684
+  },
+  {
+   "anahtar": "1550229|yorumcu_cift|",
+   "fid": 1550229,
+   "mac": "Como - Bologna",
+   "saat": "2026-12-12T19:45:00+00:00",
+   "kaynak": "yorumcu_cift",
+   "baslik": "İY/MS 1/1 + 0/1",
+   "kural": {
+    "tip": "veya",
+    "kurallar": [
+     {
+      "pazar": "İY/MS",
+      "secim": "1/1",
+      "cizgi": null
+     },
+     {
+      "pazar": "İY/MS",
+      "secim": "X/1",
+      "cizgi": null
+     }
+    ]
+   },
+   "oran": 1.59,
+   "p": 0.527,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1797087332.6180859,
+   "skor": "İY 0-1 · MS 2-1",
+   "cozum": 1797145547.148422
+  },
+  {
+   "anahtar": "1552852|on_karar|",
+   "fid": 1552852,
+   "mac": "Paris Saint Germain - Paris FC",
+   "saat": "2026-12-12T16:15:00+00:00",
+   "kaynak": "on_karar",
+   "baslik": "3.5 Alt/Üst: Alt",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Alt",
+    "cizgi": 3.5
+   },
+   "oran": 1.79,
+   "p": 0.58,
+   "not": "izle",
+   "durum": "kazandi",
+   "zaman": 1797087332.7155855,
+   "skor": "İY 2-0 · MS 2-0",
+   "cozum": 1797145547.1484375
+  },
+  {
+   "anahtar": "1576267|yorumcu_iyms|",
+   "fid": 1576267,
+   "mac": "Dynamo Dresden - Energie Cottbus",
+   "saat": "2026-12-12T19:30:00+00:00",
+   "kaynak": "yorumcu_iyms",
+   "baslik": "İY/MS 1/1",
+   "kural": {
+    "pazar": "İY/MS",
+    "secim": "1/1",
+    "cizgi": null
+   },
+   "oran": 2.77,
+   "p": 0.297,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797087333.7254739,
+   "skor": "İY 2-0 · MS 3-0",
+   "cozum": 1797145547.1484835
+  },
+  {
+   "anahtar": "1576267|yorumcu_cift|",
+   "fid": 1576267,
+   "mac": "Dynamo Dresden - Energie Cottbus",
+   "saat": "2026-12-12T19:30:00+00:00",
+   "kaynak": "yorumcu_cift",
+   "baslik": "İY/MS 1/1 + 0/1",
+   "kural": {
+    "tip": "veya",
+    "kurallar": [
+     {
+      "pazar": "İY/MS",
+      "secim": "1/1",
+      "cizgi": null
+     },
+     {
+      "pazar": "İY/MS",
+      "secim": "X/1",
+      "cizgi": null
+     }
+    ]
+   },
+   "oran": 1.82,
+   "p": 0.458,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797087333.809271,
+   "skor": "İY 2-0 · MS 3-0",
+   "cozum": 1797145547.1485598
+  },
+  {
+   "anahtar": "1593385|yorumcu_iyms|",
+   "fid": 1593385,
+   "mac": "Levadiakos - Asteras Tripolis",
+   "saat": "2026-12-12T16:30:00+00:00",
+   "kaynak": "yorumcu_iyms",
+   "baslik": "İY/MS 1/1",
+   "kural": {
+    "pazar": "İY/MS",
+    "secim": "1/1",
+    "cizgi": null
+   },
+   "oran": 4.0,
+   "p": 0.216,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1797087334.3714721,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1797145547.1485958
+  },
+  {
+   "anahtar": "1593385|yorumcu_cift|",
+   "fid": 1593385,
+   "mac": "Levadiakos - Asteras Tripolis",
+   "saat": "2026-12-12T16:30:00+00:00",
+   "kaynak": "yorumcu_cift",
+   "baslik": "İY/MS 1/1 + 0/1",
+   "kural": {
+    "tip": "veya",
+    "kurallar": [
+     {
+      "pazar": "İY/MS",
+      "secim": "1/1",
+      "cizgi": null
+     },
+     {
+      "pazar": "İY/MS",
+      "secim": "X/1",
+      "cizgi": null
+     }
+    ]
+   },
+   "oran": 2.32,
+   "p": 0.375,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1797087334.4500763,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1797145547.14865
+  },
+  {
+   "anahtar": "1570059|yorumcu_iyms|",
+   "fid": 1570059,
+   "mac": "Cadiz - Sabadell",
+   "saat": "2026-12-12T15:15:00+00:00",
+   "kaynak": "yorumcu_iyms",
+   "baslik": "İY/MS 0/0",
+   "kural": {
+    "pazar": "İY/MS",
+    "secim": "X/X",
+    "cizgi": null
+   },
+   "oran": 4.5,
+   "p": 0.19,
+   "not": "",
+   "durum": "kaybetti",
+   "zaman": 1797087334.7704315,
+   "skor": "İY 2-0 · MS 2-2",
+   "cozum": 1797145547.1486871
+  },
+  {
+   "anahtar": "1570059|yorumcu_cift|",
+   "fid": 1570059,
+   "mac": "Cadiz - Sabadell",
+   "saat": "2026-12-12T15:15:00+00:00",
+   "kaynak": "yorumcu_cift",
+   "baslik": "İY/MS 0/0 + 1/0",
+   "kural": {
+    "tip": "veya",
+    "kurallar": [
+     {
+      "pazar": "İY/MS",
+      "secim": "X/X",
+      "cizgi": null
+     },
+     {
+      "pazar": "İY/MS",
+      "secim": "1/X",
+      "cizgi": null
+     }
+    ]
+   },
+   "oran": 3.47,
+   "p": 0.25,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797087334.8460777,
+   "skor": "İY 2-0 · MS 2-2",
+   "cozum": 1797145547.1487417
+  },
+  {
+   "anahtar": "1584496|en_saglam|",
+   "fid": 1584496,
+   "mac": "Eyüpspor - Galatasaray",
+   "saat": "2026-12-12T19:00:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "Maç Sonucu: 2",
+   "kural": {
+    "pazar": "1X2",
+    "secim": "2",
+    "cizgi": null
+   },
+   "oran": 1.17,
+   "p": 0.851,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797088193.1312892,
+   "skor": "İY 0-3 · MS 0-4",
+   "cozum": 1797145547.1487584
+  },
+  {
+   "anahtar": "1552852|en_saglam|",
+   "fid": 1552852,
+   "mac": "Paris Saint Germain - Paris FC",
+   "saat": "2026-12-12T19:15:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "Çifte Şans: 1 ve 0",
+   "kural": {
+    "pazar": "ÇŞ",
+    "secim": "1X",
+    "cizgi": null
+   },
+   "oran": 1.17,
+   "p": 0.829,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797088193.2157097,
+   "skor": "İY 2-0 · MS 2-0",
+   "cozum": 1797145547.1487706
+  },
+  {
+   "anahtar": "1593385|en_saglam|",
+   "fid": 1593385,
+   "mac": "Levadiakos - Asteras Tripolis",
+   "saat": "2026-12-12T19:30:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "3.5 Alt/Üst: Alt",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Alt",
+    "cizgi": 3.5
+   },
+   "oran": 1.2,
+   "p": 0.803,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797088193.291163,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1797145547.1487827
+  },
+  {
+   "anahtar": "1570489|en_saglam|",
+   "fid": 1570489,
+   "mac": "Malaga - Barcelona",
+   "saat": "2026-12-12T20:30:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "Çifte Şans: 1 ve 2",
+   "kural": {
+    "pazar": "ÇŞ",
+    "secim": "12",
+    "cizgi": null
+   },
+   "oran": 1.1,
+   "p": 0.884,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797088193.3724089,
+   "skor": "İY 0-3 · MS 0-6",
+   "cozum": 1797145547.1487966
+  },
+  {
+   "anahtar": "1575249|en_saglam|",
+   "fid": 1575249,
+   "mac": "Borussia Mönchengladbach - Eintracht Frankfurt",
+   "saat": "2026-12-12T20:30:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "1.5 Alt/Üst: Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.12,
+   "p": 0.881,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797088193.4443748,
+   "skor": "İY 1-1 · MS 2-2",
+   "cozum": 1797145547.1488094
+  },
+  {
+   "anahtar": "1557515|en_saglam|",
+   "fid": 1557515,
+   "mac": "Manchester City - Chelsea",
+   "saat": "2026-12-12T20:30:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "1.5 Alt/Üst: Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.15,
+   "p": 0.839,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797088193.5114832,
+   "skor": "İY 0-1 · MS 3-3",
+   "cozum": 1797145547.1488206
+  },
+  {
+   "anahtar": "1552255|en_saglam|",
+   "fid": 1552255,
+   "mac": "Heerenveen - GO Ahead Eagles",
+   "saat": "2026-12-12T20:45:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "1.5 Alt/Üst: Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.13,
+   "p": 0.865,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797088193.575835,
+   "skor": "İY 0-0 · MS 3-0",
+   "cozum": 1797145547.148831
+  },
+  {
+   "anahtar": "1576267|en_saglam|",
+   "fid": 1576267,
+   "mac": "Dynamo Dresden - Energie Cottbus",
+   "saat": "2026-12-12T22:30:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "1.5 Alt/Üst: Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.15,
+   "p": 0.846,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797088193.6584222,
+   "skor": "İY 2-0 · MS 3-0",
+   "cozum": 1797145547.1488414
+  },
+  {
+   "anahtar": "1550229|en_saglam|",
+   "fid": 1550229,
+   "mac": "Como - Bologna",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "Çifte Şans: 1 ve 0",
+   "kural": {
+    "pazar": "ÇŞ",
+    "secim": "1X",
+    "cizgi": null
+   },
+   "oran": 1.17,
+   "p": 0.826,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797088193.7297761,
+   "skor": "İY 0-1 · MS 2-1",
+   "cozum": 1797145547.1488512
+  },
+  {
+   "anahtar": "1558699|en_saglam|",
+   "fid": 1558699,
+   "mac": "SK Beveren - Cercle Brugge",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "1.5 Alt/Üst: Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.24,
+   "p": 0.79,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797088193.8192284,
+   "skor": "İY 1-0 · MS 3-0",
+   "cozum": 1797145547.148865
+  },
+  {
+   "anahtar": "1576267|ist_gol|",
+   "fid": 1576267,
+   "mac": "Dynamo Dresden - Energie Cottbus",
+   "saat": "2026-12-12T22:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.12,
+   "p": 0.783,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797088347.5641024,
+   "skor": "İY 2-0 · MS 3-0",
+   "cozum": 1797145547.148875
+  },
+  {
+   "anahtar": "1576267|ist_korner|",
+   "fid": 1576267,
+   "mac": "Dynamo Dresden - Energie Cottbus",
+   "saat": "2026-12-12T22:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.12,
+   "p": 0.818,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797088347.6426783,
+   "skor": "İY 2-0 · MS 3-0",
+   "cozum": 1797145547.1489136
+  },
+  {
+   "anahtar": "1576267|ist_kart|",
+   "fid": 1576267,
+   "mac": "Dynamo Dresden - Energie Cottbus",
+   "saat": "2026-12-12T22:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.804,
+   "not": "yalnız istatistik",
+   "durum": "kazandi",
+   "zaman": 1797088347.7229996,
+   "skor": "İY 2-0 · MS 3-0",
+   "cozum": 1797145547.1489468
+  },
+  {
+   "anahtar": "1601654|ist_gol|",
+   "fid": 1601654,
+   "mac": "Cesena - Palermo",
+   "saat": "2026-12-12T19:15:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.2,
+   "p": 0.798,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797088350.6723993,
+   "skor": "İY 0-0 · MS 0-1",
+   "cozum": 1797145547.1489632
+  },
+  {
+   "anahtar": "1601654|ist_korner|",
+   "fid": 1601654,
+   "mac": "Cesena - Palermo",
+   "saat": "2026-12-12T19:15:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.17,
+   "p": 0.807,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797088350.758224,
+   "skor": "İY 0-0 · MS 0-1",
+   "cozum": 1797145547.1489866
+  },
+  {
+   "anahtar": "1601654|ist_kart|",
+   "fid": 1601654,
+   "mac": "Cesena - Palermo",
+   "saat": "2026-12-12T19:15:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.804,
+   "not": "yalnız istatistik",
+   "durum": "kazandi",
+   "zaman": 1797088350.838003,
+   "skor": "İY 0-0 · MS 0-1",
+   "cozum": 1797145547.1490152
+  },
+  {
+   "anahtar": "1601661|ist_gol|",
+   "fid": 1601661,
+   "mac": "Sampdoria - Vicenza Virtus",
+   "saat": "2026-12-12T21:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.33,
+   "p": 0.73,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797088354.1168737,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1797145547.1490335
+  },
+  {
+   "anahtar": "1601661|ist_korner|",
+   "fid": 1601661,
+   "mac": "Sampdoria - Vicenza Virtus",
+   "saat": "2026-12-12T21:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.19,
+   "p": 0.778,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797088354.204383,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1797145547.149061
+  },
+  {
+   "anahtar": "1601661|ist_kart|",
+   "fid": 1601661,
+   "mac": "Sampdoria - Vicenza Virtus",
+   "saat": "2026-12-12T21:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": null,
+   "p": 0.799,
+   "not": "yalnız istatistik",
+   "durum": "kazandi",
+   "zaman": 1797088354.282752,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1797145547.1490874
+  },
+  {
+   "anahtar": "1593382|ist_gol|",
+   "fid": 1593382,
+   "mac": "Iraklis 1908 - Aris Thessalonikis",
+   "saat": "2026-12-12T18:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 3.5 Alt",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Alt",
+    "cizgi": 3.5
+   },
+   "oran": 1.17,
+   "p": 0.757,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797088357.4127,
+   "skor": "İY 1-0 · MS 1-2",
+   "cozum": 1797145547.1491032
+  },
+  {
+   "anahtar": "1593382|ist_korner|",
+   "fid": 1593382,
+   "mac": "Iraklis 1908 - Aris Thessalonikis",
+   "saat": "2026-12-12T18:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 9.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 9.5,
+    "secim": "Alt"
+   },
+   "oran": 1.36,
+   "p": 0.739,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797088357.4920323,
+   "skor": "İY 1-0 · MS 1-2",
+   "cozum": 1797145547.149129
+  },
+  {
+   "anahtar": "1593382|ist_kart|",
+   "fid": 1593382,
+   "mac": "Iraklis 1908 - Aris Thessalonikis",
+   "saat": "2026-12-12T18:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": 1.06,
+   "p": 0.818,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797088357.570268,
+   "skor": "İY 1-0 · MS 1-2",
+   "cozum": 1797145547.1491585
+  },
+  {
+   "anahtar": "1593385|ist_gol|",
+   "fid": 1593385,
+   "mac": "Levadiakos - Asteras Tripolis",
+   "saat": "2026-12-12T19:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Alt",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Alt",
+    "cizgi": 2.5
+   },
+   "oran": 1.53,
+   "p": 0.639,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797088358.7451732,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1797145547.149172
+  },
+  {
+   "anahtar": "1593385|ist_korner|",
+   "fid": 1593385,
+   "mac": "Levadiakos - Asteras Tripolis",
+   "saat": "2026-12-12T19:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.2,
+   "p": 0.753,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797088358.8220513,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1797145547.1491988
+  },
+  {
+   "anahtar": "1593385|ist_kart|",
+   "fid": 1593385,
+   "mac": "Levadiakos - Asteras Tripolis",
+   "saat": "2026-12-12T19:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.36,
+   "p": 0.697,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797088358.9061449,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1797145547.1492264
+  },
+  {
+   "anahtar": "1570059|ist_gol|",
+   "fid": 1570059,
+   "mac": "Cadiz - Sabadell",
+   "saat": "2026-12-12T18:15:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 3.5 Alt",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Alt",
+    "cizgi": 3.5
+   },
+   "oran": 1.2,
+   "p": 0.765,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797088361.74057,
+   "skor": "İY 2-0 · MS 2-2",
+   "cozum": 1797145547.1492393
+  },
+  {
+   "anahtar": "1570059|ist_korner|",
+   "fid": 1570059,
+   "mac": "Cadiz - Sabadell",
+   "saat": "2026-12-12T18:15:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.19,
+   "p": 0.798,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797088361.8515391,
+   "skor": "İY 2-0 · MS 2-2",
+   "cozum": 1797145547.1492739
+  },
+  {
+   "anahtar": "1570059|ist_kart|",
+   "fid": 1570059,
+   "mac": "Cadiz - Sabadell",
+   "saat": "2026-12-12T18:15:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 3.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 3.5,
+    "secim": "Üst"
+   },
+   "oran": null,
+   "p": 0.787,
+   "not": "yalnız istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797088361.9669755,
+   "skor": "İY 2-0 · MS 2-2",
+   "cozum": 1797145547.1493018
+  },
+  {
+   "anahtar": "1570067|ist_gol|",
+   "fid": 1570067,
+   "mac": "Oviedo - Real Sociedad II",
+   "saat": "2026-12-12T20:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.26,
+   "p": 0.775,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797088364.971751,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1797145547.1493185
+  },
+  {
+   "anahtar": "1570067|ist_korner|",
+   "fid": 1570067,
+   "mac": "Oviedo - Real Sociedad II",
+   "saat": "2026-12-12T20:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.2,
+   "p": 0.786,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797088365.0521157,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1797145547.1493425
+  },
+  {
+   "anahtar": "1570067|ist_kart|",
+   "fid": 1570067,
+   "mac": "Oviedo - Real Sociedad II",
+   "saat": "2026-12-12T20:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": null,
+   "p": 0.808,
+   "not": "yalnız istatistik",
+   "durum": "kazandi",
+   "zaman": 1797088365.121082,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1797145547.1493697
+  },
+  {
+   "anahtar": "1570064|ist_gol|",
+   "fid": 1570064,
+   "mac": "Las Palmas - Celta de Vigo II",
+   "saat": "2026-12-12T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.22,
+   "p": 0.79,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797091013.722621,
+   "skor": "İY 0-0 · MS 1-1",
+   "cozum": 1797145547.1494014
+  },
+  {
+   "anahtar": "1570064|ist_korner|",
+   "fid": 1570064,
+   "mac": "Las Palmas - Celta de Vigo II",
+   "saat": "2026-12-12T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.14,
+   "p": 0.809,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797091013.7719352,
+   "skor": "İY 0-0 · MS 1-1",
+   "cozum": 1797145547.149424
+  },
+  {
+   "anahtar": "1570064|ist_kart|",
+   "fid": 1570064,
+   "mac": "Las Palmas - Celta de Vigo II",
+   "saat": "2026-12-12T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 3.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 3.5,
+    "secim": "Üst"
+   },
+   "oran": null,
+   "p": 0.806,
+   "not": "yalnız istatistik",
+   "durum": "kazandi",
+   "zaman": 1797091013.8300865,
+   "skor": "İY 0-0 · MS 1-1",
+   "cozum": 1797145547.1494505
+  },
+  {
+   "anahtar": "1552552|ist_gol|",
+   "fid": 1552552,
+   "mac": "Metz - Reims",
+   "saat": "2026-12-12T22:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.25,
+   "p": 0.764,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797091017.4145658,
+   "skor": "İY 1-1 · MS 1-2",
+   "cozum": 1797145547.1494653
+  },
+  {
+   "anahtar": "1552552|ist_korner|",
+   "fid": 1552552,
+   "mac": "Metz - Reims",
+   "saat": "2026-12-12T22:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.15,
+   "p": 0.767,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797091017.47018,
+   "skor": "İY 1-1 · MS 1-2",
+   "cozum": 1797145547.1494894
+  },
+  {
+   "anahtar": "1552552|ist_kart|",
+   "fid": 1552552,
+   "mac": "Metz - Reims",
+   "saat": "2026-12-12T22:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 4.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 4.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.753,
+   "not": "yalnız istatistik",
+   "durum": "kazandi",
+   "zaman": 1797091017.513923,
+   "skor": "İY 1-1 · MS 1-2",
+   "cozum": 1797145547.1495173
+  },
+  {
+   "anahtar": "1561989|ist_gol|",
+   "fid": 1561989,
+   "mac": "WSG Wattens - SCR Altach",
+   "saat": "2026-12-12T19:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.29,
+   "p": 0.769,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797091023.0455387,
+   "skor": "İY 0-1 · MS 0-3",
+   "cozum": 1797145547.1495314
+  },
+  {
+   "anahtar": "1561989|ist_korner|",
+   "fid": 1561989,
+   "mac": "WSG Wattens - SCR Altach",
+   "saat": "2026-12-12T19:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.15,
+   "p": 0.784,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797091023.0816395,
+   "skor": "İY 0-1 · MS 0-3",
+   "cozum": 1797145547.1495543
+  },
+  {
+   "anahtar": "1555446|ist_gol|",
+   "fid": 1555446,
+   "mac": "FC ST. Gallen - FC Vaduz",
+   "saat": "2026-12-12T20:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.29,
+   "p": 0.784,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797091026.1873376,
+   "skor": "İY 1-0 · MS 1-2",
+   "cozum": 1797145627.3808024
+  },
+  {
+   "anahtar": "1555446|ist_korner|",
+   "fid": 1555446,
+   "mac": "FC ST. Gallen - FC Vaduz",
+   "saat": "2026-12-12T20:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.09,
+   "p": 0.805,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797091026.227438,
+   "skor": "İY 1-0 · MS 1-2",
+   "cozum": 1797145627.3808796
+  },
+  {
+   "anahtar": "1555446|ist_kart|",
+   "fid": 1555446,
+   "mac": "FC ST. Gallen - FC Vaduz",
+   "saat": "2026-12-12T20:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": null,
+   "p": 0.809,
+   "not": "yalnız istatistik",
+   "durum": "kazandi",
+   "zaman": 1797091026.2643409,
+   "skor": "İY 1-0 · MS 1-2",
+   "cozum": 1797145627.3809187
+  },
+  {
+   "anahtar": "1555448|ist_gol|",
+   "fid": 1555448,
+   "mac": "FC Zurich - Grasshoppers",
+   "saat": "2026-12-12T20:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.5,
+   "p": 0.658,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797091031.7574942,
+   "skor": "İY 1-1 · MS 2-2",
+   "cozum": 1797145627.3809419
+  },
+  {
+   "anahtar": "1555448|ist_korner|",
+   "fid": 1555448,
+   "mac": "FC Zurich - Grasshoppers",
+   "saat": "2026-12-12T20:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 8.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 8.5,
+    "secim": "Üst"
+   },
+   "oran": 1.22,
+   "p": 0.739,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797091031.8053038,
+   "skor": "İY 1-1 · MS 2-2",
+   "cozum": 1797145627.3809733
+  },
+  {
+   "anahtar": "1555448|ist_kart|",
+   "fid": 1555448,
+   "mac": "FC Zurich - Grasshoppers",
+   "saat": "2026-12-12T20:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 4.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 4.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.819,
+   "not": "yalnız istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797091031.8543828,
+   "skor": "İY 1-1 · MS 2-2",
+   "cozum": 1797145627.381003
+  },
+  {
+   "anahtar": "1575569|en_saglam|",
+   "fid": 1575569,
+   "mac": "Maritimo - Rio Ave",
+   "saat": "2026-12-12T21:00:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "3.5 Alt/Üst: Alt",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Alt",
+    "cizgi": 3.5
+   },
+   "oran": 1.31,
+   "p": 0.774,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797091539.6995416,
+   "skor": "İY 0-1 · MS 1-2",
+   "cozum": 1797145547.149579
+  },
+  {
+   "anahtar": "1552851|en_saglam|",
+   "fid": 1552851,
+   "mac": "Nice - Lens",
+   "saat": "2026-12-12T22:45:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "1.5 Alt/Üst: Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.22,
+   "p": 0.805,
+   "not": "",
+   "durum": "kazandi",
+   "zaman": 1797091539.752439,
+   "skor": "İY 0-1 · MS 1-2",
+   "cozum": 1797145547.1495934
+  },
+  {
+   "anahtar": "1561988|ist_gol|",
+   "fid": 1561988,
+   "mac": "Rapid Vienna - Ried",
+   "saat": "2026-12-12T21:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.3,
+   "p": 0.707,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797091790.028287,
+   "skor": "İY 2-0 · MS 4-0",
+   "cozum": 1797145627.3810234
+  },
+  {
+   "anahtar": "1561988|ist_korner|",
+   "fid": 1561988,
+   "mac": "Rapid Vienna - Ried",
+   "saat": "2026-12-12T21:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.19,
+   "p": 0.792,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797091790.086505,
+   "skor": "İY 2-0 · MS 4-0",
+   "cozum": 1797145627.3810544
+  },
+  {
+   "anahtar": "1561988|ist_kart|",
+   "fid": 1561988,
+   "mac": "Rapid Vienna - Ried",
+   "saat": "2026-12-12T21:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 4.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 4.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.759,
+   "not": "yalnız istatistik",
+   "durum": "kazandi",
+   "zaman": 1797091790.1475534,
+   "skor": "İY 2-0 · MS 4-0",
+   "cozum": 1797145627.3810904
+  },
+  {
+   "anahtar": "1555447|ist_gol|",
+   "fid": 1555447,
+   "mac": "BSC Young Boys - Lausanne",
+   "saat": "2026-12-12T22:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.4,
+   "p": 0.636,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797091793.0420694,
+   "skor": "İY 1-0 · MS 5-1",
+   "cozum": 1797145627.3811092
+  },
+  {
+   "anahtar": "1555447|ist_korner|",
+   "fid": 1555447,
+   "mac": "BSC Young Boys - Lausanne",
+   "saat": "2026-12-12T22:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.16,
+   "p": 0.803,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797091793.09856,
+   "skor": "İY 1-0 · MS 5-1",
+   "cozum": 1797145627.3811572
+  },
+  {
+   "anahtar": "1555447|ist_kart|",
+   "fid": 1555447,
+   "mac": "BSC Young Boys - Lausanne",
+   "saat": "2026-12-12T22:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 4.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 4.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.713,
+   "not": "yalnız istatistik",
+   "durum": "kazandi",
+   "zaman": 1797091793.1463108,
+   "skor": "İY 1-0 · MS 5-1",
+   "cozum": 1797145627.381202
+  },
+  {
+   "anahtar": "1553258|ist_gol|",
+   "fid": 1553258,
+   "mac": "Motor Lublin - Widzew Łódź",
+   "saat": "2026-12-12T19:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.2,
+   "p": 0.815,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797091795.4716263,
+   "skor": "İY 0-2 · MS 1-3",
+   "cozum": 1797145627.3812227
+  },
+  {
+   "anahtar": "1553258|ist_korner|",
+   "fid": 1553258,
+   "mac": "Motor Lublin - Widzew Łódź",
+   "saat": "2026-12-12T19:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.17,
+   "p": 0.807,
+   "not": "piyasa+istatistik",
+   "durum": "kaybetti",
+   "zaman": 1797091795.5291457,
+   "skor": "İY 0-2 · MS 1-3",
+   "cozum": 1797145627.3812547
+  },
+  {
+   "anahtar": "1553258|ist_kart|",
+   "fid": 1553258,
+   "mac": "Motor Lublin - Widzew Łódź",
+   "saat": "2026-12-12T19:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.742,
+   "not": "yalnız istatistik",
+   "durum": "kazandi",
+   "zaman": 1797091795.6174815,
+   "skor": "İY 0-2 · MS 1-3",
+   "cozum": 1797145627.3812897
+  },
+  {
+   "anahtar": "1560097|ist_gol|",
+   "fid": 1560097,
+   "mac": "Hradec Králové - Zbrojovka Brno",
+   "saat": "2026-12-12T20:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.25,
+   "p": 0.762,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797092164.3002272,
+   "skor": "İY 0-2 · MS 1-2",
+   "cozum": 1797145627.3813112
+  },
+  {
+   "anahtar": "1560097|ist_korner|",
+   "fid": 1560097,
+   "mac": "Hradec Králové - Zbrojovka Brno",
+   "saat": "2026-12-12T20:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.17,
+   "p": 0.812,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797092164.355034,
+   "skor": "İY 0-2 · MS 1-2",
+   "cozum": 1797145627.3813639
+  },
+  {
+   "anahtar": "1553260|ist_gol|",
+   "fid": 1553260,
+   "mac": "Slask Wroclaw - Gornik Zabrze",
+   "saat": "2026-12-12T22:15:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 3.5 Alt",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Alt",
+    "cizgi": 3.5
+   },
+   "oran": 1.33,
+   "p": 0.745,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797092167.0663624,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1797145627.3813856
+  },
+  {
+   "anahtar": "1553260|ist_korner|",
+   "fid": 1553260,
+   "mac": "Slask Wroclaw - Gornik Zabrze",
+   "saat": "2026-12-12T22:15:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.19,
+   "p": 0.785,
+   "not": "piyasa+istatistik",
+   "durum": "kazandi",
+   "zaman": 1797092167.1172967,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1797145627.381506
+  },
+  {
+   "anahtar": "1553260|ist_kart|",
+   "fid": 1553260,
+   "mac": "Slask Wroclaw - Gornik Zabrze",
+   "saat": "2026-12-12T22:15:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.794,
+   "not": "yalnız istatistik",
+   "durum": "kazandi",
+   "zaman": 1797092167.1602354,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1797145627.381535
+  },
+  {
+   "anahtar": "1557507|ist_gol|",
+   "fid": 1557507,
+   "mac": "Arsenal - Bournemouth",
+   "saat": "2026-12-13T14:00:00+00:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.25,
+   "p": 0.784,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797104261.7076313
+  },
+  {
+   "anahtar": "1557507|yorumcu_iyms|",
+   "fid": 1557507,
+   "mac": "Arsenal - Bournemouth",
+   "saat": "2026-12-13T14:00:00+00:00",
+   "kaynak": "yorumcu_iyms",
+   "baslik": "İY/MS 1/1",
+   "kural": {
+    "pazar": "İY/MS",
+    "secim": "1/1",
+    "cizgi": null
+   },
+   "oran": 2.5,
+   "p": 0.333,
+   "not": "",
+   "durum": "bekliyor",
+   "zaman": 1797104261.765493
+  },
+  {
+   "anahtar": "1557507|ist_korner|",
+   "fid": 1557507,
+   "mac": "Arsenal - Bournemouth",
+   "saat": "2026-12-13T14:00:00+00:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.18,
+   "p": 0.78,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797104261.820593
+  },
+  {
+   "anahtar": "1557507|yorumcu_cift|",
+   "fid": 1557507,
+   "mac": "Arsenal - Bournemouth",
+   "saat": "2026-12-13T14:00:00+00:00",
+   "kaynak": "yorumcu_cift",
+   "baslik": "İY/MS 1/1 + 0/1",
+   "kural": {
+    "tip": "veya",
+    "kurallar": [
+     {
+      "pazar": "İY/MS",
+      "secim": "1/1",
+      "cizgi": null
+     },
+     {
+      "pazar": "İY/MS",
+      "secim": "X/1",
+      "cizgi": null
+     }
+    ]
+   },
+   "oran": 1.63,
+   "p": 0.515,
+   "not": "",
+   "durum": "bekliyor",
+   "zaman": 1797104261.8762834
+  },
+  {
+   "anahtar": "1557507|ist_kart|",
+   "fid": 1557507,
+   "mac": "Arsenal - Bournemouth",
+   "saat": "2026-12-13T14:00:00+00:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.15,
+   "p": 0.785,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797104262.093562
+  },
+  {
+   "anahtar": "1576263|en_saglam|",
+   "fid": 1576263,
+   "mac": "SpVgg Greuther Fürth - VfL Wolfsburg",
+   "saat": "2026-12-13T15:30:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "1.5 Alt/Üst: Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.16,
+   "p": 0.833,
+   "not": "",
+   "durum": "bekliyor",
+   "zaman": 1797145588.0909524
+  },
+  {
+   "anahtar": "1570483|en_saglam|",
+   "fid": 1570483,
+   "mac": "Atletico Madrid - Valencia",
+   "saat": "2026-12-13T16:00:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "Çifte Şans: 1 ve 0",
+   "kural": {
+    "pazar": "ÇŞ",
+    "secim": "1X",
+    "cizgi": null
+   },
+   "oran": 1.1,
+   "p": 0.865,
+   "not": "",
+   "durum": "bekliyor",
+   "zaman": 1797145588.1805909
+  },
+  {
+   "anahtar": "1550230|en_saglam|",
+   "fid": 1550230,
+   "mac": "Inter - Torino",
+   "saat": "2026-12-13T17:00:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "1.5 Alt/Üst: Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.13,
+   "p": 0.854,
+   "not": "",
+   "durum": "bekliyor",
+   "zaman": 1797145588.278891
+  },
+  {
+   "anahtar": "1558700|en_saglam|",
+   "fid": 1558700,
+   "mac": "Club Brugge KV - KVC Westerlo",
+   "saat": "2026-12-13T18:00:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "Çifte Şans: 1 ve 2",
+   "kural": {
+    "pazar": "ÇŞ",
+    "secim": "12",
+    "cizgi": null
+   },
+   "oran": 1.1,
+   "p": 0.873,
+   "not": "",
+   "durum": "bekliyor",
+   "zaman": 1797145588.3648324
+  },
+  {
+   "anahtar": "1584497|en_saglam|",
+   "fid": 1584497,
+   "mac": "Fenerbahçe - Trabzonspor",
+   "saat": "2026-12-13T19:00:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "1.5 Alt/Üst: Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.15,
+   "p": 0.852,
+   "not": "",
+   "durum": "bekliyor",
+   "zaman": 1797145588.448052
+  },
+  {
+   "anahtar": "1585865|en_saglam|",
+   "fid": 1585865,
+   "mac": "Sarıyer - Bursaspor",
+   "saat": "2026-12-13T19:00:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "Çifte Şans: 0 ve 2",
+   "kural": {
+    "pazar": "ÇŞ",
+    "secim": "X2",
+    "cizgi": null
+   },
+   "oran": 1.14,
+   "p": 0.824,
+   "not": "",
+   "durum": "bekliyor",
+   "zaman": 1797145588.531728
+  },
+  {
+   "anahtar": "1575255|en_saglam|",
+   "fid": 1575255,
+   "mac": "Werder Bremen - Bayer Leverkusen",
+   "saat": "2026-12-13T21:30:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "1.5 Alt/Üst: Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.12,
+   "p": 0.876,
+   "not": "",
+   "durum": "bekliyor",
+   "zaman": 1797145588.613981
+  },
+  {
+   "anahtar": "1552252|en_saglam|",
+   "fid": 1552252,
+   "mac": "Ajax - Cambuur",
+   "saat": "2026-12-13T22:00:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "1.5 Alt/Üst: Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.1,
+   "p": 0.89,
+   "not": "",
+   "durum": "bekliyor",
+   "zaman": 1797145588.7001717
+  },
+  {
+   "anahtar": "1557510|en_saglam|",
+   "fid": 1557510,
+   "mac": "Crystal Palace - Manchester United",
+   "saat": "2026-12-13T22:00:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "1.5 Alt/Üst: Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.17,
+   "p": 0.84,
+   "not": "",
+   "durum": "bekliyor",
+   "zaman": 1797145588.788901
+  },
+  {
+   "anahtar": "1575567|en_saglam|",
+   "fid": 1575567,
+   "mac": "FC Porto - Estrela",
+   "saat": "2026-12-13T23:30:00+03:00",
+   "kaynak": "en_saglam",
+   "baslik": "Çifte Şans: 1 ve 2",
+   "kural": {
+    "pazar": "ÇŞ",
+    "secim": "12",
+    "cizgi": null
+   },
+   "oran": 1.1,
+   "p": 0.879,
+   "not": "",
+   "durum": "bekliyor",
+   "zaman": 1797145588.8724937
+  }
+ ]
+}

@@ -1,0 +1,8239 @@
+{
+ "tarih": "2026-12-09",
+ "zaman": 1796836030.2439148,
+ "maclar": [
+  {
+   "fid": 1635637,
+   "mac": "Real Betis - Como",
+   "ev": "Real Betis",
+   "dep": "Como",
+   "logo_ev": "https://media.api-sports.io/football/teams/543.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/895.png",
+   "saat": "2026-12-09T20:45:00+03:00",
+   "hakem": "Francois Letexier",
+   "stadyum": "Estadio de la Cartuja",
+   "puan": {
+    "ev": {
+     "sira": 6,
+     "puan": 12,
+     "oynanan": 5,
+     "averaj": 4,
+     "form": "WLWWW",
+     "aciklama": "Promotion - Champions League (Play Offs: 1/8-finals)"
+    },
+    "dep": {
+     "sira": 4,
+     "puan": 12,
+     "oynanan": 5,
+     "averaj": 14,
+     "form": "WWWLW",
+     "aciklama": "Promotion - Champions League (Play Offs: 1/8-finals)"
+    }
+   },
+   "model": {
+    "beklenen_gol": {
+     "ev": 1.7,
+     "dep": 2.1
+    },
+    "takim_ornek": {
+     "ev": 5,
+     "dep": 5
+    },
+    "ms": {
+     "1": 0.31,
+     "X": 0.222,
+     "2": 0.469
+    },
+    "ilk_yari": {
+     "durum": "once",
+     "mevcut": "0-0",
+     "gol_oldu": false,
+     "p_gol": 0.779,
+     "p_ek_gol": 0.779,
+     "p_ev_atar": 0.501,
+     "p_dep_atar": 0.577,
+     "p_iki_taraf": 0.3,
+     "sonuc": {
+      "1": 0.263,
+      "0": 0.377,
+      "2": 0.359
+     },
+     "ust_15": 0.471,
+     "beklenen": {
+      "ev": 0.7,
+      "dep": 0.86
+     },
+     "ilk_gol": {
+      "ev": 0.348,
+      "dep": 0.431,
+      "yok": 0.221
+     },
+     "skorlar": [
+      [
+       "0-0",
+       0.221
+      ],
+      [
+       "0-1",
+       0.171
+      ],
+      [
+       "1-0",
+       0.137
+      ],
+      [
+       "1-1",
+       0.136
+      ]
+     ],
+     "ilk_gol_dk": 15
+    },
+    "iy_ms_en_olasi": [
+     [
+      "2/2",
+      0.2753
+     ],
+     [
+      "1/1",
+      0.171
+     ],
+     [
+      "0/2",
+      0.1555
+     ]
+    ]
+   },
+   "pazarlar": [
+    {
+     "pazar": "1X2",
+     "baslik": "Maç Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.335,
+       "oran": 2.73
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.233,
+       "oran": 3.9
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.433,
+       "oran": 2.6
+      }
+     ]
+    },
+    {
+     "pazar": "ÇŞ",
+     "baslik": "Çifte Şans",
+     "secenekler": [
+      {
+       "etiket": "1 ve 0",
+       "secim": "1X",
+       "cizgi": null,
+       "model_harman": 0.568,
+       "oran": 1.58
+      },
+      {
+       "etiket": "1 ve 2",
+       "secim": "12",
+       "cizgi": null,
+       "model_harman": 0.767,
+       "oran": 1.3
+      },
+      {
+       "etiket": "0 ve 2",
+       "secim": "X2",
+       "cizgi": null,
+       "model_harman": 0.666,
+       "oran": 1.53
+      }
+     ]
+    },
+    {
+     "pazar": "Handikap",
+     "baslik": "Handikaplı MS (0:1)",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": -1.0,
+       "model_harman": 0.163,
+       "oran": 5.0
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": -1.0,
+       "model_harman": 0.167,
+       "oran": 4.75
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": -1.0,
+       "model_harman": 0.67,
+       "oran": 1.51
+      }
+     ]
+    },
+    {
+     "pazar": "Handikap",
+     "baslik": "Handikaplı MS (1:0)",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": 1.0,
+       "model_harman": 0.571,
+       "oran": 1.57
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": 1.0,
+       "model_harman": 0.188,
+       "oran": 4.75
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": 1.0,
+       "model_harman": 0.241,
+       "oran": 4.5
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.122,
+       "oran": 5.63
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.878,
+       "oran": 1.16
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "2.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 2.5,
+       "model_harman": 0.304,
+       "oran": 2.69
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 2.5,
+       "model_harman": 0.696,
+       "oran": 1.5
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "3.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 3.5,
+       "model_harman": 0.516,
+       "oran": 1.75
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 3.5,
+       "model_harman": 0.484,
+       "oran": 2.29
+      }
+     ]
+    },
+    {
+     "pazar": "KG",
+     "baslik": "Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.708,
+       "oran": 1.44
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.292,
+       "oran": 3.0
+      }
+     ]
+    },
+    {
+     "pazar": "İY 1X2",
+     "baslik": "İlk Yarı Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.289,
+       "oran": 3.2
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.37,
+       "oran": 2.6
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.341,
+       "oran": 3.0
+      }
+     ]
+    },
+    {
+     "pazar": "İY Alt/Üst",
+     "baslik": "İlk Yarı 0.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 0.5,
+       "model_harman": 0.253,
+       "oran": 4.2
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 0.5,
+       "model_harman": 0.747,
+       "oran": 1.29
+      }
+     ]
+    },
+    {
+     "pazar": "İY Alt/Üst",
+     "baslik": "İlk Yarı 1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.541,
+       "oran": 1.75
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.459,
+       "oran": 2.26
+      }
+     ]
+    },
+    {
+     "pazar": "İY KG",
+     "baslik": "İlk Yarı Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.31,
+       "oran": 3.4
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.69,
+       "oran": 1.33
+      }
+     ]
+    },
+    {
+     "pazar": "2Y 1X2",
+     "baslik": "2. Yarı Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.313,
+       "oran": 2.88
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.31,
+       "oran": 2.81
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.377,
+       "oran": 2.67
+      }
+     ]
+    },
+    {
+     "pazar": "2Y Alt/Üst",
+     "baslik": "2. Yarı 0.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 0.5,
+       "model_harman": 0.169,
+       "oran": 5.75
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 0.5,
+       "model_harman": 0.831,
+       "oran": 1.15
+      }
+     ]
+    },
+    {
+     "pazar": "2Y Alt/Üst",
+     "baslik": "2. Yarı 1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.401,
+       "oran": 2.16
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.599,
+       "oran": 1.72
+      }
+     ]
+    },
+    {
+     "pazar": "2Y KG",
+     "baslik": "2. Yarı Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.428,
+       "oran": 2.5
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.572,
+       "oran": 1.57
+      }
+     ]
+    },
+    {
+     "pazar": "Golcü Yarı",
+     "baslik": "En Çok Gol Olacak Yarı",
+     "secenekler": [
+      {
+       "etiket": "1. yarı",
+       "secim": "1Y",
+       "cizgi": null,
+       "model_harman": 0.293,
+       "oran": 3.05
+      },
+      {
+       "etiket": "2. yarı",
+       "secim": "2Y",
+       "cizgi": null,
+       "model_harman": 0.477,
+       "oran": 2.05
+      },
+      {
+       "etiket": "Eşit",
+       "secim": "Eşit",
+       "cizgi": null,
+       "model_harman": 0.23,
+       "oran": 4.15
+      }
+     ]
+    },
+    {
+     "pazar": "İki Yarıda Gol",
+     "baslik": "İki Yarıda da Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.651,
+       "oran": 1.5
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.349,
+       "oran": 2.58
+      }
+     ]
+    },
+    {
+     "pazar": "İY/MS",
+     "baslik": "İY / MS",
+     "secenekler": [
+      {
+       "etiket": "1/1",
+       "secim": "1/1",
+       "cizgi": null,
+       "model_harman": 0.164,
+       "oran": 4.33
+      },
+      {
+       "etiket": "1/0",
+       "secim": "1/X",
+       "cizgi": null,
+       "model_harman": 0.074,
+       "oran": 14.0
+      },
+      {
+       "etiket": "1/2",
+       "secim": "1/2",
+       "cizgi": null,
+       "model_harman": 0.06,
+       "oran": 25.0
+      },
+      {
+       "etiket": "0/1",
+       "secim": "X/1",
+       "cizgi": null,
+       "model_harman": 0.116,
+       "oran": 7.0
+      },
+      {
+       "etiket": "0/0",
+       "secim": "X/X",
+       "cizgi": null,
+       "model_harman": 0.116,
+       "oran": 6.76
+      },
+      {
+       "etiket": "0/2",
+       "secim": "X/2",
+       "cizgi": null,
+       "model_harman": 0.133,
+       "oran": 7.0
+      },
+      {
+       "etiket": "2/1",
+       "secim": "2/1",
+       "cizgi": null,
+       "model_harman": 0.056,
+       "oran": 26.0
+      },
+      {
+       "etiket": "2/0",
+       "secim": "2/X",
+       "cizgi": null,
+       "model_harman": 0.075,
+       "oran": 13.75
+      },
+      {
+       "etiket": "2/2",
+       "secim": "2/2",
+       "cizgi": null,
+       "model_harman": 0.205,
+       "oran": 4.1
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 9.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 9.5,
+       "model_harman": 0.503,
+       "oran": 1.64
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 9.5,
+       "model_harman": 0.497,
+       "oran": 2.27
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 10.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 10.5,
+       "model_harman": 0.6,
+       "oran": 1.37
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 10.5,
+       "model_harman": 0.4,
+       "oran": 3.0
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 11.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 11.5,
+       "model_harman": 0.691,
+       "oran": 1.21
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 11.5,
+       "model_harman": 0.309,
+       "oran": 4.5
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Ev",
+     "baslik": "Real Betis Korner 5.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 5.5,
+       "model_harman": 0.58,
+       "oran": 1.4
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 5.5,
+       "model_harman": 0.42,
+       "oran": 2.8
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Dep",
+     "baslik": "Como Korner 4.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 4.5,
+       "model_harman": 0.515,
+       "oran": 1.74
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 4.5,
+       "model_harman": 0.485,
+       "oran": 2.1
+      }
+     ]
+    }
+   ],
+   "sakat_cezali": [
+    {
+     "takim": "Real Betis",
+     "oyuncu": "H. Bellerin",
+     "tur": "Missing Fixture",
+     "neden": "Groin Injury"
+    },
+    {
+     "takim": "Real Betis",
+     "oyuncu": "G. Lo Celso",
+     "tur": "Missing Fixture",
+     "neden": "Knee Injury"
+    },
+    {
+     "takim": "Real Betis",
+     "oyuncu": "I. Losada",
+     "tur": "Missing Fixture",
+     "neden": "Coach's Decision"
+    },
+    {
+     "takim": "Como",
+     "oyuncu": "J. Addai",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "Como",
+     "oyuncu": "E. Goldaniga",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "Como",
+     "oyuncu": "W. Kambwala",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "Como",
+     "oyuncu": "M. Kean",
+     "tur": "Missing Fixture",
+     "neden": "Leg Injury"
+    },
+    {
+     "takim": "Como",
+     "oyuncu": "A. Lahdo",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "Como",
+     "oyuncu": "L. Milla",
+     "tur": "Missing Fixture",
+     "neden": "Thigh Injury"
+    },
+    {
+     "takim": "Como",
+     "oyuncu": "J. Rodriguez",
+     "tur": "Missing Fixture",
+     "neden": "Muscle Injury"
+    }
+   ],
+   "api_tahmini": {
+    "oneri": "Combo Double chance : draw or Como and +1.5 goals",
+    "yuzde": {
+     "home": "10%",
+     "draw": "45%",
+     "away": "45%"
+    },
+    "karsilastirma": {
+     "form": {
+      "home": "50%",
+      "away": "50%"
+     },
+     "att": {
+      "home": "33%",
+      "away": "67%"
+     },
+     "def": {
+      "home": "50%",
+      "away": "50%"
+     },
+     "poisson_distribution": {
+      "home": "34%",
+      "away": "66%"
+     },
+     "h2h": {
+      "home": "0%",
+      "away": "100%"
+     },
+     "goals": {
+      "home": "40%",
+      "away": "60%"
+     },
+     "total": {
+      "home": "41.4%",
+      "away": "58.6%"
+     }
+    },
+    "h2h": [
+     {
+      "tarih": "2025-08-06",
+      "ev": "Real Betis",
+      "dep": "Como",
+      "skor": "2-3",
+      "iy": "0-2"
+     }
+    ]
+   },
+   "ilk11": {},
+   "son_maclar": {
+    "ev": [
+     {
+      "tarih": "2026-12-06",
+      "lig": "La Liga",
+      "rakip": "Atletico Madrid",
+      "yer": "dış",
+      "skor": "5-6",
+      "iy": "2-1",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-12-01",
+      "lig": "Copa del Rey",
+      "rakip": "Extremadura 1924",
+      "yer": "dış",
+      "skor": "1-3",
+      "iy": "1-1",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-28",
+      "lig": "La Liga",
+      "rakip": "Rayo Vallecano",
+      "yer": "iç",
+      "skor": "0-1",
+      "iy": "0-0",
+      "sonuc": "M"
+     },
+     {
+      "tarih": "2026-11-24",
+      "lig": "UEFA Champions League",
+      "rakip": "Slovan Bratislava",
+      "yer": "dış",
+      "skor": "0-2",
+      "iy": "0-1",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-21",
+      "lig": "La Liga",
+      "rakip": "Sevilla",
+      "yer": "dış",
+      "skor": "1-1",
+      "iy": "0-0",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-12",
+      "lig": "Copa del Rey",
+      "rakip": "Navalcarnero",
+      "yer": "dış",
+      "skor": "2-3",
+      "iy": "0-1",
+      "sonuc": "G"
+     }
+    ],
+    "dep": [
+     {
+      "tarih": "2026-12-05",
+      "lig": "Serie A",
+      "rakip": "Monza",
+      "yer": "dış",
+      "skor": "2-0",
+      "iy": "1-0",
+      "sonuc": "M"
+     },
+     {
+      "tarih": "2026-12-02",
+      "lig": "Coppa Italia",
+      "rakip": "Cremonese",
+      "yer": "iç",
+      "skor": "0-2",
+      "iy": "0-0",
+      "sonuc": "M"
+     },
+     {
+      "tarih": "2026-11-29",
+      "lig": "Serie A",
+      "rakip": "Juventus",
+      "yer": "iç",
+      "skor": "3-0",
+      "iy": "1-0",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-24",
+      "lig": "UEFA Champions League",
+      "rakip": "AEK Athens FC",
+      "yer": "iç",
+      "skor": "1-0",
+      "iy": "0-0",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-21",
+      "lig": "Serie A",
+      "rakip": "Cagliari",
+      "yer": "iç",
+      "skor": "2-0",
+      "iy": "1-0",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-08",
+      "lig": "Serie A",
+      "rakip": "Inter",
+      "yer": "dış",
+      "skor": "2-0",
+      "iy": "2-0",
+      "sonuc": "M"
+     }
+    ]
+   }
+  },
+  {
+   "fid": 1635732,
+   "mac": "Slovan Bratislava - Shakhtar Donetsk",
+   "ev": "Slovan Bratislava",
+   "dep": "Shakhtar Donetsk",
+   "logo_ev": "https://media.api-sports.io/football/teams/656.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/550.png",
+   "saat": "2026-12-09T20:45:00+03:00",
+   "hakem": "Tobias Stieler",
+   "stadyum": "Tehelne Pole Stadion",
+   "puan": {
+    "ev": {
+     "sira": 36,
+     "puan": 0,
+     "oynanan": 5,
+     "averaj": -18,
+     "form": "LLLLL",
+     "aciklama": null
+    },
+    "dep": {
+     "sira": 28,
+     "puan": 4,
+     "oynanan": 5,
+     "averaj": -1,
+     "form": "LLLWD",
+     "aciklama": null
+    }
+   },
+   "model": {
+    "beklenen_gol": {
+     "ev": 1.2,
+     "dep": 1.06
+    },
+    "takim_ornek": {
+     "ev": 11,
+     "dep": 5
+    },
+    "ms": {
+     "1": 0.382,
+     "X": 0.307,
+     "2": 0.311
+    },
+    "ilk_yari": {
+     "durum": "once",
+     "mevcut": "0-0",
+     "gol_oldu": false,
+     "p_gol": 0.597,
+     "p_ek_gol": 0.597,
+     "p_ev_atar": 0.388,
+     "p_dep_atar": 0.352,
+     "p_iki_taraf": 0.143,
+     "sonuc": {
+      "1": 0.27,
+      "0": 0.499,
+      "2": 0.23
+     },
+     "ust_15": 0.243,
+     "beklenen": {
+      "ev": 0.49,
+      "dep": 0.43
+     },
+     "ilk_gol": {
+      "ev": 0.317,
+      "dep": 0.28,
+      "yok": 0.403
+     },
+     "skorlar": [
+      [
+       "0-0",
+       0.403
+      ],
+      [
+       "1-0",
+       0.188
+      ],
+      [
+       "0-1",
+       0.165
+      ],
+      [
+       "1-1",
+       0.091
+      ]
+     ],
+     "ilk_gol_dk": 18
+    },
+    "iy_ms_en_olasi": [
+     [
+      "0/0",
+      0.2094
+     ],
+     [
+      "1/1",
+      0.2031
+     ],
+     [
+      "2/2",
+      0.1611
+     ]
+    ]
+   },
+   "pazarlar": [
+    {
+     "pazar": "1X2",
+     "baslik": "Maç Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.285,
+       "oran": 5.66
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.273,
+       "oran": 4.16
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.442,
+       "oran": 1.7
+      }
+     ]
+    },
+    {
+     "pazar": "ÇŞ",
+     "baslik": "Çifte Şans",
+     "secenekler": [
+      {
+       "etiket": "1 ve 0",
+       "secim": "1X",
+       "cizgi": null,
+       "model_harman": 0.563,
+       "oran": 2.32
+      },
+      {
+       "etiket": "1 ve 2",
+       "secim": "12",
+       "cizgi": null,
+       "model_harman": 0.726,
+       "oran": 1.27
+      },
+      {
+       "etiket": "0 ve 2",
+       "secim": "X2",
+       "cizgi": null,
+       "model_harman": 0.712,
+       "oran": 1.18
+      }
+     ]
+    },
+    {
+     "pazar": "Handikap",
+     "baslik": "Handikaplı MS (0:1)",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": -1.0,
+       "model_harman": 0.114,
+       "oran": 13.0
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": -1.0,
+       "model_harman": 0.169,
+       "oran": 7.0
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": -1.0,
+       "model_harman": 0.717,
+       "oran": 1.17
+      }
+     ]
+    },
+    {
+     "pazar": "Handikap",
+     "baslik": "Handikaplı MS (1:0)",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": 1.0,
+       "model_harman": 0.566,
+       "oran": 2.32
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": 1.0,
+       "model_harman": 0.211,
+       "oran": 3.75
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": 1.0,
+       "model_harman": 0.223,
+       "oran": 2.7
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.284,
+       "oran": 4.0
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.716,
+       "oran": 1.29
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "2.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 2.5,
+       "model_harman": 0.554,
+       "oran": 2.01
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 2.5,
+       "model_harman": 0.446,
+       "oran": 1.93
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "3.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 3.5,
+       "model_harman": 0.763,
+       "oran": 1.4
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 3.5,
+       "model_harman": 0.237,
+       "oran": 3.2
+      }
+     ]
+    },
+    {
+     "pazar": "KG",
+     "baslik": "Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.489,
+       "oran": 1.83
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.511,
+       "oran": 1.95
+      }
+     ]
+    },
+    {
+     "pazar": "İY 1X2",
+     "baslik": "İlk Yarı Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.236,
+       "oran": 5.86
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.436,
+       "oran": 2.42
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.329,
+       "oran": 2.22
+      }
+     ]
+    },
+    {
+     "pazar": "İY Alt/Üst",
+     "baslik": "İlk Yarı 0.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 0.5,
+       "model_harman": 0.366,
+       "oran": 3.25
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 0.5,
+       "model_harman": 0.634,
+       "oran": 1.37
+      }
+     ]
+    },
+    {
+     "pazar": "İY Alt/Üst",
+     "baslik": "İlk Yarı 1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.686,
+       "oran": 1.53
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.314,
+       "oran": 2.81
+      }
+     ]
+    },
+    {
+     "pazar": "İY KG",
+     "baslik": "İlk Yarı Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.207,
+       "oran": 4.5
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.793,
+       "oran": 1.22
+      }
+     ]
+    },
+    {
+     "pazar": "2Y 1X2",
+     "baslik": "2. Yarı Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.271,
+       "oran": 5.0
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.368,
+       "oran": 2.65
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.361,
+       "oran": 2.02
+      }
+     ]
+    },
+    {
+     "pazar": "2Y Alt/Üst",
+     "baslik": "2. Yarı 0.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 0.5,
+       "model_harman": 0.269,
+       "oran": 4.33
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 0.5,
+       "model_harman": 0.731,
+       "oran": 1.27
+      }
+     ]
+    },
+    {
+     "pazar": "2Y Alt/Üst",
+     "baslik": "2. Yarı 1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.579,
+       "oran": 1.74
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.421,
+       "oran": 2.18
+      }
+     ]
+    },
+    {
+     "pazar": "2Y KG",
+     "baslik": "2. Yarı Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.276,
+       "oran": 3.5
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.724,
+       "oran": 1.3
+      }
+     ]
+    },
+    {
+     "pazar": "Golcü Yarı",
+     "baslik": "En Çok Gol Olacak Yarı",
+     "secenekler": [
+      {
+       "etiket": "1. yarı",
+       "secim": "1Y",
+       "cizgi": null,
+       "model_harman": 0.29,
+       "oran": 3.04
+      },
+      {
+       "etiket": "2. yarı",
+       "secim": "2Y",
+       "cizgi": null,
+       "model_harman": 0.432,
+       "oran": 2.18
+      },
+      {
+       "etiket": "Eşit",
+       "secim": "Eşit",
+       "cizgi": null,
+       "model_harman": 0.278,
+       "oran": 3.6
+      }
+     ]
+    },
+    {
+     "pazar": "İki Yarıda Gol",
+     "baslik": "İki Yarıda da Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.49,
+       "oran": 1.72
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.51,
+       "oran": 2.05
+      }
+     ]
+    },
+    {
+     "pazar": "İY/MS",
+     "baslik": "İY / MS",
+     "secenekler": [
+      {
+       "etiket": "1/1",
+       "secim": "1/1",
+       "cizgi": null,
+       "model_harman": 0.138,
+       "oran": 10.0
+      },
+      {
+       "etiket": "1/0",
+       "secim": "1/X",
+       "cizgi": null,
+       "model_harman": 0.068,
+       "oran": 17.0
+      },
+      {
+       "etiket": "1/2",
+       "secim": "1/2",
+       "cizgi": null,
+       "model_harman": 0.052,
+       "oran": 26.0
+      },
+      {
+       "etiket": "0/1",
+       "secim": "X/1",
+       "cizgi": null,
+       "model_harman": 0.118,
+       "oran": 12.0
+      },
+      {
+       "etiket": "0/0",
+       "secim": "X/X",
+       "cizgi": null,
+       "model_harman": 0.153,
+       "oran": 6.08
+      },
+      {
+       "etiket": "0/2",
+       "secim": "X/2",
+       "cizgi": null,
+       "model_harman": 0.146,
+       "oran": 4.69
+      },
+      {
+       "etiket": "2/1",
+       "secim": "2/1",
+       "cizgi": null,
+       "model_harman": 0.047,
+       "oran": 55.0
+      },
+      {
+       "etiket": "2/0",
+       "secim": "2/X",
+       "cizgi": null,
+       "model_harman": 0.069,
+       "oran": 16.5
+      },
+      {
+       "etiket": "2/2",
+       "secim": "2/2",
+       "cizgi": null,
+       "model_harman": 0.209,
+       "oran": 2.5
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 9.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 9.5,
+       "model_harman": 0.472,
+       "oran": 1.91
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 9.5,
+       "model_harman": 0.528,
+       "oran": 1.99
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 10.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 10.5,
+       "model_harman": 0.567,
+       "oran": 1.57
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 10.5,
+       "model_harman": 0.433,
+       "oran": 2.49
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 11.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 11.5,
+       "model_harman": 0.659,
+       "oran": 1.31
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 11.5,
+       "model_harman": 0.341,
+       "oran": 3.3
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Ev",
+     "baslik": "Slovan Bratislava Korner 5.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 5.5,
+       "model_harman": 0.614,
+       "oran": 1.26
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 5.5,
+       "model_harman": 0.386,
+       "oran": 3.65
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Dep",
+     "baslik": "Shakhtar Donetsk Korner 4.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 4.5,
+       "model_harman": 0.44,
+       "oran": 2.57
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 4.5,
+       "model_harman": 0.56,
+       "oran": 1.56
+      }
+     ]
+    }
+   ],
+   "sakat_cezali": [
+    {
+     "takim": "Slovan Bratislava",
+     "oyuncu": "M. Kianga",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "Slovan Bratislava",
+     "oyuncu": "M. Kukharevych",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "Slovan Bratislava",
+     "oyuncu": "J. Medvedev",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "Slovan Bratislava",
+     "oyuncu": "A. Mustafic",
+     "tur": "Missing Fixture",
+     "neden": "Knee Injury"
+    },
+    {
+     "takim": "Slovan Bratislava",
+     "oyuncu": "A. Sporar",
+     "tur": "Missing Fixture",
+     "neden": "Muscle Injury"
+    },
+    {
+     "takim": "Slovan Bratislava",
+     "oyuncu": "A. Yirajang",
+     "tur": "Missing Fixture",
+     "neden": "Injury"
+    },
+    {
+     "takim": "Shakhtar Donetsk",
+     "oyuncu": "Eguinaldo",
+     "tur": "Missing Fixture",
+     "neden": "Shoulder Injury"
+    },
+    {
+     "takim": "Shakhtar Donetsk",
+     "oyuncu": "Kaua Elias",
+     "tur": "Missing Fixture",
+     "neden": "Foot Injury"
+    },
+    {
+     "takim": "Shakhtar Donetsk",
+     "oyuncu": "V. Korniyenko",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "Shakhtar Donetsk",
+     "oyuncu": "G. Mendoza",
+     "tur": "Missing Fixture",
+     "neden": "Ankle Injury"
+    },
+    {
+     "takim": "Shakhtar Donetsk",
+     "oyuncu": "Pedrinho",
+     "tur": "Missing Fixture",
+     "neden": "Muscle Injury"
+    },
+    {
+     "takim": "Shakhtar Donetsk",
+     "oyuncu": "T. Puzankov",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "Shakhtar Donetsk",
+     "oyuncu": "M. Shved",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "Shakhtar Donetsk",
+     "oyuncu": "D. Tvardovskyi",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    }
+   ],
+   "api_tahmini": {
+    "oneri": "Double chance : draw or Shakhtar Donetsk",
+    "yuzde": {
+     "home": "10%",
+     "draw": "45%",
+     "away": "45%"
+    },
+    "karsilastirma": {
+     "form": {
+      "home": "0%",
+      "away": "100%"
+     },
+     "att": {
+      "home": "20%",
+      "away": "80%"
+     },
+     "def": {
+      "home": "21%",
+      "away": "79%"
+     },
+     "poisson_distribution": {
+      "home": "45%",
+      "away": "55%"
+     },
+     "h2h": {
+      "home": "0%",
+      "away": "0%"
+     },
+     "goals": {
+      "home": "0%",
+      "away": "0%"
+     },
+     "total": {
+      "home": "28.7%",
+      "away": "71.3%"
+     }
+    },
+    "h2h": []
+   },
+   "ilk11": {},
+   "son_maclar": {
+    "ev": [
+     {
+      "tarih": "2026-12-05",
+      "lig": "Super Liga",
+      "rakip": "Zemplín Michalovce",
+      "yer": "dış",
+      "skor": "1-1",
+      "iy": "0-1",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-12-01",
+      "lig": "Cup",
+      "rakip": "Pohronie",
+      "yer": "dış",
+      "skor": "1-1",
+      "iy": "1-1",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-28",
+      "lig": "Super Liga",
+      "rakip": "FK Košice",
+      "yer": "iç",
+      "skor": "3-0",
+      "iy": "0-0",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-24",
+      "lig": "UEFA Champions League",
+      "rakip": "Real Betis",
+      "yer": "iç",
+      "skor": "0-2",
+      "iy": "0-1",
+      "sonuc": "M"
+     },
+     {
+      "tarih": "2026-11-21",
+      "lig": "Super Liga",
+      "rakip": "Ružomberok",
+      "yer": "dış",
+      "skor": "0-1",
+      "iy": "0-1",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-07",
+      "lig": "Super Liga",
+      "rakip": "AS Trencin",
+      "yer": "iç",
+      "skor": "2-2",
+      "iy": "1-1",
+      "sonuc": "B"
+     }
+    ],
+    "dep": [
+     {
+      "tarih": "2026-12-04",
+      "lig": "Premier League",
+      "rakip": "Kryvbas KR",
+      "yer": "iç",
+      "skor": "0-0",
+      "iy": "0-0",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-30",
+      "lig": "Premier League",
+      "rakip": "Bukovyna",
+      "yer": "iç",
+      "skor": "0-0",
+      "iy": "0-0",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-25",
+      "lig": "UEFA Champions League",
+      "rakip": "Fenerbahçe",
+      "yer": "iç",
+      "skor": "0-1",
+      "iy": "0-0",
+      "sonuc": "M"
+     },
+     {
+      "tarih": "2026-11-20",
+      "lig": "Premier League",
+      "rakip": "Livyi Bereh",
+      "yer": "iç",
+      "skor": "1-1",
+      "iy": "0-1",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-08",
+      "lig": "Premier League",
+      "rakip": "Dynamo Kyiv",
+      "yer": "iç",
+      "skor": "0-0",
+      "iy": "0-0",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-03",
+      "lig": "UEFA Champions League",
+      "rakip": "Sporting CP",
+      "yer": "iç",
+      "skor": "0-1",
+      "iy": "0-0",
+      "sonuc": "M"
+     }
+    ]
+   }
+  },
+  {
+   "fid": 1635610,
+   "mac": "Arsenal - Real Madrid",
+   "ev": "Arsenal",
+   "dep": "Real Madrid",
+   "logo_ev": "https://media.api-sports.io/football/teams/42.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/541.png",
+   "saat": "2026-12-09T23:00:00+03:00",
+   "hakem": "Sven Jablonski",
+   "stadyum": "Emirates Stadium",
+   "puan": {
+    "ev": {
+     "sira": 7,
+     "puan": 11,
+     "oynanan": 5,
+     "averaj": 5,
+     "form": "DWDWW",
+     "aciklama": "Promotion - Champions League (Play Offs: 1/8-finals)"
+    },
+    "dep": {
+     "sira": 2,
+     "puan": 15,
+     "oynanan": 5,
+     "averaj": 10,
+     "form": "WWWWW",
+     "aciklama": "Promotion - Champions League (Play Offs: 1/8-finals)"
+    }
+   },
+   "model": {
+    "beklenen_gol": {
+     "ev": 1.81,
+     "dep": 1.54
+    },
+    "takim_ornek": {
+     "ev": 5,
+     "dep": 5
+    },
+    "ms": {
+     "1": 0.437,
+     "X": 0.242,
+     "2": 0.321
+    },
+    "ilk_yari": {
+     "durum": "once",
+     "mevcut": "0-0",
+     "gol_oldu": false,
+     "p_gol": 0.737,
+     "p_ek_gol": 0.737,
+     "p_ev_atar": 0.524,
+     "p_dep_atar": 0.467,
+     "p_iki_taraf": 0.254,
+     "sonuc": {
+      "1": 0.331,
+      "0": 0.406,
+      "2": 0.263
+     },
+     "ust_15": 0.408,
+     "beklenen": {
+      "ev": 0.74,
+      "dep": 0.63
+     },
+     "ilk_gol": {
+      "ev": 0.399,
+      "dep": 0.338,
+      "yok": 0.263
+     },
+     "skorlar": [
+      [
+       "0-0",
+       0.263
+      ],
+      [
+       "1-0",
+       0.179
+      ],
+      [
+       "0-1",
+       0.15
+      ],
+      [
+       "1-1",
+       0.128
+      ]
+     ],
+     "ilk_gol_dk": 16
+    },
+    "iy_ms_en_olasi": [
+     [
+      "1/1",
+      0.2498
+     ],
+     [
+      "2/2",
+      0.1754
+     ],
+     [
+      "0/1",
+      0.1551
+     ]
+    ]
+   },
+   "pazarlar": [
+    {
+     "pazar": "1X2",
+     "baslik": "Maç Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.433,
+       "oran": 2.37
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.244,
+       "oran": 3.9
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.323,
+       "oran": 3.06
+      }
+     ]
+    },
+    {
+     "pazar": "ÇŞ",
+     "baslik": "Çifte Şans",
+     "secenekler": [
+      {
+       "etiket": "1 ve 0",
+       "secim": "1X",
+       "cizgi": null,
+       "model_harman": 0.677,
+       "oran": 1.44
+      },
+      {
+       "etiket": "1 ve 2",
+       "secim": "12",
+       "cizgi": null,
+       "model_harman": 0.755,
+       "oran": 1.3
+      },
+      {
+       "etiket": "0 ve 2",
+       "secim": "X2",
+       "cizgi": null,
+       "model_harman": 0.568,
+       "oran": 1.68
+      }
+     ]
+    },
+    {
+     "pazar": "Handikap",
+     "baslik": "Handikaplı MS (0:1)",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": -1.0,
+       "model_harman": 0.225,
+       "oran": 4.33
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": -1.0,
+       "model_harman": 0.201,
+       "oran": 4.33
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": -1.0,
+       "model_harman": 0.574,
+       "oran": 1.67
+      }
+     ]
+    },
+    {
+     "pazar": "Handikap",
+     "baslik": "Handikaplı MS (1:0)",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": 1.0,
+       "model_harman": 0.68,
+       "oran": 1.42
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": 1.0,
+       "model_harman": 0.172,
+       "oran": 4.75
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": 1.0,
+       "model_harman": 0.147,
+       "oran": 6.0
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.169,
+       "oran": 4.5
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.831,
+       "oran": 1.25
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "2.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 2.5,
+       "model_harman": 0.389,
+       "oran": 2.25
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 2.5,
+       "model_harman": 0.611,
+       "oran": 1.78
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "3.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 3.5,
+       "model_harman": 0.616,
+       "oran": 1.47
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 3.5,
+       "model_harman": 0.384,
+       "oran": 2.9
+      }
+     ]
+    },
+    {
+     "pazar": "KG",
+     "baslik": "Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.636,
+       "oran": 1.62
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.364,
+       "oran": 2.38
+      }
+     ]
+    },
+    {
+     "pazar": "İY 1X2",
+     "baslik": "İlk Yarı Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.332,
+       "oran": 2.91
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.394,
+       "oran": 2.41
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.273,
+       "oran": 3.65
+      }
+     ]
+    },
+    {
+     "pazar": "İY Alt/Üst",
+     "baslik": "İlk Yarı 0.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 0.5,
+       "model_harman": 0.289,
+       "oran": 3.62
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 0.5,
+       "model_harman": 0.711,
+       "oran": 1.35
+      }
+     ]
+    },
+    {
+     "pazar": "İY Alt/Üst",
+     "baslik": "İlk Yarı 1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.598,
+       "oran": 1.58
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.402,
+       "oran": 2.63
+      }
+     ]
+    },
+    {
+     "pazar": "İY KG",
+     "baslik": "İlk Yarı Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.273,
+       "oran": 4.0
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.727,
+       "oran": 1.29
+      }
+     ]
+    },
+    {
+     "pazar": "2Y 1X2",
+     "baslik": "2. Yarı Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.367,
+       "oran": 2.62
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.33,
+       "oran": 2.64
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.304,
+       "oran": 3.14
+      }
+     ]
+    },
+    {
+     "pazar": "2Y Alt/Üst",
+     "baslik": "2. Yarı 0.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 0.5,
+       "model_harman": 0.205,
+       "oran": 4.45
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 0.5,
+       "model_harman": 0.795,
+       "oran": 1.22
+      }
+     ]
+    },
+    {
+     "pazar": "2Y Alt/Üst",
+     "baslik": "2. Yarı 1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.464,
+       "oran": 1.87
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.536,
+       "oran": 1.98
+      }
+     ]
+    },
+    {
+     "pazar": "2Y KG",
+     "baslik": "2. Yarı Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.373,
+       "oran": 3.0
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.627,
+       "oran": 1.44
+      }
+     ]
+    },
+    {
+     "pazar": "Golcü Yarı",
+     "baslik": "En Çok Gol Olacak Yarı",
+     "secenekler": [
+      {
+       "etiket": "1. yarı",
+       "secim": "1Y",
+       "cizgi": null,
+       "model_harman": 0.293,
+       "oran": 3.0
+      },
+      {
+       "etiket": "2. yarı",
+       "secim": "2Y",
+       "cizgi": null,
+       "model_harman": 0.463,
+       "oran": 2.08
+      },
+      {
+       "etiket": "Eşit",
+       "secim": "Eşit",
+       "cizgi": null,
+       "model_harman": 0.244,
+       "oran": 3.8
+      }
+     ]
+    },
+    {
+     "pazar": "İki Yarıda Gol",
+     "baslik": "İki Yarıda da Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.596,
+       "oran": 1.65
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.404,
+       "oran": 2.23
+      }
+     ]
+    },
+    {
+     "pazar": "İY/MS",
+     "baslik": "İY / MS",
+     "secenekler": [
+      {
+       "etiket": "1/1",
+       "secim": "1/1",
+       "cizgi": null,
+       "model_harman": 0.205,
+       "oran": 3.6
+      },
+      {
+       "etiket": "1/0",
+       "secim": "1/X",
+       "cizgi": null,
+       "model_harman": 0.074,
+       "oran": 14.0
+      },
+      {
+       "etiket": "1/2",
+       "secim": "1/2",
+       "cizgi": null,
+       "model_harman": 0.053,
+       "oran": 32.0
+      },
+      {
+       "etiket": "0/1",
+       "secim": "X/1",
+       "cizgi": null,
+       "model_harman": 0.139,
+       "oran": 6.0
+      },
+      {
+       "etiket": "0/0",
+       "secim": "X/X",
+       "cizgi": null,
+       "model_harman": 0.127,
+       "oran": 6.08
+      },
+      {
+       "etiket": "0/2",
+       "secim": "X/2",
+       "cizgi": null,
+       "model_harman": 0.117,
+       "oran": 7.5
+      },
+      {
+       "etiket": "2/1",
+       "secim": "2/1",
+       "cizgi": null,
+       "model_harman": 0.057,
+       "oran": 27.0
+      },
+      {
+       "etiket": "2/0",
+       "secim": "2/X",
+       "cizgi": null,
+       "model_harman": 0.073,
+       "oran": 14.44
+      },
+      {
+       "etiket": "2/2",
+       "secim": "2/2",
+       "cizgi": null,
+       "model_harman": 0.156,
+       "oran": 5.0
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 9.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 9.5,
+       "model_harman": 0.464,
+       "oran": 1.95
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 9.5,
+       "model_harman": 0.536,
+       "oran": 1.9
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 10.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 10.5,
+       "model_harman": 0.566,
+       "oran": 1.57
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 10.5,
+       "model_harman": 0.434,
+       "oran": 2.45
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 11.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 11.5,
+       "model_harman": 0.658,
+       "oran": 1.33
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 11.5,
+       "model_harman": 0.342,
+       "oran": 3.3
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Ev",
+     "baslik": "Arsenal Korner 5.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 5.5,
+       "model_harman": 0.533,
+       "oran": 1.69
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 5.5,
+       "model_harman": 0.467,
+       "oran": 2.15
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Dep",
+     "baslik": "Real Madrid Korner 4.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 4.5,
+       "model_harman": 0.516,
+       "oran": 1.73
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 4.5,
+       "model_harman": 0.484,
+       "oran": 2.11
+      }
+     ]
+    }
+   ],
+   "sakat_cezali": [
+    {
+     "takim": "Arsenal",
+     "oyuncu": "B. Saka",
+     "tur": "Missing Fixture",
+     "neden": "Thigh Injury"
+    },
+    {
+     "takim": "Arsenal",
+     "oyuncu": "M. Zubimendi",
+     "tur": "Missing Fixture",
+     "neden": "Muscle Injury"
+    },
+    {
+     "takim": "Real Madrid",
+     "oyuncu": "R. Asencio",
+     "tur": "Missing Fixture",
+     "neden": "Broken Leg"
+    },
+    {
+     "takim": "Real Madrid",
+     "oyuncu": "F. Mendy",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "Real Madrid",
+     "oyuncu": "Rodrygo",
+     "tur": "Missing Fixture",
+     "neden": "Knee Injury - ACL"
+    }
+   ],
+   "api_tahmini": {
+    "oneri": "Combo Double chance : Arsenal or draw and +1.5 goals",
+    "yuzde": {
+     "home": "45%",
+     "draw": "45%",
+     "away": "10%"
+    },
+    "karsilastirma": {
+     "form": {
+      "home": "42%",
+      "away": "58%"
+     },
+     "att": {
+      "home": "33%",
+      "away": "67%"
+     },
+     "def": {
+      "home": "67%",
+      "away": "33%"
+     },
+     "poisson_distribution": {
+      "home": "67%",
+      "away": "33%"
+     },
+     "h2h": {
+      "home": "88%",
+      "away": "13%"
+     },
+     "goals": {
+      "home": "70%",
+      "away": "30%"
+     },
+     "total": {
+      "home": "61.2%",
+      "away": "39.0%"
+     }
+    },
+    "h2h": [
+     {
+      "tarih": "2025-04-16",
+      "ev": "Real Madrid",
+      "dep": "Arsenal",
+      "skor": "1-2",
+      "iy": "0-0"
+     },
+     {
+      "tarih": "2025-04-08",
+      "ev": "Arsenal",
+      "dep": "Real Madrid",
+      "skor": "3-0",
+      "iy": "0-0"
+     },
+     {
+      "tarih": "2019-07-24",
+      "ev": "Real Madrid",
+      "dep": "Arsenal",
+      "skor": "2-2",
+      "iy": "0-2"
+     }
+    ]
+   },
+   "ilk11": {},
+   "son_maclar": {
+    "ev": [
+     {
+      "tarih": "2026-12-06",
+      "lig": "Premier League",
+      "rakip": "Tottenham",
+      "yer": "dış",
+      "skor": "1-1",
+      "iy": "1-0",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-12-02",
+      "lig": "Premier League",
+      "rakip": "Brentford",
+      "yer": "dış",
+      "skor": "1-1",
+      "iy": "0-1",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-29",
+      "lig": "Premier League",
+      "rakip": "Manchester City",
+      "yer": "iç",
+      "skor": "2-2",
+      "iy": "1-1",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-24",
+      "lig": "UEFA Champions League",
+      "rakip": "Borussia Dortmund",
+      "yer": "iç",
+      "skor": "1-1",
+      "iy": "1-0",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-21",
+      "lig": "Premier League",
+      "rakip": "Newcastle",
+      "yer": "dış",
+      "skor": "2-2",
+      "iy": "0-1",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-07",
+      "lig": "Premier League",
+      "rakip": "Hull City",
+      "yer": "iç",
+      "skor": "1-0",
+      "iy": "0-0",
+      "sonuc": "G"
+     }
+    ],
+    "dep": [
+     {
+      "tarih": "2026-12-06",
+      "lig": "La Liga",
+      "rakip": "Athletic Club",
+      "yer": "dış",
+      "skor": "1-1",
+      "iy": "0-0",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-12-02",
+      "lig": "La Liga",
+      "rakip": "Real Sociedad",
+      "yer": "dış",
+      "skor": "0-4",
+      "iy": "0-0",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-28",
+      "lig": "La Liga",
+      "rakip": "Alaves",
+      "yer": "iç",
+      "skor": "1-2",
+      "iy": "0-1",
+      "sonuc": "M"
+     },
+     {
+      "tarih": "2026-11-24",
+      "lig": "UEFA Champions League",
+      "rakip": "PSV Eindhoven",
+      "yer": "iç",
+      "skor": "5-1",
+      "iy": "0-1",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-21",
+      "lig": "La Liga",
+      "rakip": "Celta Vigo",
+      "yer": "iç",
+      "skor": "2-1",
+      "iy": "0-1",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-07",
+      "lig": "La Liga",
+      "rakip": "Valencia",
+      "yer": "dış",
+      "skor": "0-3",
+      "iy": "0-2",
+      "sonuc": "G"
+     }
+    ]
+   }
+  },
+  {
+   "fid": 1635650,
+   "mac": "Borussia Dortmund - Inter",
+   "ev": "Borussia Dortmund",
+   "dep": "Inter",
+   "logo_ev": "https://media.api-sports.io/football/teams/165.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/505.png",
+   "saat": "2026-12-09T23:00:00+03:00",
+   "hakem": "Michael Oliver",
+   "stadyum": "Signal Iduna Park",
+   "puan": {
+    "ev": {
+     "sira": 11,
+     "puan": 10,
+     "oynanan": 5,
+     "averaj": 2,
+     "form": "DWWLW",
+     "aciklama": "Promotion - Champions League (Play Offs: 1/16-finals)"
+    },
+    "dep": {
+     "sira": 13,
+     "puan": 9,
+     "oynanan": 5,
+     "averaj": 4,
+     "form": "WWWLL",
+     "aciklama": "Promotion - Champions League (Play Offs: 1/16-finals)"
+    }
+   },
+   "model": {
+    "beklenen_gol": {
+     "ev": 1.59,
+     "dep": 1.42
+    },
+    "takim_ornek": {
+     "ev": 5,
+     "dep": 5
+    },
+    "ms": {
+     "1": 0.406,
+     "X": 0.26,
+     "2": 0.334
+    },
+    "ilk_yari": {
+     "durum": "once",
+     "mevcut": "0-0",
+     "gol_oldu": false,
+     "p_gol": 0.699,
+     "p_ek_gol": 0.699,
+     "p_ev_atar": 0.478,
+     "p_dep_atar": 0.441,
+     "p_iki_taraf": 0.22,
+     "sonuc": {
+      "1": 0.306,
+      "0": 0.431,
+      "2": 0.264
+     },
+     "ust_15": 0.358,
+     "beklenen": {
+      "ev": 0.65,
+      "dep": 0.58
+     },
+     "ilk_gol": {
+      "ev": 0.369,
+      "dep": 0.331,
+      "yok": 0.301
+     },
+     "skorlar": [
+      [
+       "0-0",
+       0.301
+      ],
+      [
+       "1-0",
+       0.181
+      ],
+      [
+       "0-1",
+       0.161
+      ],
+      [
+       "1-1",
+       0.119
+      ]
+     ],
+     "ilk_gol_dk": 17
+    },
+    "iy_ms_en_olasi": [
+     [
+      "1/1",
+      0.2264
+     ],
+     [
+      "2/2",
+      0.1811
+     ],
+     [
+      "0/1",
+      0.1525
+     ]
+    ]
+   },
+   "pazarlar": [
+    {
+     "pazar": "1X2",
+     "baslik": "Maç Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.382,
+       "oran": 2.83
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.257,
+       "oran": 3.8
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.362,
+       "oran": 2.52
+      }
+     ]
+    },
+    {
+     "pazar": "ÇŞ",
+     "baslik": "Çifte Şans",
+     "secenekler": [
+      {
+       "etiket": "1 ve 0",
+       "secim": "1X",
+       "cizgi": null,
+       "model_harman": 0.638,
+       "oran": 1.6
+      },
+      {
+       "etiket": "1 ve 2",
+       "secim": "12",
+       "cizgi": null,
+       "model_harman": 0.743,
+       "oran": 1.31
+      },
+      {
+       "etiket": "0 ve 2",
+       "secim": "X2",
+       "cizgi": null,
+       "model_harman": 0.619,
+       "oran": 1.49
+      }
+     ]
+    },
+    {
+     "pazar": "Handikap",
+     "baslik": "Handikaplı MS (0:1)",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": -1.0,
+       "model_harman": 0.185,
+       "oran": 5.5
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": -1.0,
+       "model_harman": 0.192,
+       "oran": 4.75
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": -1.0,
+       "model_harman": 0.622,
+       "oran": 1.5
+      }
+     ]
+    },
+    {
+     "pazar": "Handikap",
+     "baslik": "Handikaplı MS (1:0)",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": 1.0,
+       "model_harman": 0.645,
+       "oran": 1.58
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": 1.0,
+       "model_harman": 0.18,
+       "oran": 4.75
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": 1.0,
+       "model_harman": 0.175,
+       "oran": 4.5
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.167,
+       "oran": 6.0
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.833,
+       "oran": 1.15
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "2.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 2.5,
+       "model_harman": 0.387,
+       "oran": 2.75
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 2.5,
+       "model_harman": 0.613,
+       "oran": 1.5
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "3.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 3.5,
+       "model_harman": 0.609,
+       "oran": 1.77
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 3.5,
+       "model_harman": 0.391,
+       "oran": 2.26
+      }
+     ]
+    },
+    {
+     "pazar": "KG",
+     "baslik": "Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.649,
+       "oran": 1.4
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.351,
+       "oran": 3.0
+      }
+     ]
+    },
+    {
+     "pazar": "İY 1X2",
+     "baslik": "İlk Yarı Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.307,
+       "oran": 3.23
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.392,
+       "oran": 2.63
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.301,
+       "oran": 2.92
+      }
+     ]
+    },
+    {
+     "pazar": "İY Alt/Üst",
+     "baslik": "İlk Yarı 0.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 0.5,
+       "model_harman": 0.29,
+       "oran": 4.2
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 0.5,
+       "model_harman": 0.71,
+       "oran": 1.28
+      }
+     ]
+    },
+    {
+     "pazar": "İY Alt/Üst",
+     "baslik": "İlk Yarı 1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.593,
+       "oran": 1.76
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.407,
+       "oran": 2.23
+      }
+     ]
+    },
+    {
+     "pazar": "İY KG",
+     "baslik": "İlk Yarı Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.274,
+       "oran": 3.4
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.726,
+       "oran": 1.36
+      }
+     ]
+    },
+    {
+     "pazar": "2Y 1X2",
+     "baslik": "2. Yarı Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.343,
+       "oran": 2.85
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.33,
+       "oran": 2.83
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.327,
+       "oran": 2.7
+      }
+     ]
+    },
+    {
+     "pazar": "2Y Alt/Üst",
+     "baslik": "2. Yarı 0.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 0.5,
+       "model_harman": 0.196,
+       "oran": 6.0
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 0.5,
+       "model_harman": 0.804,
+       "oran": 1.14
+      }
+     ]
+    },
+    {
+     "pazar": "2Y Alt/Üst",
+     "baslik": "2. Yarı 1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.458,
+       "oran": 2.2
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.542,
+       "oran": 1.7
+      }
+     ]
+    },
+    {
+     "pazar": "2Y KG",
+     "baslik": "2. Yarı Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.379,
+       "oran": 2.5
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.621,
+       "oran": 1.6
+      }
+     ]
+    },
+    {
+     "pazar": "Golcü Yarı",
+     "baslik": "En Çok Gol Olacak Yarı",
+     "secenekler": [
+      {
+       "etiket": "1. yarı",
+       "secim": "1Y",
+       "cizgi": null,
+       "model_harman": 0.291,
+       "oran": 3.04
+      },
+      {
+       "etiket": "2. yarı",
+       "secim": "2Y",
+       "cizgi": null,
+       "model_harman": 0.467,
+       "oran": 1.96
+      },
+      {
+       "etiket": "Eşit",
+       "secim": "Eşit",
+       "cizgi": null,
+       "model_harman": 0.242,
+       "oran": 4.15
+      }
+     ]
+    },
+    {
+     "pazar": "İki Yarıda Gol",
+     "baslik": "İki Yarıda da Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.597,
+       "oran": 1.47
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.403,
+       "oran": 2.57
+      }
+     ]
+    },
+    {
+     "pazar": "İY/MS",
+     "baslik": "İY / MS",
+     "secenekler": [
+      {
+       "etiket": "1/1",
+       "secim": "1/1",
+       "cizgi": null,
+       "model_harman": 0.181,
+       "oran": 4.5
+      },
+      {
+       "etiket": "1/0",
+       "secim": "1/X",
+       "cizgi": null,
+       "model_harman": 0.074,
+       "oran": 13.5
+      },
+      {
+       "etiket": "1/2",
+       "secim": "1/2",
+       "cizgi": null,
+       "model_harman": 0.055,
+       "oran": 24.0
+      },
+      {
+       "etiket": "0/1",
+       "secim": "X/1",
+       "cizgi": null,
+       "model_harman": 0.131,
+       "oran": 7.04
+      },
+      {
+       "etiket": "0/0",
+       "secim": "X/X",
+       "cizgi": null,
+       "model_harman": 0.127,
+       "oran": 6.85
+      },
+      {
+       "etiket": "0/2",
+       "secim": "X/2",
+       "cizgi": null,
+       "model_harman": 0.126,
+       "oran": 6.5
+      },
+      {
+       "etiket": "2/1",
+       "secim": "2/1",
+       "cizgi": null,
+       "model_harman": 0.057,
+       "oran": 25.0
+      },
+      {
+       "etiket": "2/0",
+       "secim": "2/X",
+       "cizgi": null,
+       "model_harman": 0.074,
+       "oran": 13.5
+      },
+      {
+       "etiket": "2/2",
+       "secim": "2/2",
+       "cizgi": null,
+       "model_harman": 0.174,
+       "oran": 3.9
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 9.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 9.5,
+       "model_harman": 0.477,
+       "oran": 1.85
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 9.5,
+       "model_harman": 0.523,
+       "oran": 2.02
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 10.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 10.5,
+       "model_harman": 0.578,
+       "oran": 1.51
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 10.5,
+       "model_harman": 0.422,
+       "oran": 2.65
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 11.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 11.5,
+       "model_harman": 0.671,
+       "oran": 1.26
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 11.5,
+       "model_harman": 0.329,
+       "oran": 3.65
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Ev",
+     "baslik": "Borussia Dortmund Korner 5.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 5.5,
+       "model_harman": 0.559,
+       "oran": 1.54
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 5.5,
+       "model_harman": 0.441,
+       "oran": 2.5
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Dep",
+     "baslik": "Inter Korner 4.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 4.5,
+       "model_harman": 0.505,
+       "oran": 1.81
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 4.5,
+       "model_harman": 0.495,
+       "oran": 2.0
+      }
+     ]
+    }
+   ],
+   "sakat_cezali": [
+    {
+     "takim": "Borussia Dortmund",
+     "oyuncu": "W. Anton",
+     "tur": "Missing Fixture",
+     "neden": "Illness"
+    },
+    {
+     "takim": "Borussia Dortmund",
+     "oyuncu": "E. Can",
+     "tur": "Missing Fixture",
+     "neden": "Knee Injury"
+    },
+    {
+     "takim": "Borussia Dortmund",
+     "oyuncu": "S. Inacio",
+     "tur": "Missing Fixture",
+     "neden": "Knee Injury"
+    },
+    {
+     "takim": "Borussia Dortmund",
+     "oyuncu": "K. Karetsas",
+     "tur": "Missing Fixture",
+     "neden": "Ankle Injury"
+    },
+    {
+     "takim": "Borussia Dortmund",
+     "oyuncu": "G. Konstantelias",
+     "tur": "Missing Fixture",
+     "neden": "Knee Injury - ACL"
+    },
+    {
+     "takim": "Borussia Dortmund",
+     "oyuncu": "J. Lerma",
+     "tur": "Missing Fixture",
+     "neden": "Muscle Injury"
+    },
+    {
+     "takim": "Borussia Dortmund",
+     "oyuncu": "L. Reggiani",
+     "tur": "Missing Fixture",
+     "neden": "Foot Injury"
+    },
+    {
+     "takim": "Borussia Dortmund",
+     "oyuncu": "D. Svensson",
+     "tur": "Missing Fixture",
+     "neden": "Hip Injury"
+    },
+    {
+     "takim": "Borussia Dortmund",
+     "oyuncu": "M. Beier",
+     "tur": "Questionable",
+     "neden": "Illness"
+    },
+    {
+     "takim": "Inter",
+     "oyuncu": "C. Augusto",
+     "tur": "Missing Fixture",
+     "neden": "Calf Injury"
+    },
+    {
+     "takim": "Inter",
+     "oyuncu": "A. Bastoni",
+     "tur": "Missing Fixture",
+     "neden": "Muscle Injury"
+    },
+    {
+     "takim": "Inter",
+     "oyuncu": "H. Calhanoglu",
+     "tur": "Missing Fixture",
+     "neden": "Muscle Injury"
+    }
+   ],
+   "api_tahmini": {
+    "oneri": "Double chance : draw or Inter",
+    "yuzde": {
+     "home": "10%",
+     "draw": "45%",
+     "away": "45%"
+    },
+    "karsilastirma": {
+     "form": {
+      "home": "53%",
+      "away": "47%"
+     },
+     "att": {
+      "home": "44%",
+      "away": "56%"
+     },
+     "def": {
+      "home": "50%",
+      "away": "50%"
+     },
+     "poisson_distribution": {
+      "home": "37%",
+      "away": "63%"
+     },
+     "h2h": {
+      "home": "33%",
+      "away": "67%"
+     },
+     "goals": {
+      "home": "33%",
+      "away": "67%"
+     },
+     "total": {
+      "home": "41.7%",
+      "away": "58.3%"
+     }
+    },
+    "h2h": [
+     {
+      "tarih": "2026-01-28",
+      "ev": "Borussia Dortmund",
+      "dep": "Inter",
+      "skor": "0-2",
+      "iy": "0-0"
+     },
+     {
+      "tarih": "2019-11-05",
+      "ev": "Borussia Dortmund",
+      "dep": "Inter",
+      "skor": "3-2",
+      "iy": "0-2"
+     },
+     {
+      "tarih": "2019-10-23",
+      "ev": "Inter",
+      "dep": "Borussia Dortmund",
+      "skor": "2-0",
+      "iy": "1-0"
+     }
+    ]
+   },
+   "ilk11": {},
+   "son_maclar": {
+    "ev": [
+     {
+      "tarih": "2026-12-06",
+      "lig": "Bundesliga",
+      "rakip": "FC Schalke 04",
+      "yer": "dış",
+      "skor": "0-1",
+      "iy": "0-1",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-12-02",
+      "lig": "DFB Pokal",
+      "rakip": "Eintracht Frankfurt",
+      "yer": "dış",
+      "skor": "5-2",
+      "iy": "1-0",
+      "sonuc": "M"
+     },
+     {
+      "tarih": "2026-11-29",
+      "lig": "Bundesliga",
+      "rakip": "Bayer Leverkusen",
+      "yer": "iç",
+      "skor": "1-2",
+      "iy": "1-0",
+      "sonuc": "M"
+     },
+     {
+      "tarih": "2026-11-24",
+      "lig": "UEFA Champions League",
+      "rakip": "Arsenal",
+      "yer": "dış",
+      "skor": "1-1",
+      "iy": "1-0",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-21",
+      "lig": "Bundesliga",
+      "rakip": "Borussia Mönchengladbach",
+      "yer": "dış",
+      "skor": "0-1",
+      "iy": "0-0",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-07",
+      "lig": "Bundesliga",
+      "rakip": "SV Elversberg",
+      "yer": "iç",
+      "skor": "2-1",
+      "iy": "0-0",
+      "sonuc": "G"
+     }
+    ],
+    "dep": [
+     {
+      "tarih": "2026-12-05",
+      "lig": "Serie A",
+      "rakip": "Frosinone",
+      "yer": "dış",
+      "skor": "4-4",
+      "iy": "4-1",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-12-01",
+      "lig": "Coppa Italia",
+      "rakip": "Genoa",
+      "yer": "iç",
+      "skor": "1-0",
+      "iy": "1-0",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-28",
+      "lig": "Serie A",
+      "rakip": "Genoa",
+      "yer": "iç",
+      "skor": "4-0",
+      "iy": "3-0",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-25",
+      "lig": "UEFA Champions League",
+      "rakip": "VfB Stuttgart",
+      "yer": "iç",
+      "skor": "2-0",
+      "iy": "0-0",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-22",
+      "lig": "Serie A",
+      "rakip": "Atalanta",
+      "yer": "dış",
+      "skor": "4-4",
+      "iy": "1-2",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-08",
+      "lig": "Serie A",
+      "rakip": "Como",
+      "yer": "iç",
+      "skor": "2-0",
+      "iy": "2-0",
+      "sonuc": "G"
+     }
+    ]
+   }
+  },
+  {
+   "fid": 1635676,
+   "mac": "Lask Linz - Fenerbahçe",
+   "ev": "Lask Linz",
+   "dep": "Fenerbahçe",
+   "logo_ev": "https://media.api-sports.io/football/teams/1026.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/611.png",
+   "saat": "2026-12-09T23:00:00+03:00",
+   "hakem": "Joao Pinheiro",
+   "stadyum": "Raiffeisen Arena",
+   "puan": {
+    "ev": {
+     "sira": 26,
+     "puan": 6,
+     "oynanan": 5,
+     "averaj": 0,
+     "form": "LWWLL",
+     "aciklama": null
+    },
+    "dep": {
+     "sira": 18,
+     "puan": 8,
+     "oynanan": 5,
+     "averaj": -4,
+     "form": "WWDLD",
+     "aciklama": "Promotion - Champions League (Play Offs: 1/16-finals)"
+    }
+   },
+   "model": {
+    "beklenen_gol": {
+     "ev": 2.18,
+     "dep": 1.42
+    },
+    "takim_ornek": {
+     "ev": 7,
+     "dep": 11
+    },
+    "ms": {
+     "1": 0.541,
+     "X": 0.219,
+     "2": 0.24
+    },
+    "ilk_yari": {
+     "durum": "once",
+     "mevcut": "0-0",
+     "gol_oldu": false,
+     "p_gol": 0.761,
+     "p_ek_gol": 0.761,
+     "p_ev_atar": 0.59,
+     "p_dep_atar": 0.441,
+     "p_iki_taraf": 0.269,
+     "sonuc": {
+      "1": 0.399,
+      "0": 0.384,
+      "2": 0.217
+     },
+     "ust_15": 0.442,
+     "beklenen": {
+      "ev": 0.89,
+      "dep": 0.58
+     },
+     "ilk_gol": {
+      "ev": 0.461,
+      "dep": 0.3,
+      "yok": 0.239
+     },
+     "skorlar": [
+      [
+       "0-0",
+       0.239
+      ],
+      [
+       "1-0",
+       0.195
+      ],
+      [
+       "1-1",
+       0.128
+      ],
+      [
+       "0-1",
+       0.124
+      ]
+     ],
+     "ilk_gol_dk": 16
+    },
+    "iy_ms_en_olasi": [
+     [
+      "1/1",
+      0.325
+     ],
+     [
+      "0/1",
+      0.1779
+     ],
+     [
+      "2/2",
+      0.1278
+     ]
+    ]
+   },
+   "pazarlar": [
+    {
+     "pazar": "1X2",
+     "baslik": "Maç Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.45,
+       "oran": 2.99
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.231,
+       "oran": 3.9
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.319,
+       "oran": 2.4
+      }
+     ]
+    },
+    {
+     "pazar": "ÇŞ",
+     "baslik": "Çifte Şans",
+     "secenekler": [
+      {
+       "etiket": "1 ve 0",
+       "secim": "1X",
+       "cizgi": null,
+       "model_harman": 0.682,
+       "oran": 1.66
+      },
+      {
+       "etiket": "1 ve 2",
+       "secim": "12",
+       "cizgi": null,
+       "model_harman": 0.766,
+       "oran": 1.31
+      },
+      {
+       "etiket": "0 ve 2",
+       "secim": "X2",
+       "cizgi": null,
+       "model_harman": 0.551,
+       "oran": 1.46
+      }
+     ]
+    },
+    {
+     "pazar": "Handikap",
+     "baslik": "Handikaplı MS (0:1)",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": -1.0,
+       "model_harman": 0.254,
+       "oran": 5.5
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": -1.0,
+       "model_harman": 0.191,
+       "oran": 5.0
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": -1.0,
+       "model_harman": 0.555,
+       "oran": 1.44
+      }
+     ]
+    },
+    {
+     "pazar": "Handikap",
+     "baslik": "Handikaplı MS (1:0)",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": 1.0,
+       "model_harman": 0.686,
+       "oran": 1.63
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": 1.0,
+       "model_harman": 0.16,
+       "oran": 4.5
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": 1.0,
+       "model_harman": 0.153,
+       "oran": 4.2
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.128,
+       "oran": 6.0
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.872,
+       "oran": 1.15
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "2.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 2.5,
+       "model_harman": 0.318,
+       "oran": 2.8
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 2.5,
+       "model_harman": 0.682,
+       "oran": 1.48
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "3.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 3.5,
+       "model_harman": 0.532,
+       "oran": 1.81
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 3.5,
+       "model_harman": 0.468,
+       "oran": 2.2
+      }
+     ]
+    },
+    {
+     "pazar": "KG",
+     "baslik": "Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.685,
+       "oran": 1.4
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.315,
+       "oran": 3.0
+      }
+     ]
+    },
+    {
+     "pazar": "İY 1X2",
+     "baslik": "İlk Yarı Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.344,
+       "oran": 3.38
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.369,
+       "oran": 2.65
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.287,
+       "oran": 2.78
+      }
+     ]
+    },
+    {
+     "pazar": "İY Alt/Üst",
+     "baslik": "İlk Yarı 0.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 0.5,
+       "model_harman": 0.258,
+       "oran": 4.33
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 0.5,
+       "model_harman": 0.742,
+       "oran": 1.27
+      }
+     ]
+    },
+    {
+     "pazar": "İY Alt/Üst",
+     "baslik": "İlk Yarı 1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.55,
+       "oran": 1.77
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.45,
+       "oran": 2.19
+      }
+     ]
+    },
+    {
+     "pazar": "İY KG",
+     "baslik": "İlk Yarı Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.301,
+       "oran": 3.25
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.699,
+       "oran": 1.35
+      }
+     ]
+    },
+    {
+     "pazar": "2Y 1X2",
+     "baslik": "2. Yarı Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.388,
+       "oran": 2.95
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.309,
+       "oran": 2.86
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.303,
+       "oran": 2.6
+      }
+     ]
+    },
+    {
+     "pazar": "2Y Alt/Üst",
+     "baslik": "2. Yarı 0.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 0.5,
+       "model_harman": 0.173,
+       "oran": 6.0
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 0.5,
+       "model_harman": 0.827,
+       "oran": 1.15
+      }
+     ]
+    },
+    {
+     "pazar": "2Y Alt/Üst",
+     "baslik": "2. Yarı 1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.409,
+       "oran": 2.22
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.591,
+       "oran": 1.67
+      }
+     ]
+    },
+    {
+     "pazar": "2Y KG",
+     "baslik": "2. Yarı Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.415,
+       "oran": 2.38
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.585,
+       "oran": 1.6
+      }
+     ]
+    },
+    {
+     "pazar": "Golcü Yarı",
+     "baslik": "En Çok Gol Olacak Yarı",
+     "secenekler": [
+      {
+       "etiket": "1. yarı",
+       "secim": "1Y",
+       "cizgi": null,
+       "model_harman": 0.293,
+       "oran": 3.04
+      },
+      {
+       "etiket": "2. yarı",
+       "secim": "2Y",
+       "cizgi": null,
+       "model_harman": 0.476,
+       "oran": 2.0
+      },
+      {
+       "etiket": "Eşit",
+       "secim": "Eşit",
+       "cizgi": null,
+       "model_harman": 0.231,
+       "oran": 4.2
+      }
+     ]
+    },
+    {
+     "pazar": "İki Yarıda Gol",
+     "baslik": "İki Yarıda da Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.64,
+       "oran": 1.47
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.36,
+       "oran": 2.58
+      }
+     ]
+    },
+    {
+     "pazar": "İY/MS",
+     "baslik": "İY / MS",
+     "secenekler": [
+      {
+       "etiket": "1/1",
+       "secim": "1/1",
+       "cizgi": null,
+       "model_harman": 0.214,
+       "oran": 4.65
+      },
+      {
+       "etiket": "1/0",
+       "secim": "1/X",
+       "cizgi": null,
+       "model_harman": 0.073,
+       "oran": 13.75
+      },
+      {
+       "etiket": "1/2",
+       "secim": "1/2",
+       "cizgi": null,
+       "model_harman": 0.055,
+       "oran": 24.0
+      },
+      {
+       "etiket": "0/1",
+       "secim": "X/1",
+       "cizgi": null,
+       "model_harman": 0.138,
+       "oran": 7.5
+      },
+      {
+       "etiket": "0/0",
+       "secim": "X/X",
+       "cizgi": null,
+       "model_harman": 0.115,
+       "oran": 7.04
+      },
+      {
+       "etiket": "0/2",
+       "secim": "X/2",
+       "cizgi": null,
+       "model_harman": 0.112,
+       "oran": 6.5
+      },
+      {
+       "etiket": "2/1",
+       "secim": "2/1",
+       "cizgi": null,
+       "model_harman": 0.06,
+       "oran": 26.0
+      },
+      {
+       "etiket": "2/0",
+       "secim": "2/X",
+       "cizgi": null,
+       "model_harman": 0.073,
+       "oran": 13.5
+      },
+      {
+       "etiket": "2/2",
+       "secim": "2/2",
+       "cizgi": null,
+       "model_harman": 0.16,
+       "oran": 3.65
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 9.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 9.5,
+       "model_harman": 0.459,
+       "oran": 2.02
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 9.5,
+       "model_harman": 0.541,
+       "oran": 1.88
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 10.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 10.5,
+       "model_harman": 0.558,
+       "oran": 1.6
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 10.5,
+       "model_harman": 0.442,
+       "oran": 2.32
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 11.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 11.5,
+       "model_harman": 0.649,
+       "oran": 1.36
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 11.5,
+       "model_harman": 0.351,
+       "oran": 3.08
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Ev",
+     "baslik": "Lask Linz Korner 5.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 5.5,
+       "model_harman": 0.549,
+       "oran": 1.57
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 5.5,
+       "model_harman": 0.451,
+       "oran": 2.32
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Dep",
+     "baslik": "Fenerbahçe Korner 4.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 4.5,
+       "model_harman": 0.488,
+       "oran": 2.0
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 4.5,
+       "model_harman": 0.512,
+       "oran": 1.89
+      }
+     ]
+    }
+   ],
+   "sakat_cezali": [
+    {
+     "takim": "Lask Linz",
+     "oyuncu": "A. Andrade",
+     "tur": "Missing Fixture",
+     "neden": "Ankle Injury"
+    },
+    {
+     "takim": "Lask Linz",
+     "oyuncu": "K. Cheikne",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "Lask Linz",
+     "oyuncu": "R. Harakate",
+     "tur": "Missing Fixture",
+     "neden": "Knee Injury - ACL"
+    },
+    {
+     "takim": "Lask Linz",
+     "oyuncu": "A. Smakaj",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "Lask Linz",
+     "oyuncu": "L. Jungwirth",
+     "tur": "Questionable",
+     "neden": "Rib Injury"
+    },
+    {
+     "takim": "Fenerbahçe",
+     "oyuncu": "M. Asensio",
+     "tur": "Missing Fixture",
+     "neden": "Knee Injury"
+    },
+    {
+     "takim": "Fenerbahçe",
+     "oyuncu": "A. Diouf",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "Fenerbahçe",
+     "oyuncu": "A. Fall",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "Fenerbahçe",
+     "oyuncu": "J. Oosterwolde",
+     "tur": "Missing Fixture",
+     "neden": "Achilles Tendon Injury"
+    },
+    {
+     "takim": "Fenerbahçe",
+     "oyuncu": "M. Yandas",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    }
+   ],
+   "api_tahmini": {
+    "oneri": "Combo Double chance : Lask Linz or draw and +1.5 goals",
+    "yuzde": {
+     "home": "35%",
+     "draw": "35%",
+     "away": "30%"
+    },
+    "karsilastirma": {
+     "form": {
+      "home": "43%",
+      "away": "57%"
+     },
+     "att": {
+      "home": "59%",
+      "away": "41%"
+     },
+     "def": {
+      "home": "52%",
+      "away": "48%"
+     },
+     "poisson_distribution": {
+      "home": "66%",
+      "away": "34%"
+     },
+     "h2h": {
+      "home": "0%",
+      "away": "100%"
+     },
+     "goals": {
+      "home": "33%",
+      "away": "67%"
+     },
+     "total": {
+      "home": "50.6%",
+      "away": "49.4%"
+     }
+    },
+    "h2h": [
+     {
+      "tarih": "2026-07-14",
+      "ev": "Lask Linz",
+      "dep": "Fenerbahçe",
+      "skor": "1-2",
+      "iy": "0-1"
+     }
+    ]
+   },
+   "ilk11": {},
+   "son_maclar": {
+    "ev": [
+     {
+      "tarih": "2026-12-05",
+      "lig": "Bundesliga",
+      "rakip": "Rapid Vienna",
+      "yer": "dış",
+      "skor": "0-1",
+      "iy": "0-1",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-29",
+      "lig": "Bundesliga",
+      "rakip": "Red Bull Salzburg",
+      "yer": "dış",
+      "skor": "1-1",
+      "iy": "0-0",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-24",
+      "lig": "UEFA Champions League",
+      "rakip": "Bodo/Glimt",
+      "yer": "dış",
+      "skor": "1-0",
+      "iy": "0-0",
+      "sonuc": "M"
+     },
+     {
+      "tarih": "2026-11-21",
+      "lig": "Bundesliga",
+      "rakip": "TSV Hartberg",
+      "yer": "iç",
+      "skor": "2-1",
+      "iy": "2-1",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-07",
+      "lig": "Bundesliga",
+      "rakip": "Ried",
+      "yer": "dış",
+      "skor": "2-4",
+      "iy": "2-2",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-03",
+      "lig": "UEFA Champions League",
+      "rakip": "Slovan Bratislava",
+      "yer": "iç",
+      "skor": "4-0",
+      "iy": "3-0",
+      "sonuc": "G"
+     }
+    ],
+    "dep": [
+     {
+      "tarih": "2026-12-05",
+      "lig": "Süper Lig",
+      "rakip": "Başakşehir",
+      "yer": "dış",
+      "skor": "2-2",
+      "iy": "1-0",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-29",
+      "lig": "Süper Lig",
+      "rakip": "Erzurumspor FK",
+      "yer": "iç",
+      "skor": "3-0",
+      "iy": "0-0",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-25",
+      "lig": "UEFA Champions League",
+      "rakip": "Shakhtar Donetsk",
+      "yer": "dış",
+      "skor": "0-1",
+      "iy": "0-0",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-21",
+      "lig": "Süper Lig",
+      "rakip": "Kocaelispor",
+      "yer": "dış",
+      "skor": "2-2",
+      "iy": "0-0",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-08",
+      "lig": "Süper Lig",
+      "rakip": "Çorum FK",
+      "yer": "dış",
+      "skor": "0-5",
+      "iy": "0-2",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-04",
+      "lig": "UEFA Champions League",
+      "rakip": "Liverpool",
+      "yer": "iç",
+      "skor": "3-2",
+      "iy": "1-1",
+      "sonuc": "G"
+     }
+    ]
+   }
+  },
+  {
+   "fid": 1635680,
+   "mac": "Lens - Bodo/Glimt",
+   "ev": "Lens",
+   "dep": "Bodo/Glimt",
+   "logo_ev": "https://media.api-sports.io/football/teams/116.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/327.png",
+   "saat": "2026-12-09T23:00:00+03:00",
+   "hakem": "Danny Makkelie",
+   "stadyum": "Stade Bollaert-Delelis",
+   "puan": {
+    "ev": {
+     "sira": 35,
+     "puan": 3,
+     "oynanan": 5,
+     "averaj": -14,
+     "form": "LLLLW",
+     "aciklama": null
+    },
+    "dep": {
+     "sira": 24,
+     "puan": 7,
+     "oynanan": 5,
+     "averaj": -4,
+     "form": "WDLWL",
+     "aciklama": "Promotion - Champions League (Play Offs: 1/16-finals)"
+    }
+   },
+   "model": {
+    "beklenen_gol": {
+     "ev": 1.65,
+     "dep": 2.4
+    },
+    "takim_ornek": {
+     "ev": 5,
+     "dep": 9
+    },
+    "ms": {
+     "1": 0.257,
+     "X": 0.205,
+     "2": 0.538
+    },
+    "ilk_yari": {
+     "durum": "once",
+     "mevcut": "0-0",
+     "gol_oldu": false,
+     "p_gol": 0.8,
+     "p_ek_gol": 0.8,
+     "p_ev_atar": 0.492,
+     "p_dep_atar": 0.626,
+     "p_iki_taraf": 0.318,
+     "sonuc": {
+      "1": 0.234,
+      "0": 0.36,
+      "2": 0.406
+     },
+     "ust_15": 0.504,
+     "beklenen": {
+      "ev": 0.68,
+      "dep": 0.98
+     },
+     "ilk_gol": {
+      "ev": 0.326,
+      "dep": 0.473,
+      "yok": 0.2
+     },
+     "skorlar": [
+      [
+       "0-0",
+       0.2
+      ],
+      [
+       "0-1",
+       0.177
+      ],
+      [
+       "1-1",
+       0.137
+      ],
+      [
+       "1-0",
+       0.119
+      ]
+     ],
+     "ilk_gol_dk": 15
+    },
+    "iy_ms_en_olasi": [
+     [
+      "2/2",
+      0.3272
+     ],
+     [
+      "0/2",
+      0.168
+     ],
+     [
+      "1/1",
+      0.14
+     ]
+    ]
+   },
+   "pazarlar": [
+    {
+     "pazar": "1X2",
+     "baslik": "Maç Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.319,
+       "oran": 2.52
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.221,
+       "oran": 3.95
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.459,
+       "oran": 2.78
+      }
+     ]
+    },
+    {
+     "pazar": "ÇŞ",
+     "baslik": "Çifte Şans",
+     "secenekler": [
+      {
+       "etiket": "1 ve 0",
+       "secim": "1X",
+       "cizgi": null,
+       "model_harman": 0.542,
+       "oran": 1.51
+      },
+      {
+       "etiket": "1 ve 2",
+       "secim": "12",
+       "cizgi": null,
+       "model_harman": 0.776,
+       "oran": 1.3
+      },
+      {
+       "etiket": "0 ve 2",
+       "secim": "X2",
+       "cizgi": null,
+       "model_harman": 0.682,
+       "oran": 1.6
+      }
+     ]
+    },
+    {
+     "pazar": "Handikap",
+     "baslik": "Handikaplı MS (0:1)",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": -1.0,
+       "model_harman": 0.159,
+       "oran": 4.33
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": -1.0,
+       "model_harman": 0.155,
+       "oran": 4.75
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": -1.0,
+       "model_harman": 0.686,
+       "oran": 1.58
+      }
+     ]
+    },
+    {
+     "pazar": "Handikap",
+     "baslik": "Handikaplı MS (1:0)",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": 1.0,
+       "model_harman": 0.544,
+       "oran": 1.5
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": 1.0,
+       "model_harman": 0.19,
+       "oran": 4.75
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": 1.0,
+       "model_harman": 0.267,
+       "oran": 5.0
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.107,
+       "oran": 6.0
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.893,
+       "oran": 1.15
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "2.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 2.5,
+       "model_harman": 0.278,
+       "oran": 2.8
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 2.5,
+       "model_harman": 0.722,
+       "oran": 1.48
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "3.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 3.5,
+       "model_harman": 0.478,
+       "oran": 1.84
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 3.5,
+       "model_harman": 0.522,
+       "oran": 2.19
+      }
+     ]
+    },
+    {
+     "pazar": "KG",
+     "baslik": "Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.72,
+       "oran": 1.4
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.28,
+       "oran": 3.0
+      }
+     ]
+    },
+    {
+     "pazar": "İY 1X2",
+     "baslik": "İlk Yarı Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.288,
+       "oran": 2.92
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.358,
+       "oran": 2.65
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.354,
+       "oran": 3.19
+      }
+     ]
+    },
+    {
+     "pazar": "İY Alt/Üst",
+     "baslik": "İlk Yarı 0.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 0.5,
+       "model_harman": 0.239,
+       "oran": 4.33
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 0.5,
+       "model_harman": 0.761,
+       "oran": 1.26
+      }
+     ]
+    },
+    {
+     "pazar": "İY Alt/Üst",
+     "baslik": "İlk Yarı 1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.519,
+       "oran": 1.8
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.481,
+       "oran": 2.19
+      }
+     ]
+    },
+    {
+     "pazar": "İY KG",
+     "baslik": "İlk Yarı Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.328,
+       "oran": 3.25
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.672,
+       "oran": 1.4
+      }
+     ]
+    },
+    {
+     "pazar": "2Y 1X2",
+     "baslik": "2. Yarı Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.308,
+       "oran": 2.62
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.299,
+       "oran": 2.88
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.394,
+       "oran": 2.82
+      }
+     ]
+    },
+    {
+     "pazar": "2Y Alt/Üst",
+     "baslik": "2. Yarı 0.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 0.5,
+       "model_harman": 0.156,
+       "oran": 6.4
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 0.5,
+       "model_harman": 0.844,
+       "oran": 1.15
+      }
+     ]
+    },
+    {
+     "pazar": "2Y Alt/Üst",
+     "baslik": "2. Yarı 1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.378,
+       "oran": 2.23
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.622,
+       "oran": 1.67
+      }
+     ]
+    },
+    {
+     "pazar": "2Y KG",
+     "baslik": "2. Yarı Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.445,
+       "oran": 2.38
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.555,
+       "oran": 1.6
+      }
+     ]
+    },
+    {
+     "pazar": "Golcü Yarı",
+     "baslik": "En Çok Gol Olacak Yarı",
+     "secenekler": [
+      {
+       "etiket": "1. yarı",
+       "secim": "1Y",
+       "cizgi": null,
+       "model_harman": 0.292,
+       "oran": 3.02
+      },
+      {
+       "etiket": "2. yarı",
+       "secim": "2Y",
+       "cizgi": null,
+       "model_harman": 0.485,
+       "oran": 1.95
+      },
+      {
+       "etiket": "Eşit",
+       "secim": "Eşit",
+       "cizgi": null,
+       "model_harman": 0.223,
+       "oran": 4.2
+      }
+     ]
+    },
+    {
+     "pazar": "İki Yarıda Gol",
+     "baslik": "İki Yarıda da Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.671,
+       "oran": 1.45
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.329,
+       "oran": 2.65
+      }
+     ]
+    },
+    {
+     "pazar": "İY/MS",
+     "baslik": "İY / MS",
+     "secenekler": [
+      {
+       "etiket": "1/1",
+       "secim": "1/1",
+       "cizgi": null,
+       "model_harman": 0.158,
+       "oran": 4.0
+      },
+      {
+       "etiket": "1/0",
+       "secim": "1/X",
+       "cizgi": null,
+       "model_harman": 0.073,
+       "oran": 13.75
+      },
+      {
+       "etiket": "1/2",
+       "secim": "1/2",
+       "cizgi": null,
+       "model_harman": 0.062,
+       "oran": 25.0
+      },
+      {
+       "etiket": "0/1",
+       "secim": "X/1",
+       "cizgi": null,
+       "model_harman": 0.113,
+       "oran": 6.5
+      },
+      {
+       "etiket": "0/0",
+       "secim": "X/X",
+       "cizgi": null,
+       "model_harman": 0.11,
+       "oran": 7.04
+      },
+      {
+       "etiket": "0/2",
+       "secim": "X/2",
+       "cizgi": null,
+       "model_harman": 0.134,
+       "oran": 7.5
+      },
+      {
+       "etiket": "2/1",
+       "secim": "2/1",
+       "cizgi": null,
+       "model_harman": 0.056,
+       "oran": 24.0
+      },
+      {
+       "etiket": "2/0",
+       "secim": "2/X",
+       "cizgi": null,
+       "model_harman": 0.074,
+       "oran": 13.75
+      },
+      {
+       "etiket": "2/2",
+       "secim": "2/2",
+       "cizgi": null,
+       "model_harman": 0.22,
+       "oran": 4.33
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 9.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 9.5,
+       "model_harman": 0.458,
+       "oran": 2.0
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 9.5,
+       "model_harman": 0.542,
+       "oran": 1.85
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 10.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 10.5,
+       "model_harman": 0.561,
+       "oran": 1.61
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 10.5,
+       "model_harman": 0.439,
+       "oran": 2.4
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 11.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 11.5,
+       "model_harman": 0.658,
+       "oran": 1.32
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 11.5,
+       "model_harman": 0.342,
+       "oran": 3.3
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Ev",
+     "baslik": "Lens Korner 5.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 5.5,
+       "model_harman": 0.535,
+       "oran": 1.7
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 5.5,
+       "model_harman": 0.465,
+       "oran": 2.2
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Dep",
+     "baslik": "Bodo/Glimt Korner 4.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 4.5,
+       "model_harman": 0.512,
+       "oran": 1.75
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 4.5,
+       "model_harman": 0.488,
+       "oran": 2.06
+      }
+     ]
+    }
+   ],
+   "sakat_cezali": [
+    {
+     "takim": "Lens",
+     "oyuncu": "J. Chavez",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "Lens",
+     "oyuncu": "Diarra",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "Lens",
+     "oyuncu": "O. Edouard",
+     "tur": "Missing Fixture",
+     "neden": "Groin Injury"
+    },
+    {
+     "takim": "Lens",
+     "oyuncu": "I. Jourdren",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "Lens",
+     "oyuncu": "M. Nawrocki",
+     "tur": "Missing Fixture",
+     "neden": "Knee Injury - ACL"
+    },
+    {
+     "takim": "Bodo/Glimt",
+     "oyuncu": "H. Evjen",
+     "tur": "Missing Fixture",
+     "neden": "Knee Injury"
+    },
+    {
+     "takim": "Bodo/Glimt",
+     "oyuncu": "A. Mikkelsen",
+     "tur": "Missing Fixture",
+     "neden": "Groin Injury"
+    }
+   ],
+   "api_tahmini": {
+    "oneri": "Combo Winner : Bodo/Glimt and +2.5 goals",
+    "yuzde": {
+     "home": "10%",
+     "draw": "45%",
+     "away": "45%"
+    },
+    "karsilastirma": {
+     "form": {
+      "home": "30%",
+      "away": "70%"
+     },
+     "att": {
+      "home": "50%",
+      "away": "50%"
+     },
+     "def": {
+      "home": "32%",
+      "away": "68%"
+     },
+     "poisson_distribution": {
+      "home": "8%",
+      "away": "92%"
+     },
+     "h2h": {
+      "home": "0%",
+      "away": "0%"
+     },
+     "goals": {
+      "home": "0%",
+      "away": "0%"
+     },
+     "total": {
+      "home": "30.0%",
+      "away": "70.0%"
+     }
+    },
+    "h2h": []
+   },
+   "ilk11": {},
+   "son_maclar": {
+    "ev": [
+     {
+      "tarih": "2026-12-05",
+      "lig": "Ligue 1",
+      "rakip": "Le Havre",
+      "yer": "iç",
+      "skor": "0-1",
+      "iy": "0-1",
+      "sonuc": "M"
+     },
+     {
+      "tarih": "2026-11-28",
+      "lig": "Ligue 1",
+      "rakip": "Angers",
+      "yer": "dış",
+      "skor": "2-5",
+      "iy": "1-1",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-24",
+      "lig": "UEFA Champions League",
+      "rakip": "RB Leipzig",
+      "yer": "dış",
+      "skor": "3-1",
+      "iy": "2-0",
+      "sonuc": "M"
+     },
+     {
+      "tarih": "2026-11-21",
+      "lig": "Ligue 1",
+      "rakip": "Toulouse",
+      "yer": "iç",
+      "skor": "1-1",
+      "iy": "0-1",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-08",
+      "lig": "Ligue 1",
+      "rakip": "Marseille",
+      "yer": "iç",
+      "skor": "1-2",
+      "iy": "1-1",
+      "sonuc": "M"
+     },
+     {
+      "tarih": "2026-11-04",
+      "lig": "UEFA Champions League",
+      "rakip": "Como",
+      "yer": "iç",
+      "skor": "1-9",
+      "iy": "0-3",
+      "sonuc": "M"
+     }
+    ],
+    "dep": [
+     {
+      "tarih": "2026-12-05",
+      "lig": "Eliteserien",
+      "rakip": "Aalesund",
+      "yer": "dış",
+      "skor": "1-4",
+      "iy": "1-1",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-28",
+      "lig": "Eliteserien",
+      "rakip": "KFUM Oslo",
+      "yer": "iç",
+      "skor": "6-0",
+      "iy": "3-0",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-24",
+      "lig": "UEFA Champions League",
+      "rakip": "Lask Linz",
+      "yer": "iç",
+      "skor": "1-0",
+      "iy": "0-0",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-20",
+      "lig": "Eliteserien",
+      "rakip": "Molde",
+      "yer": "dış",
+      "skor": "2-4",
+      "iy": "0-2",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-08",
+      "lig": "Eliteserien",
+      "rakip": "Tromso",
+      "yer": "dış",
+      "skor": "0-2",
+      "iy": "0-1",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-03",
+      "lig": "UEFA Champions League",
+      "rakip": "Lille",
+      "yer": "iç",
+      "skor": "0-0",
+      "iy": "0-0",
+      "sonuc": "B"
+     }
+    ]
+   }
+  },
+  {
+   "fid": 1635687,
+   "mac": "Liverpool - FC Porto",
+   "ev": "Liverpool",
+   "dep": "FC Porto",
+   "logo_ev": "https://media.api-sports.io/football/teams/40.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/212.png",
+   "saat": "2026-12-09T23:00:00+03:00",
+   "hakem": "Serdar Gozubuyuk",
+   "stadyum": "Anfield",
+   "puan": {
+    "ev": {
+     "sira": 5,
+     "puan": 12,
+     "oynanan": 5,
+     "averaj": 7,
+     "form": "WLWWW",
+     "aciklama": "Promotion - Champions League (Play Offs: 1/8-finals)"
+    },
+    "dep": {
+     "sira": 27,
+     "puan": 6,
+     "oynanan": 5,
+     "averaj": 0,
+     "form": "WWLLL",
+     "aciklama": null
+    }
+   },
+   "model": {
+    "beklenen_gol": {
+     "ev": 1.81,
+     "dep": 1.42
+    },
+    "takim_ornek": {
+     "ev": 5,
+     "dep": 5
+    },
+    "ms": {
+     "1": 0.46,
+     "X": 0.245,
+     "2": 0.295
+    },
+    "ilk_yari": {
+     "durum": "once",
+     "mevcut": "0-0",
+     "gol_oldu": false,
+     "p_gol": 0.725,
+     "p_ek_gol": 0.725,
+     "p_ev_atar": 0.524,
+     "p_dep_atar": 0.441,
+     "p_iki_taraf": 0.24,
+     "sonuc": {
+      "1": 0.343,
+      "0": 0.412,
+      "2": 0.245
+     },
+     "ust_15": 0.391,
+     "beklenen": {
+      "ev": 0.74,
+      "dep": 0.58
+     },
+     "ilk_gol": {
+      "ev": 0.406,
+      "dep": 0.319,
+      "yok": 0.275
+     },
+     "skorlar": [
+      [
+       "0-0",
+       0.275
+      ],
+      [
+       "1-0",
+       0.188
+      ],
+      [
+       "0-1",
+       0.146
+      ],
+      [
+       "1-1",
+       0.124
+      ]
+     ],
+     "ilk_gol_dk": 16
+    },
+    "iy_ms_en_olasi": [
+     [
+      "1/1",
+      0.2645
+     ],
+     [
+      "0/1",
+      0.1641
+     ],
+     [
+      "2/2",
+      0.1587
+     ]
+    ]
+   },
+   "pazarlar": [
+    {
+     "pazar": "1X2",
+     "baslik": "Maç Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.543,
+       "oran": 1.6
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.224,
+       "oran": 4.72
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.232,
+       "oran": 5.94
+      }
+     ]
+    },
+    {
+     "pazar": "ÇŞ",
+     "baslik": "Çifte Şans",
+     "secenekler": [
+      {
+       "etiket": "1 ve 0",
+       "secim": "1X",
+       "cizgi": null,
+       "model_harman": 0.762,
+       "oran": 1.18
+      },
+      {
+       "etiket": "1 ve 2",
+       "secim": "12",
+       "cizgi": null,
+       "model_harman": 0.775,
+       "oran": 1.23
+      },
+      {
+       "etiket": "0 ve 2",
+       "secim": "X2",
+       "cizgi": null,
+       "model_harman": 0.463,
+       "oran": 2.56
+      }
+     ]
+    },
+    {
+     "pazar": "Handikap",
+     "baslik": "Handikaplı MS (0:1)",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": -1.0,
+       "model_harman": 0.32,
+       "oran": 2.38
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": -1.0,
+       "model_harman": 0.214,
+       "oran": 4.0
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": -1.0,
+       "model_harman": 0.466,
+       "oran": 2.56
+      }
+     ]
+    },
+    {
+     "pazar": "Handikap",
+     "baslik": "Handikaplı MS (1:0)",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": 1.0,
+       "model_harman": 0.775,
+       "oran": 1.16
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": 1.0,
+       "model_harman": 0.132,
+       "oran": 8.0
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": 1.0,
+       "model_harman": 0.093,
+       "oran": 15.0
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.151,
+       "oran": 6.0
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.849,
+       "oran": 1.17
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "2.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 2.5,
+       "model_harman": 0.366,
+       "oran": 2.64
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 2.5,
+       "model_harman": 0.634,
+       "oran": 1.53
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "3.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 3.5,
+       "model_harman": 0.59,
+       "oran": 1.7
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 3.5,
+       "model_harman": 0.41,
+       "oran": 2.34
+      }
+     ]
+    },
+    {
+     "pazar": "KG",
+     "baslik": "Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.625,
+       "oran": 1.62
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.375,
+       "oran": 2.4
+      }
+     ]
+    },
+    {
+     "pazar": "İY 1X2",
+     "baslik": "İlk Yarı Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.395,
+       "oran": 2.05
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.378,
+       "oran": 2.74
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.227,
+       "oran": 5.66
+      }
+     ]
+    },
+    {
+     "pazar": "İY Alt/Üst",
+     "baslik": "İlk Yarı 0.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 0.5,
+       "model_harman": 0.278,
+       "oran": 4.2
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 0.5,
+       "model_harman": 0.722,
+       "oran": 1.28
+      }
+     ]
+    },
+    {
+     "pazar": "İY Alt/Üst",
+     "baslik": "İlk Yarı 1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.583,
+       "oran": 1.71
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.417,
+       "oran": 2.29
+      }
+     ]
+    },
+    {
+     "pazar": "İY KG",
+     "baslik": "İlk Yarı Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.272,
+       "oran": 3.75
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.728,
+       "oran": 1.3
+      }
+     ]
+    },
+    {
+     "pazar": "2Y 1X2",
+     "baslik": "2. Yarı Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.44,
+       "oran": 1.85
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.317,
+       "oran": 3.02
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.244,
+       "oran": 5.5
+      }
+     ]
+    },
+    {
+     "pazar": "2Y Alt/Üst",
+     "baslik": "2. Yarı 0.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 0.5,
+       "model_harman": 0.196,
+       "oran": 5.2
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 0.5,
+       "model_harman": 0.804,
+       "oran": 1.17
+      }
+     ]
+    },
+    {
+     "pazar": "2Y Alt/Üst",
+     "baslik": "2. Yarı 1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.449,
+       "oran": 2.09
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.551,
+       "oran": 1.77
+      }
+     ]
+    },
+    {
+     "pazar": "2Y KG",
+     "baslik": "2. Yarı Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.371,
+       "oran": 2.8
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.629,
+       "oran": 1.44
+      }
+     ]
+    },
+    {
+     "pazar": "Golcü Yarı",
+     "baslik": "En Çok Gol Olacak Yarı",
+     "secenekler": [
+      {
+       "etiket": "1. yarı",
+       "secim": "1Y",
+       "cizgi": null,
+       "model_harman": 0.295,
+       "oran": 3.0
+      },
+      {
+       "etiket": "2. yarı",
+       "secim": "2Y",
+       "cizgi": null,
+       "model_harman": 0.463,
+       "oran": 2.1
+      },
+      {
+       "etiket": "Eşit",
+       "secim": "Eşit",
+       "cizgi": null,
+       "model_harman": 0.242,
+       "oran": 4.0
+      }
+     ]
+    },
+    {
+     "pazar": "İki Yarıda Gol",
+     "baslik": "İki Yarıda da Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.61,
+       "oran": 1.5
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.39,
+       "oran": 2.5
+      }
+     ]
+    },
+    {
+     "pazar": "İY/MS",
+     "baslik": "İY / MS",
+     "secenekler": [
+      {
+       "etiket": "1/1",
+       "secim": "1/1",
+       "cizgi": null,
+       "model_harman": 0.256,
+       "oran": 2.3
+      },
+      {
+       "etiket": "1/0",
+       "secim": "1/X",
+       "cizgi": null,
+       "model_harman": 0.071,
+       "oran": 16.25
+      },
+      {
+       "etiket": "1/2",
+       "secim": "1/2",
+       "cizgi": null,
+       "model_harman": 0.05,
+       "oran": 45.0
+      },
+      {
+       "etiket": "0/1",
+       "secim": "X/1",
+       "cizgi": null,
+       "model_harman": 0.152,
+       "oran": 5.0
+      },
+      {
+       "etiket": "0/0",
+       "secim": "X/X",
+       "cizgi": null,
+       "model_harman": 0.119,
+       "oran": 7.72
+      },
+      {
+       "etiket": "0/2",
+       "secim": "X/2",
+       "cizgi": null,
+       "model_harman": 0.099,
+       "oran": 13.0
+      },
+      {
+       "etiket": "2/1",
+       "secim": "2/1",
+       "cizgi": null,
+       "model_harman": 0.061,
+       "oran": 20.5
+      },
+      {
+       "etiket": "2/0",
+       "secim": "2/X",
+       "cizgi": null,
+       "model_harman": 0.07,
+       "oran": 17.32
+      },
+      {
+       "etiket": "2/2",
+       "secim": "2/2",
+       "cizgi": null,
+       "model_harman": 0.122,
+       "oran": 10.0
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 9.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 9.5,
+       "model_harman": 0.448,
+       "oran": 2.2
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 9.5,
+       "model_harman": 0.552,
+       "oran": 1.85
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 10.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 10.5,
+       "model_harman": 0.555,
+       "oran": 1.67
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 10.5,
+       "model_harman": 0.445,
+       "oran": 2.35
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 11.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 11.5,
+       "model_harman": 0.65,
+       "oran": 1.4
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 11.5,
+       "model_harman": 0.35,
+       "oran": 3.2
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Ev",
+     "baslik": "Liverpool Korner 5.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 5.5,
+       "model_harman": 0.47,
+       "oran": 2.32
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 5.5,
+       "model_harman": 0.53,
+       "oran": 1.67
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Dep",
+     "baslik": "FC Porto Korner 4.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 4.5,
+       "model_harman": 0.587,
+       "oran": 1.36
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 4.5,
+       "model_harman": 0.413,
+       "oran": 3.3
+      }
+     ]
+    }
+   ],
+   "sakat_cezali": [
+    {
+     "takim": "Liverpool",
+     "oyuncu": "C. Bradley",
+     "tur": "Missing Fixture",
+     "neden": "Knee Injury"
+    },
+    {
+     "takim": "Liverpool",
+     "oyuncu": "F. Chiesa",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "Liverpool",
+     "oyuncu": "H. Ekitike",
+     "tur": "Missing Fixture",
+     "neden": "Achilles Tendon Injury"
+    },
+    {
+     "takim": "Liverpool",
+     "oyuncu": "W. Endo",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "Liverpool",
+     "oyuncu": "R. Gravenberch",
+     "tur": "Missing Fixture",
+     "neden": "Heel Injury"
+    },
+    {
+     "takim": "Liverpool",
+     "oyuncu": "G. Leoni",
+     "tur": "Missing Fixture",
+     "neden": "Knee Injury"
+    },
+    {
+     "takim": "Liverpool",
+     "oyuncu": "A. Nallo",
+     "tur": "Missing Fixture",
+     "neden": "Leg Injury"
+    },
+    {
+     "takim": "Liverpool",
+     "oyuncu": "C. Gakpo",
+     "tur": "Questionable",
+     "neden": "Calf Injury"
+    },
+    {
+     "takim": "FC Porto",
+     "oyuncu": "G. De Carvalho",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "FC Porto",
+     "oyuncu": "S. Gimenez",
+     "tur": "Missing Fixture",
+     "neden": "Ankle Injury"
+    },
+    {
+     "takim": "FC Porto",
+     "oyuncu": "D. Prpic",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "FC Porto",
+     "oyuncu": "C. Smalling",
+     "tur": "Missing Fixture",
+     "neden": "Knee Injury"
+    },
+    {
+     "takim": "FC Porto",
+     "oyuncu": "V. Sousa",
+     "tur": "Missing Fixture",
+     "neden": "Leg Injury"
+    }
+   ],
+   "api_tahmini": {
+    "oneri": "Combo Double chance : Liverpool or draw and +1.5 goals",
+    "yuzde": {
+     "home": "45%",
+     "draw": "45%",
+     "away": "10%"
+    },
+    "karsilastirma": {
+     "form": {
+      "home": "67%",
+      "away": "33%"
+     },
+     "att": {
+      "home": "71%",
+      "away": "29%"
+     },
+     "def": {
+      "home": "41%",
+      "away": "59%"
+     },
+     "poisson_distribution": {
+      "home": "52%",
+      "away": "48%"
+     },
+     "h2h": {
+      "home": "93%",
+      "away": "7%"
+     },
+     "goals": {
+      "home": "87%",
+      "away": "13%"
+     },
+     "total": {
+      "home": "68.5%",
+      "away": "31.5%"
+     }
+    },
+    "h2h": [
+     {
+      "tarih": "2021-11-24",
+      "ev": "Liverpool",
+      "dep": "FC Porto",
+      "skor": "2-0",
+      "iy": "0-0"
+     },
+     {
+      "tarih": "2021-09-28",
+      "ev": "FC Porto",
+      "dep": "Liverpool",
+      "skor": "1-5",
+      "iy": "0-2"
+     },
+     {
+      "tarih": "2019-04-17",
+      "ev": "FC Porto",
+      "dep": "Liverpool",
+      "skor": "1-4",
+      "iy": "0-1"
+     },
+     {
+      "tarih": "2019-04-09",
+      "ev": "Liverpool",
+      "dep": "FC Porto",
+      "skor": "2-0",
+      "iy": "2-0"
+     },
+     {
+      "tarih": "2018-03-06",
+      "ev": "Liverpool",
+      "dep": "FC Porto",
+      "skor": "0-0",
+      "iy": "0-0"
+     },
+     {
+      "tarih": "2018-02-14",
+      "ev": "FC Porto",
+      "dep": "Liverpool",
+      "skor": "0-5",
+      "iy": "0-2"
+     }
+    ]
+   },
+   "ilk11": {},
+   "son_maclar": {
+    "ev": [
+     {
+      "tarih": "2026-12-05",
+      "lig": "Premier League",
+      "rakip": "Chelsea",
+      "yer": "dış",
+      "skor": "3-0",
+      "iy": "1-0",
+      "sonuc": "M"
+     },
+     {
+      "tarih": "2026-12-02",
+      "lig": "Premier League",
+      "rakip": "Sunderland",
+      "yer": "iç",
+      "skor": "2-1",
+      "iy": "1-1",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-29",
+      "lig": "Premier League",
+      "rakip": "Everton",
+      "yer": "dış",
+      "skor": "1-1",
+      "iy": "1-1",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-25",
+      "lig": "UEFA Champions League",
+      "rakip": "Club Brugge KV",
+      "yer": "dış",
+      "skor": "0-3",
+      "iy": "0-1",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-22",
+      "lig": "Premier League",
+      "rakip": "Manchester United",
+      "yer": "iç",
+      "skor": "4-0",
+      "iy": "2-0",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-08",
+      "lig": "Premier League",
+      "rakip": "Crystal Palace",
+      "yer": "dış",
+      "skor": "1-3",
+      "iy": "0-1",
+      "sonuc": "G"
+     }
+    ],
+    "dep": [
+     {
+      "tarih": "2026-12-05",
+      "lig": "Primeira Liga",
+      "rakip": "Santa Clara",
+      "yer": "dış",
+      "skor": "2-2",
+      "iy": "0-0",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-29",
+      "lig": "Primeira Liga",
+      "rakip": "Sporting CP",
+      "yer": "iç",
+      "skor": "2-0",
+      "iy": "2-0",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-24",
+      "lig": "UEFA Champions League",
+      "rakip": "Feyenoord",
+      "yer": "dış",
+      "skor": "0-1",
+      "iy": "0-1",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-20",
+      "lig": "Taça de Portugal",
+      "rakip": "Paredes",
+      "yer": "iç",
+      "skor": "1-1",
+      "iy": "1-0",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-08",
+      "lig": "Primeira Liga",
+      "rakip": "Vitória SC",
+      "yer": "dış",
+      "skor": "1-2",
+      "iy": "0-1",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-04",
+      "lig": "UEFA Champions League",
+      "rakip": "Napoli",
+      "yer": "iç",
+      "skor": "4-1",
+      "iy": "1-1",
+      "sonuc": "G"
+     }
+    ]
+   }
+  },
+  {
+   "fid": 1635706,
+   "mac": "PSV Eindhoven - Atletico Madrid",
+   "ev": "PSV Eindhoven",
+   "dep": "Atletico Madrid",
+   "logo_ev": "https://media.api-sports.io/football/teams/197.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/530.png",
+   "saat": "2026-12-09T23:00:00+03:00",
+   "hakem": "Halil Umut Meler",
+   "stadyum": "Philips Stadion",
+   "puan": {
+    "ev": {
+     "sira": 31,
+     "puan": 4,
+     "oynanan": 5,
+     "averaj": -5,
+     "form": "LLWLD",
+     "aciklama": null
+    },
+    "dep": {
+     "sira": 20,
+     "puan": 7,
+     "oynanan": 5,
+     "averaj": 1,
+     "form": "WLDWL",
+     "aciklama": "Promotion - Champions League (Play Offs: 1/16-finals)"
+    }
+   },
+   "model": {
+    "beklenen_gol": {
+     "ev": 1.36,
+     "dep": 1.2
+    },
+    "takim_ornek": {
+     "ev": 5,
+     "dep": 5
+    },
+    "ms": {
+     "1": 0.396,
+     "X": 0.286,
+     "2": 0.319
+    },
+    "ilk_yari": {
+     "durum": "once",
+     "mevcut": "0-0",
+     "gol_oldu": false,
+     "p_gol": 0.641,
+     "p_ek_gol": 0.641,
+     "p_ev_atar": 0.427,
+     "p_dep_atar": 0.387,
+     "p_iki_taraf": 0.173,
+     "sonuc": {
+      "1": 0.288,
+      "0": 0.469,
+      "2": 0.243
+     },
+     "ust_15": 0.289,
+     "beklenen": {
+      "ev": 0.56,
+      "dep": 0.49
+     },
+     "ilk_gol": {
+      "ev": 0.341,
+      "dep": 0.3,
+      "yok": 0.359
+     },
+     "skorlar": [
+      [
+       "0-0",
+       0.359
+      ],
+      [
+       "1-0",
+       0.188
+      ],
+      [
+       "0-1",
+       0.164
+      ],
+      [
+       "1-1",
+       0.103
+      ]
+     ],
+     "ilk_gol_dk": 18
+    },
+    "iy_ms_en_olasi": [
+     [
+      "1/1",
+      0.2152
+     ],
+     [
+      "0/0",
+      0.183
+     ],
+     [
+      "2/2",
+      0.1679
+     ]
+    ]
+   },
+   "pazarlar": [
+    {
+     "pazar": "1X2",
+     "baslik": "Maç Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.323,
+       "oran": 4.15
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.26,
+       "oran": 4.22
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.417,
+       "oran": 1.89
+      }
+     ]
+    },
+    {
+     "pazar": "ÇŞ",
+     "baslik": "Çifte Şans",
+     "secenekler": [
+      {
+       "etiket": "1 ve 0",
+       "secim": "1X",
+       "cizgi": null,
+       "model_harman": 0.586,
+       "oran": 2.05
+      },
+      {
+       "etiket": "1 ve 2",
+       "secim": "12",
+       "cizgi": null,
+       "model_harman": 0.74,
+       "oran": 1.27
+      },
+      {
+       "etiket": "0 ve 2",
+       "secim": "X2",
+       "cizgi": null,
+       "model_harman": 0.673,
+       "oran": 1.29
+      }
+     ]
+    },
+    {
+     "pazar": "Handikap",
+     "baslik": "Handikaplı MS (0:1)",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": -1.0,
+       "model_harman": 0.144,
+       "oran": 8.5
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": -1.0,
+       "model_harman": 0.177,
+       "oran": 6.05
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": -1.0,
+       "model_harman": 0.678,
+       "oran": 1.28
+      }
+     ]
+    },
+    {
+     "pazar": "Handikap",
+     "baslik": "Handikaplı MS (1:0)",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": 1.0,
+       "model_harman": 0.595,
+       "oran": 2.01
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": 1.0,
+       "model_harman": 0.2,
+       "oran": 4.05
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": 1.0,
+       "model_harman": 0.205,
+       "oran": 3.2
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.21,
+       "oran": 6.0
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.79,
+       "oran": 1.15
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "2.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 2.5,
+       "model_harman": 0.445,
+       "oran": 2.8
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 2.5,
+       "model_harman": 0.555,
+       "oran": 1.5
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "3.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 3.5,
+       "model_harman": 0.661,
+       "oran": 1.79
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 3.5,
+       "model_harman": 0.339,
+       "oran": 2.2
+      }
+     ]
+    },
+    {
+     "pazar": "KG",
+     "baslik": "Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.592,
+       "oran": 1.44
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.408,
+       "oran": 2.8
+      }
+     ]
+    },
+    {
+     "pazar": "İY 1X2",
+     "baslik": "İlk Yarı Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.267,
+       "oran": 4.32
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.406,
+       "oran": 2.68
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.326,
+       "oran": 2.33
+      }
+     ]
+    },
+    {
+     "pazar": "İY Alt/Üst",
+     "baslik": "İlk Yarı 0.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 0.5,
+       "model_harman": 0.315,
+       "oran": 4.33
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 0.5,
+       "model_harman": 0.685,
+       "oran": 1.26
+      }
+     ]
+    },
+    {
+     "pazar": "İY Alt/Üst",
+     "baslik": "İlk Yarı 1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.622,
+       "oran": 1.78
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.378,
+       "oran": 2.18
+      }
+     ]
+    },
+    {
+     "pazar": "İY KG",
+     "baslik": "İlk Yarı Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.25,
+       "oran": 3.4
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.75,
+       "oran": 1.34
+      }
+     ]
+    },
+    {
+     "pazar": "2Y 1X2",
+     "baslik": "2. Yarı Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.304,
+       "oran": 3.74
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.342,
+       "oran": 2.93
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.354,
+       "oran": 2.15
+      }
+     ]
+    },
+    {
+     "pazar": "2Y Alt/Üst",
+     "baslik": "2. Yarı 0.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 0.5,
+       "model_harman": 0.221,
+       "oran": 6.0
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 0.5,
+       "model_harman": 0.779,
+       "oran": 1.14
+      }
+     ]
+    },
+    {
+     "pazar": "2Y Alt/Üst",
+     "baslik": "2. Yarı 1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.497,
+       "oran": 2.21
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.503,
+       "oran": 1.69
+      }
+     ]
+    },
+    {
+     "pazar": "2Y KG",
+     "baslik": "2. Yarı Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.343,
+       "oran": 2.5
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.657,
+       "oran": 1.53
+      }
+     ]
+    },
+    {
+     "pazar": "Golcü Yarı",
+     "baslik": "En Çok Gol Olacak Yarı",
+     "secenekler": [
+      {
+       "etiket": "1. yarı",
+       "secim": "1Y",
+       "cizgi": null,
+       "model_harman": 0.292,
+       "oran": 3.0
+      },
+      {
+       "etiket": "2. yarı",
+       "secim": "2Y",
+       "cizgi": null,
+       "model_harman": 0.455,
+       "oran": 2.0
+      },
+      {
+       "etiket": "Eşit",
+       "secim": "Eşit",
+       "cizgi": null,
+       "model_harman": 0.254,
+       "oran": 4.15
+      }
+     ]
+    },
+    {
+     "pazar": "İki Yarıda Gol",
+     "baslik": "İki Yarıda da Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.563,
+       "oran": 1.45
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.437,
+       "oran": 2.65
+      }
+     ]
+    },
+    {
+     "pazar": "İY/MS",
+     "baslik": "İY / MS",
+     "secenekler": [
+      {
+       "etiket": "1/1",
+       "secim": "1/1",
+       "cizgi": null,
+       "model_harman": 0.158,
+       "oran": 6.6
+      },
+      {
+       "etiket": "1/0",
+       "secim": "1/X",
+       "cizgi": null,
+       "model_harman": 0.071,
+       "oran": 15.4
+      },
+      {
+       "etiket": "1/2",
+       "secim": "1/2",
+       "cizgi": null,
+       "model_harman": 0.056,
+       "oran": 21.0
+      },
+      {
+       "etiket": "0/1",
+       "secim": "X/1",
+       "cizgi": null,
+       "model_harman": 0.123,
+       "oran": 10.0
+      },
+      {
+       "etiket": "0/0",
+       "secim": "X/X",
+       "cizgi": null,
+       "model_harman": 0.135,
+       "oran": 7.62
+      },
+      {
+       "etiket": "0/2",
+       "secim": "X/2",
+       "cizgi": null,
+       "model_harman": 0.135,
+       "oran": 5.7
+      },
+      {
+       "etiket": "2/1",
+       "secim": "2/1",
+       "cizgi": null,
+       "model_harman": 0.052,
+       "oran": 34.0
+      },
+      {
+       "etiket": "2/0",
+       "secim": "2/X",
+       "cizgi": null,
+       "model_harman": 0.072,
+       "oran": 14.75
+      },
+      {
+       "etiket": "2/2",
+       "secim": "2/2",
+       "cizgi": null,
+       "model_harman": 0.198,
+       "oran": 2.88
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 9.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 9.5,
+       "model_harman": 0.457,
+       "oran": 2.02
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 9.5,
+       "model_harman": 0.543,
+       "oran": 1.85
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 10.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 10.5,
+       "model_harman": 0.548,
+       "oran": 1.73
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 10.5,
+       "model_harman": 0.452,
+       "oran": 2.29
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 11.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 11.5,
+       "model_harman": 0.647,
+       "oran": 1.36
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 11.5,
+       "model_harman": 0.353,
+       "oran": 3.0
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Ev",
+     "baslik": "PSV Eindhoven Korner 5.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 5.5,
+       "model_harman": 0.583,
+       "oran": 1.39
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 5.5,
+       "model_harman": 0.417,
+       "oran": 2.85
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Dep",
+     "baslik": "Atletico Madrid Korner 4.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 4.5,
+       "model_harman": 0.457,
+       "oran": 2.4
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 4.5,
+       "model_harman": 0.543,
+       "oran": 1.71
+      }
+     ]
+    }
+   ],
+   "sakat_cezali": [
+    {
+     "takim": "PSV Eindhoven",
+     "oyuncu": "Mauro Junior",
+     "tur": "Missing Fixture",
+     "neden": "Groin Injury"
+    },
+    {
+     "takim": "PSV Eindhoven",
+     "oyuncu": "S. Mijnans",
+     "tur": "Missing Fixture",
+     "neden": "Calf Injury"
+    },
+    {
+     "takim": "PSV Eindhoven",
+     "oyuncu": "A. Nagalo",
+     "tur": "Missing Fixture",
+     "neden": "Injury"
+    },
+    {
+     "takim": "PSV Eindhoven",
+     "oyuncu": "S. Ouaissa",
+     "tur": "Missing Fixture",
+     "neden": "Muscle Injury"
+    },
+    {
+     "takim": "PSV Eindhoven",
+     "oyuncu": "A. Plea",
+     "tur": "Missing Fixture",
+     "neden": "Surgery"
+    },
+    {
+     "takim": "PSV Eindhoven",
+     "oyuncu": "J. Schouten",
+     "tur": "Missing Fixture",
+     "neden": "Knee Injury - ACL"
+    },
+    {
+     "takim": "Atletico Madrid",
+     "oyuncu": "A. Lookman",
+     "tur": "Missing Fixture",
+     "neden": "Knee Injury"
+    },
+    {
+     "takim": "Atletico Madrid",
+     "oyuncu": "C. Romero",
+     "tur": "Missing Fixture",
+     "neden": "Personal Reasons"
+    },
+    {
+     "takim": "Atletico Madrid",
+     "oyuncu": "A. Sorloth",
+     "tur": "Missing Fixture",
+     "neden": "Calf Injury"
+    }
+   ],
+   "api_tahmini": {
+    "oneri": "Double chance : draw or Atletico Madrid",
+    "yuzde": {
+     "home": "0%",
+     "draw": "50%",
+     "away": "50%"
+    },
+    "karsilastirma": {
+     "form": {
+      "home": "36%",
+      "away": "64%"
+     },
+     "att": {
+      "home": "40%",
+      "away": "60%"
+     },
+     "def": {
+      "home": "36%",
+      "away": "64%"
+     },
+     "poisson_distribution": {
+      "home": "41%",
+      "away": "59%"
+     },
+     "h2h": {
+      "home": "15%",
+      "away": "85%"
+     },
+     "goals": {
+      "home": "25%",
+      "away": "75%"
+     },
+     "total": {
+      "home": "32.2%",
+      "away": "67.8%"
+     }
+    },
+    "h2h": [
+     {
+      "tarih": "2025-12-09",
+      "ev": "PSV Eindhoven",
+      "dep": "Atletico Madrid",
+      "skor": "2-3",
+      "iy": "1-1"
+     },
+     {
+      "tarih": "2016-11-23",
+      "ev": "Atletico Madrid",
+      "dep": "PSV Eindhoven",
+      "skor": "2-0",
+      "iy": "0-0"
+     },
+     {
+      "tarih": "2016-09-13",
+      "ev": "PSV Eindhoven",
+      "dep": "Atletico Madrid",
+      "skor": "0-1",
+      "iy": "0-1"
+     },
+     {
+      "tarih": "2016-03-15",
+      "ev": "Atletico Madrid",
+      "dep": "PSV Eindhoven",
+      "skor": "0-0",
+      "iy": "0-0"
+     },
+     {
+      "tarih": "2016-02-24",
+      "ev": "PSV Eindhoven",
+      "dep": "Atletico Madrid",
+      "skor": "0-0",
+      "iy": "0-0"
+     }
+    ]
+   },
+   "ilk11": {},
+   "son_maclar": {
+    "ev": [
+     {
+      "tarih": "2026-12-05",
+      "lig": "Eredivisie",
+      "rakip": "AZ Alkmaar",
+      "yer": "dış",
+      "skor": "1-2",
+      "iy": "0-1",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-28",
+      "lig": "Eredivisie",
+      "rakip": "GO Ahead Eagles",
+      "yer": "iç",
+      "skor": "4-0",
+      "iy": "2-0",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-24",
+      "lig": "UEFA Champions League",
+      "rakip": "Real Madrid",
+      "yer": "dış",
+      "skor": "5-1",
+      "iy": "0-1",
+      "sonuc": "M"
+     },
+     {
+      "tarih": "2026-11-21",
+      "lig": "Eredivisie",
+      "rakip": "NEC Nijmegen",
+      "yer": "dış",
+      "skor": "1-4",
+      "iy": "0-3",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-08",
+      "lig": "Eredivisie",
+      "rakip": "Cambuur",
+      "yer": "dış",
+      "skor": "2-5",
+      "iy": "1-3",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-04",
+      "lig": "UEFA Champions League",
+      "rakip": "Club Brugge KV",
+      "yer": "iç",
+      "skor": "1-2",
+      "iy": "0-1",
+      "sonuc": "M"
+     }
+    ],
+    "dep": [
+     {
+      "tarih": "2026-12-06",
+      "lig": "La Liga",
+      "rakip": "Real Betis",
+      "yer": "iç",
+      "skor": "5-6",
+      "iy": "2-1",
+      "sonuc": "M"
+     },
+     {
+      "tarih": "2026-12-02",
+      "lig": "La Liga",
+      "rakip": "Barcelona",
+      "yer": "dış",
+      "skor": "2-1",
+      "iy": "1-0",
+      "sonuc": "M"
+     },
+     {
+      "tarih": "2026-11-28",
+      "lig": "La Liga",
+      "rakip": "Elche",
+      "yer": "dış",
+      "skor": "2-3",
+      "iy": "1-3",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-25",
+      "lig": "UEFA Champions League",
+      "rakip": "Viking",
+      "yer": "iç",
+      "skor": "2-0",
+      "iy": "2-0",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-22",
+      "lig": "La Liga",
+      "rakip": "Getafe",
+      "yer": "dış",
+      "skor": "0-3",
+      "iy": "0-2",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-08",
+      "lig": "La Liga",
+      "rakip": "Barcelona",
+      "yer": "iç",
+      "skor": "1-2",
+      "iy": "1-1",
+      "sonuc": "M"
+     }
+    ]
+   }
+  },
+  {
+   "fid": 1635740,
+   "mac": "VfB Stuttgart - Lille",
+   "ev": "VfB Stuttgart",
+   "dep": "Lille",
+   "logo_ev": "https://media.api-sports.io/football/teams/172.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/79.png",
+   "saat": "2026-12-09T23:00:00+03:00",
+   "hakem": "Donatas Rumsas",
+   "stadyum": "MHP Arena",
+   "puan": {
+    "ev": {
+     "sira": 19,
+     "puan": 7,
+     "oynanan": 5,
+     "averaj": 1,
+     "form": "LLDWW",
+     "aciklama": "Promotion - Champions League (Play Offs: 1/16-finals)"
+    },
+    "dep": {
+     "sira": 30,
+     "puan": 4,
+     "oynanan": 5,
+     "averaj": -5,
+     "form": "WDLLL",
+     "aciklama": null
+    }
+   },
+   "model": {
+    "beklenen_gol": {
+     "ev": 1.59,
+     "dep": 0.85
+    },
+    "takim_ornek": {
+     "ev": 5,
+     "dep": 5
+    },
+    "ms": {
+     "1": 0.537,
+     "X": 0.271,
+     "2": 0.193
+    },
+    "ilk_yari": {
+     "durum": "once",
+     "mevcut": "0-0",
+     "gol_oldu": false,
+     "p_gol": 0.625,
+     "p_ek_gol": 0.625,
+     "p_ev_atar": 0.478,
+     "p_dep_atar": 0.295,
+     "p_iki_taraf": 0.148,
+     "sonuc": {
+      "1": 0.365,
+      "0": 0.47,
+      "2": 0.165
+     },
+     "ust_15": 0.271,
+     "beklenen": {
+      "ev": 0.65,
+      "dep": 0.35
+     },
+     "ilk_gol": {
+      "ev": 0.406,
+      "dep": 0.219,
+      "yok": 0.375
+     },
+     "skorlar": [
+      [
+       "0-0",
+       0.375
+      ],
+      [
+       "1-0",
+       0.232
+      ],
+      [
+       "0-1",
+       0.122
+      ],
+      [
+       "1-1",
+       0.09
+      ]
+     ],
+     "ilk_gol_dk": 18
+    },
+    "iy_ms_en_olasi": [
+     [
+      "1/1",
+      0.3067
+     ],
+     [
+      "0/1",
+      0.2063
+     ],
+     [
+      "0/0",
+      0.1817
+     ]
+    ]
+   },
+   "pazarlar": [
+    {
+     "pazar": "1X2",
+     "baslik": "Maç Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.513,
+       "oran": 2.1
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.258,
+       "oran": 3.94
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.229,
+       "oran": 3.51
+      }
+     ]
+    },
+    {
+     "pazar": "ÇŞ",
+     "baslik": "Çifte Şans",
+     "secenekler": [
+      {
+       "etiket": "1 ve 0",
+       "secim": "1X",
+       "cizgi": null,
+       "model_harman": 0.77,
+       "oran": 1.35
+      },
+      {
+       "etiket": "1 ve 2",
+       "secim": "12",
+       "cizgi": null,
+       "model_harman": 0.739,
+       "oran": 1.3
+      },
+      {
+       "etiket": "0 ve 2",
+       "secim": "X2",
+       "cizgi": null,
+       "model_harman": 0.491,
+       "oran": 1.83
+      }
+     ]
+    },
+    {
+     "pazar": "Handikap",
+     "baslik": "Handikaplı MS (0:1)",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": -1.0,
+       "model_harman": 0.276,
+       "oran": 3.6
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": -1.0,
+       "model_harman": 0.229,
+       "oran": 4.33
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": -1.0,
+       "model_harman": 0.495,
+       "oran": 1.83
+      }
+     ]
+    },
+    {
+     "pazar": "Handikap",
+     "baslik": "Handikaplı MS (1:0)",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": 1.0,
+       "model_harman": 0.778,
+       "oran": 1.33
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": 1.0,
+       "model_harman": 0.14,
+       "oran": 5.5
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": 1.0,
+       "model_harman": 0.082,
+       "oran": 7.5
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.224,
+       "oran": 6.0
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.776,
+       "oran": 1.17
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "2.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 2.5,
+       "model_harman": 0.469,
+       "oran": 2.64
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 2.5,
+       "model_harman": 0.531,
+       "oran": 1.52
+      }
+     ]
+    },
+    {
+     "pazar": "Alt/Üst",
+     "baslik": "3.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 3.5,
+       "model_harman": 0.683,
+       "oran": 1.73
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 3.5,
+       "model_harman": 0.317,
+       "oran": 2.28
+      }
+     ]
+    },
+    {
+     "pazar": "KG",
+     "baslik": "Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.554,
+       "oran": 1.45
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.446,
+       "oran": 2.75
+      }
+     ]
+    },
+    {
+     "pazar": "İY 1X2",
+     "baslik": "İlk Yarı Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.367,
+       "oran": 2.55
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.41,
+       "oran": 2.62
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.223,
+       "oran": 3.84
+      }
+     ]
+    },
+    {
+     "pazar": "İY Alt/Üst",
+     "baslik": "İlk Yarı 0.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 0.5,
+       "model_harman": 0.328,
+       "oran": 4.1
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 0.5,
+       "model_harman": 0.672,
+       "oran": 1.29
+      }
+     ]
+    },
+    {
+     "pazar": "İY Alt/Üst",
+     "baslik": "İlk Yarı 1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.637,
+       "oran": 1.73
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.363,
+       "oran": 2.25
+      }
+     ]
+    },
+    {
+     "pazar": "İY KG",
+     "baslik": "İlk Yarı Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.238,
+       "oran": 3.4
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.762,
+       "oran": 1.33
+      }
+     ]
+    },
+    {
+     "pazar": "2Y 1X2",
+     "baslik": "2. Yarı Sonucu",
+     "secenekler": [
+      {
+       "etiket": "1",
+       "secim": "1",
+       "cizgi": null,
+       "model_harman": 0.413,
+       "oran": 2.3
+      },
+      {
+       "etiket": "0",
+       "secim": "X",
+       "cizgi": null,
+       "model_harman": 0.343,
+       "oran": 2.84
+      },
+      {
+       "etiket": "2",
+       "secim": "2",
+       "cizgi": null,
+       "model_harman": 0.244,
+       "oran": 3.38
+      }
+     ]
+    },
+    {
+     "pazar": "2Y Alt/Üst",
+     "baslik": "2. Yarı 0.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 0.5,
+       "model_harman": 0.234,
+       "oran": 5.5
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 0.5,
+       "model_harman": 0.766,
+       "oran": 1.15
+      }
+     ]
+    },
+    {
+     "pazar": "2Y Alt/Üst",
+     "baslik": "2. Yarı 1.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 1.5,
+       "model_harman": 0.515,
+       "oran": 2.12
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 1.5,
+       "model_harman": 0.485,
+       "oran": 1.73
+      }
+     ]
+    },
+    {
+     "pazar": "2Y KG",
+     "baslik": "2. Yarı Karşılıklı Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.326,
+       "oran": 2.5
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.674,
+       "oran": 1.55
+      }
+     ]
+    },
+    {
+     "pazar": "Golcü Yarı",
+     "baslik": "En Çok Gol Olacak Yarı",
+     "secenekler": [
+      {
+       "etiket": "1. yarı",
+       "secim": "1Y",
+       "cizgi": null,
+       "model_harman": 0.289,
+       "oran": 3.05
+      },
+      {
+       "etiket": "2. yarı",
+       "secim": "2Y",
+       "cizgi": null,
+       "model_harman": 0.451,
+       "oran": 2.0
+      },
+      {
+       "etiket": "Eşit",
+       "secim": "Eşit",
+       "cizgi": null,
+       "model_harman": 0.259,
+       "oran": 4.05
+      }
+     ]
+    },
+    {
+     "pazar": "İki Yarıda Gol",
+     "baslik": "İki Yarıda da Gol",
+     "secenekler": [
+      {
+       "etiket": "Var",
+       "secim": "Var",
+       "cizgi": null,
+       "model_harman": 0.543,
+       "oran": 1.5
+      },
+      {
+       "etiket": "Yok",
+       "secim": "Yok",
+       "cizgi": null,
+       "model_harman": 0.457,
+       "oran": 2.5
+      }
+     ]
+    },
+    {
+     "pazar": "İY/MS",
+     "baslik": "İY / MS",
+     "secenekler": [
+      {
+       "etiket": "1/1",
+       "secim": "1/1",
+       "cizgi": null,
+       "model_harman": 0.237,
+       "oran": 3.25
+      },
+      {
+       "etiket": "1/0",
+       "secim": "1/X",
+       "cizgi": null,
+       "model_harman": 0.071,
+       "oran": 14.0
+      },
+      {
+       "etiket": "1/2",
+       "secim": "1/2",
+       "cizgi": null,
+       "model_harman": 0.049,
+       "oran": 29.0
+      },
+      {
+       "etiket": "0/1",
+       "secim": "X/1",
+       "cizgi": null,
+       "model_harman": 0.158,
+       "oran": 6.18
+      },
+      {
+       "etiket": "0/0",
+       "secim": "X/X",
+       "cizgi": null,
+       "model_harman": 0.136,
+       "oran": 7.33
+      },
+      {
+       "etiket": "0/2",
+       "secim": "X/2",
+       "cizgi": null,
+       "model_harman": 0.102,
+       "oran": 8.5
+      },
+      {
+       "etiket": "2/1",
+       "secim": "2/1",
+       "cizgi": null,
+       "model_harman": 0.057,
+       "oran": 22.12
+      },
+      {
+       "etiket": "2/0",
+       "secim": "2/X",
+       "cizgi": null,
+       "model_harman": 0.068,
+       "oran": 15.88
+      },
+      {
+       "etiket": "2/2",
+       "secim": "2/2",
+       "cizgi": null,
+       "model_harman": 0.123,
+       "oran": 5.6
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 9.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 9.5,
+       "model_harman": 0.466,
+       "oran": 1.93
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 9.5,
+       "model_harman": 0.534,
+       "oran": 1.91
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 10.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 10.5,
+       "model_harman": 0.566,
+       "oran": 1.55
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 10.5,
+       "model_harman": 0.434,
+       "oran": 2.42
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Toplam",
+     "baslik": "Toplam Korner 11.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 11.5,
+       "model_harman": 0.658,
+       "oran": 1.32
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 11.5,
+       "model_harman": 0.342,
+       "oran": 3.3
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Ev",
+     "baslik": "VfB Stuttgart Korner 5.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 5.5,
+       "model_harman": 0.505,
+       "oran": 1.91
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 5.5,
+       "model_harman": 0.495,
+       "oran": 1.9
+      }
+     ]
+    },
+    {
+     "pazar": "Korner Dep",
+     "baslik": "Lille Korner 4.5 Alt/Üst",
+     "secenekler": [
+      {
+       "etiket": "Alt",
+       "secim": "Alt",
+       "cizgi": 4.5,
+       "model_harman": 0.548,
+       "oran": 1.53
+      },
+      {
+       "etiket": "Üst",
+       "secim": "Üst",
+       "cizgi": 4.5,
+       "model_harman": 0.452,
+       "oran": 2.5
+      }
+     ]
+    }
+   ],
+   "sakat_cezali": [
+    {
+     "takim": "VfB Stuttgart",
+     "oyuncu": "J. Chabot",
+     "tur": "Missing Fixture",
+     "neden": "Thigh Injury"
+    },
+    {
+     "takim": "VfB Stuttgart",
+     "oyuncu": "J. Diehl",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "VfB Stuttgart",
+     "oyuncu": "S. Drljaca",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "VfB Stuttgart",
+     "oyuncu": "F. Jeltsch",
+     "tur": "Missing Fixture",
+     "neden": "Muscle Injury"
+    },
+    {
+     "takim": "VfB Stuttgart",
+     "oyuncu": "M. Mittelstadt",
+     "tur": "Missing Fixture",
+     "neden": "Muscle Injury"
+    },
+    {
+     "takim": "VfB Stuttgart",
+     "oyuncu": "Y. Spalt",
+     "tur": "Missing Fixture",
+     "neden": "Hip Injury"
+    },
+    {
+     "takim": "VfB Stuttgart",
+     "oyuncu": "L. Stergiou",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "VfB Stuttgart",
+     "oyuncu": "D. Zagadou",
+     "tur": "Missing Fixture",
+     "neden": "Off the Roster"
+    },
+    {
+     "takim": "VfB Stuttgart",
+     "oyuncu": "R. Hendriks",
+     "tur": "Questionable",
+     "neden": "Foot Injury"
+    },
+    {
+     "takim": "Lille",
+     "oyuncu": "H. Igamane",
+     "tur": "Missing Fixture",
+     "neden": "Knee Injury - ACL"
+    },
+    {
+     "takim": "Lille",
+     "oyuncu": "T. Nianzou",
+     "tur": "Missing Fixture",
+     "neden": "Leg Injury"
+    },
+    {
+     "takim": "Lille",
+     "oyuncu": "T. Santos",
+     "tur": "Missing Fixture",
+     "neden": "Knee Injury - ACL"
+    }
+   ],
+   "api_tahmini": {
+    "oneri": "Double chance : VfB Stuttgart or draw",
+    "yuzde": {
+     "home": "45%",
+     "draw": "45%",
+     "away": "10%"
+    },
+    "karsilastirma": {
+     "form": {
+      "home": "64%",
+      "away": "36%"
+     },
+     "att": {
+      "home": "54%",
+      "away": "46%"
+     },
+     "def": {
+      "home": "65%",
+      "away": "35%"
+     },
+     "poisson_distribution": {
+      "home": "100%",
+      "away": "0%"
+     },
+     "h2h": {
+      "home": "0%",
+      "away": "0%"
+     },
+     "goals": {
+      "home": "0%",
+      "away": "0%"
+     },
+     "total": {
+      "home": "61.0%",
+      "away": "39.0%"
+     }
+    },
+    "h2h": []
+   },
+   "ilk11": {},
+   "son_maclar": {
+    "ev": [
+     {
+      "tarih": "2026-12-06",
+      "lig": "Bundesliga",
+      "rakip": "SV Elversberg",
+      "yer": "dış",
+      "skor": "5-2",
+      "iy": "3-0",
+      "sonuc": "M"
+     },
+     {
+      "tarih": "2026-12-01",
+      "lig": "DFB Pokal",
+      "rakip": "Dynamo Dresden",
+      "yer": "iç",
+      "skor": "2-1",
+      "iy": "1-1",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-28",
+      "lig": "Bundesliga",
+      "rakip": "Eintracht Frankfurt",
+      "yer": "iç",
+      "skor": "2-2",
+      "iy": "1-1",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-25",
+      "lig": "UEFA Champions League",
+      "rakip": "Inter",
+      "yer": "dış",
+      "skor": "2-0",
+      "iy": "0-0",
+      "sonuc": "M"
+     },
+     {
+      "tarih": "2026-11-21",
+      "lig": "Bundesliga",
+      "rakip": "FC Schalke 04",
+      "yer": "dış",
+      "skor": "0-0",
+      "iy": "0-0",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-07",
+      "lig": "Bundesliga",
+      "rakip": "Werder Bremen",
+      "yer": "iç",
+      "skor": "1-0",
+      "iy": "1-0",
+      "sonuc": "G"
+     }
+    ],
+    "dep": [
+     {
+      "tarih": "2026-12-05",
+      "lig": "Ligue 1",
+      "rakip": "Auxerre",
+      "yer": "iç",
+      "skor": "1-1",
+      "iy": "0-1",
+      "sonuc": "B"
+     },
+     {
+      "tarih": "2026-11-28",
+      "lig": "Ligue 1",
+      "rakip": "Le Mans",
+      "yer": "dış",
+      "skor": "2-1",
+      "iy": "1-0",
+      "sonuc": "M"
+     },
+     {
+      "tarih": "2026-11-25",
+      "lig": "UEFA Champions League",
+      "rakip": "Bayern München",
+      "yer": "iç",
+      "skor": "2-1",
+      "iy": "0-1",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-21",
+      "lig": "Ligue 1",
+      "rakip": "Lyon",
+      "yer": "iç",
+      "skor": "0-1",
+      "iy": "0-1",
+      "sonuc": "M"
+     },
+     {
+      "tarih": "2026-11-08",
+      "lig": "Ligue 1",
+      "rakip": "Rennes",
+      "yer": "dış",
+      "skor": "1-2",
+      "iy": "1-1",
+      "sonuc": "G"
+     },
+     {
+      "tarih": "2026-11-03",
+      "lig": "UEFA Champions League",
+      "rakip": "Bodo/Glimt",
+      "yer": "dış",
+      "skor": "0-0",
+      "iy": "0-0",
+      "sonuc": "B"
+     }
+    ]
+   }
+  }
+ ]
+}

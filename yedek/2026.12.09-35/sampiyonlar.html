@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🏆 Şampiyonlar Ligi · İY/2Y Tahmin Masası</title>
+<link rel="icon" href="/icon-192.png">
+<style>
+  :root{--bg:#eef3fa;--kart:#fff;--cizgi:#d6e0ee;--txt:#0d1b33;--mut:#5a6b85;--lac:#0b3a82;--lac2:#0f4fa8;--acik:#e6effb;
+        --iyi:#0a7a35;--iyibg:#e1f4e8;--kot:#b42318;--kotbg:#fde4e2;--uyr:#8a5a00;--uyrbg:#fff3cf}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.5 "Segoe UI Variable","Segoe UI",Inter,system-ui,sans-serif}
+  .sayfa{max-width:1180px;margin:0 auto;padding:18px 14px 70px}
+  .ust{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:linear-gradient(90deg,#061f4a,#0b3a82 55%,#0f4fa8);color:#fff;
+       border-radius:14px;padding:14px 18px;box-shadow:0 4px 14px #0b3a8230}
+  .ust h1{margin:0;font-size:22px} .ust .alt{color:#c7d6ee;font-size:13px} .ust .sp{flex:1}
+  .ust button,.ust a button{background:#ffffff1f;border:1px solid #ffffff40;color:#fff;border-radius:9px;padding:7px 12px;font:inherit;cursor:pointer}
+  .kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;padding:16px 18px;margin-top:14px;box-shadow:0 1px 2px #0b3a8212}
+  .kart h2{margin:0 0 6px;font-size:16px;color:var(--lac)}
+  .bilgi{background:var(--uyrbg);color:#5c4300;border-radius:12px;padding:10px 14px;font-size:13px;margin-top:14px}
+  .bant{background:var(--acik);color:#123c6b;border-radius:12px;padding:10px 14px;font-size:13px;margin-top:14px}
+  .mut{color:var(--mut)} .kucuk{font-size:12px}
+  .ikili{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .vitrin{border-radius:14px;padding:16px 18px;margin-top:14px;color:#fff;position:relative;overflow:hidden}
+  .vitrin.saglam{background:linear-gradient(135deg,#065f46,#0a7a35)} .vitrin.surpriz{background:linear-gradient(135deg,#7c2d12,#c2410c)}
+  .vitrin .et{font-size:12px;text-transform:uppercase;letter-spacing:.08em;opacity:.85}
+  .vitrin .sec{font-size:22px;font-weight:800;margin:4px 0} .vitrin .mac{font-weight:600}
+  .vitrin ul{margin:8px 0 0 18px;padding:0;font-size:13px} .vitrin .rakam{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:6px}
+  .vitrin .rakam b{font-size:16px}
+  .mkart{background:#fff;border:1px solid var(--cizgi);border-radius:14px;margin-top:14px;overflow:hidden}
+  .mbas{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:linear-gradient(90deg,#0b3a82,#0f4fa8);color:#fff;padding:10px 14px}
+  .mbas img{width:24px;height:24px;object-fit:contain;background:#fff;border-radius:5px;padding:1px}
+  .mbas b{font-size:15px} .mbas .sp{flex:1} .mbas .saat{color:#c7d6ee;font-size:12.5px}
+  .karar{font-size:12px;font-weight:800;border-radius:20px;padding:3px 10px}
+  .karar.oyna{background:#22c55e;color:#04210f} .karar.izle{background:#fde68a;color:#5c4300} .karar.oynama{background:#fecaca;color:#7f1d1d}
+  .mic{padding:12px 14px}
+  .bilg{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:10px}
+  .bk{background:#f2f6fc;border:1px solid #dbe4f0;border-radius:10px;padding:8px 10px;font-size:12.5px}
+  .bk .e{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
+  .bk b{font-size:15px;color:var(--lac)}
+  .secim{border:1px solid #dbe4f0;border-left:5px solid var(--lac2);border-radius:10px;padding:10px 12px;margin-top:10px}
+  .secim.yuksek{border-left-color:#16a34a} .secim.orta{border-left-color:#d4a017} .secim.dusuk{border-left-color:#e5484d}
+  .secim .ust2{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .secim .ad{font-weight:800;font-size:15px} .secim .sp{flex:1}
+  .ch{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;border-radius:20px;padding:2px 9px;white-space:nowrap}
+  .ch.k{background:var(--iyibg);color:var(--iyi)} .ch.x{background:var(--kotbg);color:var(--kot)} .ch.b{background:var(--uyrbg);color:var(--uyr)} .ch.i{background:var(--acik);color:var(--lac)}
+  .secim ul{margin:6px 0 0 18px;padding:0;font-size:13px} .secim li{margin:2px 0}
+  .kaynak{font-size:11.5px;color:var(--mut)} .kaynak a{color:var(--lac2)}
+  .denetim{margin-top:6px;font-size:12.5px;background:#f6f8fb;border-radius:8px;padding:6px 9px}
+  .sakat{font-size:12.5px} .sakat span{display:inline-block;background:#fdeeee;color:#7f1d1d;border-radius:6px;padding:1px 7px;margin:2px 3px 2px 0}
+  .sakat span.d{background:#e1f4e8;color:#0a5c2b}
+  table{width:100%;border-collapse:collapse;font-size:12.5px} th{color:var(--mut);font-weight:600;text-align:left;padding:5px;border-bottom:1px solid var(--cizgi)}
+  td{padding:5px;border-bottom:1px solid #eef2f7} td.s,th.s{text-align:right}
+  details summary{cursor:pointer;color:var(--lac2);font-size:12.5px;font-weight:600;margin-top:8px}
+  .bos{color:var(--mut);text-align:center;padding:24px}
+  @media(max-width:800px){.ikili{grid-template-columns:1fr}.bilg{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="sayfa">
+  <div class="ust">
+    <div style="font-size:30px">🏆</div>
+    <div><h1>Şampiyonlar Ligi · İY / 2Y Tahmin Masası</h1><div class="alt" id="alt">Ajan ekibi: haber/kadro araştırması · nicel analiz · bağımsız denetim</div></div>
+    <div class="sp"></div>
+    <button onclick="yukle(true)">↻ Verileri tazele</button>
+    <a href="/" style="text-decoration:none"><button>← Canlı analiz</button></a>
+  </div>
+  <div class="bilgi"><b>Nasıl okunmalı?</b> Her tahminin yanında <b>piyasa olasılığı</b> (bahis oranından, marjı çıkarılmış) ve <b>bizim olasılığımız</b> var.
+    Bizim olasılığımız piyasadan yalnızca <b>somut ve kaynaklı bir gerekçe</b> (eksik kilit oyuncu, rotasyon, motivasyon farkı, açıklanan kadro) olduğunda ayrılır; gerekçesi olmayan tahmin yayınlanmaz.
+    Geriye dönük sınamamızda modelimiz yarı pazarlarında piyasadan daha isabetli çıkmadı; bu yüzden avantaj iddiası yalnız bu bilgilere dayanır. Hiçbir tahmin garanti değildir.</div>
+  <div id="icerik"><div class="kart bos">Yükleniyor…</div></div>
+</div>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const yz = p => p == null ? "–" : "%" + Math.round(p * 100);
+const saat = iso => iso ? new Date(iso).toLocaleTimeString("tr-TR", {hour: "2-digit", minute: "2-digit"}) : "";
+const link = u => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc((u.match(/\/\/([^/]+)/) || [])[1] || "kaynak")}</a>` : "";
+
+async function yukle(hazirla){
+  const r = await (await fetch("/api/sl" + (hazirla ? "?hazirla=1" : ""))).json();
+  ciz(r);
+  if (r.hazirlaniyor){ clearTimeout(yukle.t); yukle.t = setTimeout(() => yukle(), 8000); }
+}
+
+function vitrin(t, sinif, baslik){
+  if (!t) return `<div class="vitrin ${sinif}"><div class="et">${baslik}</div><div class="sec">Bu akşam yok</div><div class="kucuk">Denetimden geçen yeterince sağlam bir seçim bulunamadı.</div></div>`;
+  return `<div class="vitrin ${sinif}"><div class="et">${baslik}</div>
+    <div class="mac">${esc(t.mac)} · ${saat(t.saat)}</div><div class="sec">${esc(t.baslik)} @ ${t.oran ? (+t.oran).toFixed(2) : "–"}</div>
+    <div class="rakam"><span>Piyasa <b>${yz(t.p_piyasa)}</b></span><span>Bizim <b>${yz(t.p_bizim)}</b></span><span>Beklenen getiri <b>${t.deger != null ? (t.deger >= 0 ? "+" : "") + Math.round(t.deger * 100) + "%" : "–"}</b></span><span>Önerilen tutar <b>${esc(t.tutar || "kasanın %1'i")}</b></span></div>
+    <ul>${(t.gerekce || []).map(g => `<li>${esc(g)}</li>`).join("")}</ul></div>`;
+}
+
+function ciz(r){
+  const d = r.dosya, t = r.tahmin;
+  if (!d){ $("#icerik").innerHTML = `<div class="kart bos">${r.hazirlaniyor ? "⏳ Maç dosyaları hazırlanıyor (oranlar, sakatlar, puan durumu, son maçlar)…" : "Bugün için veri yok. ↻ ile hazırlatın."}</div>`; return; }
+  $("#alt").textContent = `${d.tarih} · ${d.maclar.length} maç · veriler ${new Date(d.zaman * 1000).toLocaleTimeString("tr-TR", {hour: "2-digit", minute: "2-digit"})}` +
+    (t ? ` · ajan raporu ${new Date(t.zaman * 1000).toLocaleTimeString("tr-TR", {hour: "2-digit", minute: "2-digit"})}` : " · ajan raporu hazırlanıyor");
+  const T = {}; ((t || {}).maclar || []).forEach(m => T[m.fid] = m);
+  let h = "";
+  if (t){
+    h += `<div class="ikili">${vitrin(t.en_saglam, "saglam", "🥇 En sağlam tahmin")}${vitrin(t.surpriz, "surpriz", "💥 Sürpriz tahmini · yüksek risk")}</div>`;
+    if (t.yontem) h += `<div class="bant"><b>Yöntem:</b> ${esc(t.yontem)}</div>`;
+  } else h += `<div class="bant">⏳ Ajan ekibi haberleri ve verileri değerlendiriyor; tahminler denetimden geçince burada görünecek.</div>`;
+  for (const m of d.maclar){
+    const a = T[m.fid];
+    const pe = (m.puan || {}).ev || {}, pd = (m.puan || {}).dep || {};
+    const iy = (m.model || {}).ilk_yari || {};
+    const sakat = m.sakat_cezali || [];
+    h += `<div class="mkart"><div class="mbas">${m.logo_ev ? `<img src="${esc(m.logo_ev)}">` : ""}<b>${esc(m.mac)}</b>${m.logo_dep ? `<img src="${esc(m.logo_dep)}">` : ""}
+        <span class="saat">${saat(m.saat)}${m.hakem ? " · " + esc(m.hakem) : ""}</span><span class="sp"></span>
+        ${a ? `<span class="karar ${a.karar}">${a.karar === "oyna" ? "✅ OYNANABİLİR" : a.karar === "izle" ? "👀 İZLE" : "⛔ OYNAMA"}</span>` : ""}</div>
+      <div class="mic">
+        <div class="bilg">
+          <div class="bk"><div class="e">Puan durumu</div><b>${pe.sira ?? "–"}.</b> ${pe.puan ?? "–"} p · <b>${pd.sira ?? "–"}.</b> ${pd.puan ?? "–"} p</div>
+          <div class="bk"><div class="e">İY gol (piyasa+model)</div><b>${yz(iy.p_gol)}</b> · İY en olası ${(m.model.iy_ms_en_olasi || [])[0] ? esc(m.model.iy_ms_en_olasi[0][0]) : "–"}</div>
+          <div class="bk"><div class="e">API tahmini</div>${esc(((m.api_tahmini || {}).oneri) || "–")}</div>
+          <div class="bk"><div class="e">İlk 11</div>${Object.keys(m.ilk11 || {}).length ? "✅ açıklandı" : "henüz yok"}</div>
+        </div>
+        ${sakat.length ? `<div class="sakat"><b>Eksikler:</b> ${sakat.slice(0, 14).map(s => `<span title="${esc(s.neden || "")}">${esc(s.takim.split(" ")[0])}: ${esc(s.oyuncu)}${s.tur === "Questionable" ? " (şüpheli)" : ""}</span>`).join("")}</div>` : `<div class="sakat mut">Veri kaynağında eksik oyuncu kaydı yok.</div>`}
+        ${a ? `
+          ${a.ozet ? `<div style="margin-top:8px">${esc(a.ozet)}</div>` : ""}
+          ${(a.secimler || []).map(s => `<div class="secim ${s.guven}">
+            <div class="ust2"><span class="ad">${esc(s.baslik)}</span><span class="ch i">oran ${s.oran ? (+s.oran).toFixed(2) : "–"}</span>
+              <span class="ch i">piyasa ${yz(s.p_piyasa)}</span><span class="ch ${s.deger > 0 ? "k" : "b"}">bizim ${yz(s.p_bizim)}</span>
+              <span class="sp"></span><span class="ch ${s.guven === "yuksek" ? "k" : s.guven === "orta" ? "b" : "x"}">güven: ${s.guven === "yuksek" ? "yüksek" : s.guven === "orta" ? "orta" : "düşük"}</span></div>
+            <ul>${(s.gerekce || []).map(g => `<li>${esc(g)}</li>`).join("")}</ul>
+            ${(s.kaynaklar || []).length ? `<div class="kaynak">Kaynaklar: ${s.kaynaklar.map(link).join(" · ")}</div>` : ""}
+            ${s.denetim ? `<div class="denetim">🔎 <b>Denetçi:</b> ${esc(s.denetim)}</div>` : ""}</div>`).join("")}
+          ${(a.reddedilen || []).length ? `<details><summary>Denetçinin reddettiği ${a.reddedilen.length} seçim</summary><ul class="kucuk">${a.reddedilen.map(x => `<li><b>${esc(x.baslik)}</b>: ${esc(x.neden)}</li>`).join("")}</ul></details>` : ""}`
+          : ""}
+        <details><summary>Yarı pazarları ve oranlar</summary><table><thead><tr><th>Pazar</th><th>Seçenekler (piyasa oranı · model+piyasa olasılığı)</th></tr></thead><tbody>
+          ${(m.pazarlar || []).filter(p => /İY|2Y|Golcü|İki Yarıda/.test(p.pazar)).map(p => `<tr><td>${esc(p.baslik)}</td><td>${p.secenekler.map(o => `${esc(o.etiket)}: <b>${o.oran ? (+o.oran).toFixed(2) : "–"}</b> · ${yz(o.model_harman)}`).join(" &nbsp;|&nbsp; ")}</td></tr>`).join("")}</tbody></table></details>
+        <details><summary>Son maçlar</summary><div class="ikili">${["ev", "dep"].map(k => `<table><thead><tr><th>${esc(m[k])}</th><th>Skor</th><th>İY</th><th></th></tr></thead><tbody>
+          ${((m.son_maclar || {})[k] || []).map(x => `<tr><td>${esc(x.tarih.slice(5))} ${esc(x.yer)} ${esc(x.rakip)}</td><td>${esc(x.skor)}</td><td>${esc(x.iy)}</td><td>${esc(x.sonuc)}</td></tr>`).join("")}</tbody></table>`).join("")}</div></details>
+      </div></div>`;
+  }
+  $("#icerik").innerHTML = h;
+}
+yukle();
+setInterval(() => { if (!document.hidden) yukle(); }, 120000);
+</script>
+</body>
+</html>

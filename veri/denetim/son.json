@@ -1,0 +1,32 @@
+{
+ "tarih": "2026-12-13",
+ "zaman": "2026-12-13T10:07:43",
+ "neden": "elle",
+ "surum": "2026.12.12-49",
+ "sure_sn": 19,
+ "hata": 0,
+ "uyari": 0,
+ "adimlar": [
+  {
+   "ad": "Kod ve testler",
+   "sonuc": "42 dosya derlendi · 82 test geçti · canlı analiz tamam: 10 sinyal, 7 oran grubu · maç önü analiz tamam: 24 oran grubu, yarı pazarları oranlı · maç öncesi yorum tamam: 4 bölüm, karar=pas · sürüm 2026.12.12-49 · HTML dosyaları dengeli · testler gerçek karne ve deftere yazmadı",
+   "sorun": 0
+  },
+  {
+   "ad": "Bugünün maçları",
+   "sonuc": "12 maç gerçek veriyle analiz edildi",
+   "sorun": 0
+  },
+  {
+   "ad": "Günün en sağlam seçimleri",
+   "sonuc": "10 seçim",
+   "sorun": 0
+  },
+  {
+   "ad": "Tahmin defteri",
+   "sonuc": "315 kayıt",
+   "sorun": 0
+  }
+ ],
+ "bulgular": []
+}
