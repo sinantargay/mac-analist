@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maç Analist · Video stüdyosu</title>
+<link rel="icon" href="/icon-192.png">
+<style>
+  :root{--bg:#eef3fa;--panel:#fff;--line:#d6e0ee;--txt:#0d1b33;--mut:#5a6b85;--lac:#0b3a82;--lac2:#0f4fa8;--yes:#15803d;--red:#d92d20}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  header{background:var(--lac);color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center}
+  header a{color:#fff}
+  h1{font-size:19px;margin:0}
+  main{max-width:1100px;margin:0 auto;padding:18px;display:grid;grid-template-columns:340px 1fr;gap:20px;align-items:start}
+  @media (max-width:860px){main{grid-template-columns:1fr}}
+  .kart{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
+  label{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:600;color:var(--mut);margin-bottom:10px}
+  select{font:inherit;padding:8px;border:1px solid var(--line);border-radius:9px}
+  button{font:inherit;border:1px solid var(--line);background:#fff;border-radius:9px;padding:10px 14px;cursor:pointer;font-weight:700}
+  button.ana{background:var(--lac2);color:#fff;border-color:var(--lac2);width:100%}
+  button:disabled{opacity:.6;cursor:wait}
+  .mut{color:var(--mut);font-size:13px}
+  #sahne{width:100%;max-height:78vh;object-fit:contain;background:#0b3a82;border-radius:14px;display:block}
+  .ilerleme{height:6px;background:#e3eaf5;border-radius:6px;overflow:hidden;margin:10px 0}
+  .ilerleme div{height:100%;width:0;background:var(--lac2)}
+  #indir a{display:block;margin-top:8px;font-weight:700}
+  .uyari{background:#fff8e6;border:1px solid #f1d38a;border-radius:10px;padding:10px 12px;font-size:13px;color:#6b4e0e}
+</style>
+</head>
+<body>
+<header><h1>🎬 Video stüdyosu</h1><a href="/yonetim">← Yönetim</a></header>
+<main>
+  <div>
+    <div class="kart">
+      <label>Şablon<select id="sablon">
+        <option value="ozet">Günlük özet (karne + kalibrasyon + günün analizi)</option>
+        <option value="karne">Dünün karnesi (tutan ve tutmayanlar)</option>
+        <option value="analiz">Günün ücretsiz analizi + değer nedir</option>
+      </select></label>
+      <label>Biçim<select id="bicim">
+        <option value="dikey">Dikey 9:16 (Instagram Reels / Hikâye, X)</option>
+        <option value="kare">Kare 1:1 (Instagram gönderi, X)</option>
+      </select></label>
+      <button id="onizle">▶ Önizle</button>
+      <button class="ana" id="kaydet" style="margin-top:8px">🎬 Videoyu oluştur ve indir</button>
+      <div class="ilerleme"><div id="bar"></div></div>
+      <div class="mut" id="durum">Veriler yükleniyor…</div>
+      <div id="indir"></div>
+    </div>
+    <div class="kart mut">
+      Rakamlar tahmin defterinden gelir (o anki gerçek veri). Anlatım rakamları videoda "ÖRNEK" diye yazar. Her videonun altında
+      18+ ve "kazanç vaadi yoktur" notu bulunur.<br><br>
+      Kayıt gerçek zamanlıdır (yaklaşık 15-20 saniye): bu sekme açık ve önde kalsın. Instagram MP4 ister; tarayıcınız MP4
+      kaydedemiyorsa uyarı çıkar.
+    </div>
+    <div class="uyari" id="mp4Uyari" style="display:none"></div>
+  </div>
+  <div class="kart" style="padding:10px"><canvas id="sahne" width="1080" height="1920"></canvas></div>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+const tuval = $("#sahne"), c = tuval.getContext("2d");
+let KART = {}, LINK = "", DAVET = "", BONUS = {analiz: 10, gun: 3}, LOGO = new Image();
+LOGO.src = "/icon-192.png";
+const yuzde = x => x == null ? "–" : "%" + Math.round(x * 100);
+const kolay = t => 1 - Math.pow(1 - Math.min(1, Math.max(0, t)), 3);
+const BUGUN = new Date().toLocaleDateString("sv-SE");
+
+// ------------------------------------------------------------ çizim yardımcıları
+let W = 1080, H = 1920, U = 1;            // U: ölçek (1080 genişliğe göre)
+function boyut(){ const d = $("#bicim").value === "dikey"; W = 1080; H = d ? 1920 : 1080; U = 1; tuval.width = W; tuval.height = H; }
+function fon(){
+  const g = c.createLinearGradient(0, 0, W, H); g.addColorStop(0, "#0a2f6b"); g.addColorStop(1, "#1f6fd6");
+  c.fillStyle = g; c.fillRect(0, 0, W, H);
+  c.globalAlpha = .08; c.fillStyle = "#fff";
+  for (let i = 0; i < 6; i++){ c.beginPath(); c.arc(W * (.15 + .17 * i), H * (.12 + (i % 2) * .7), 160 + 30 * i, 0, Math.PI * 2); c.fill(); }
+  c.globalAlpha = 1;
+}
+function yazi(m, x, y, boy, renk, kalin, hiza, maks){
+  c.font = `${kalin ? 900 : 500} ${boy}px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif`;
+  c.fillStyle = renk || "#fff"; c.textAlign = hiza || "left"; c.textBaseline = "alphabetic";
+  if (!maks){ c.fillText(m, x, y); return y; }
+  const kel = String(m).split(" "); let sat = "", yy = y;
+  for (const k of kel){ const den = sat ? sat + " " + k : k;
+    if (c.measureText(den).width > maks && sat){ c.fillText(sat, x, yy); sat = k; yy += boy * 1.22; } else sat = den; }
+  c.fillText(sat, x, yy); return yy;
+}
+function yonga(m, x, y, sari){
+  c.font = `800 30px system-ui,sans-serif`; const w = c.measureText(m).width + 44;
+  c.fillStyle = sari ? "#fde68a" : "#ffffff2b"; yuvarlak(x, y - 38, w, 54, 27); c.fill();
+  c.fillStyle = sari ? "#5b3d00" : "#fff"; c.textAlign = "left"; c.fillText(m, x + 22, y - 1); return w;
+}
+function yuvarlak(x, y, w, h, r){ c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r);
+  c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); }
+function cubuk(x, y, w, oran, renk){ c.fillStyle = "#ffffff26"; yuvarlak(x, y, w, 26, 13); c.fill();
+  if (oran > 0){ c.fillStyle = renk; yuvarlak(x, y, Math.max(26, w * Math.min(1, oran)), 26, 13); c.fill(); } }
+const KARE = () => H <= W;
+function ust(baslik, etiket, t){       // başlık + etiket; içeriğin başlayacağı y'yi döndürür
+  const a = kolay(t * 3); c.globalAlpha = a;
+  const y0 = KARE() ? 150 : 250;
+  const son = yazi(baslik, 80, y0 - 30 * (1 - a), KARE() ? 58 : 64, "#fff", true, "left", W - 160);
+  if (etiket) yonga(etiket, 80, son + 80, etiket === "ÖRNEK"); c.globalAlpha = 1;
+  return son + (KARE() ? 150 : 190);
+}
+function alt(){
+  c.drawImage(LOGO, 80, H - 170, 64, 64); yazi("Maç Analist", 160, H - 125, 38, "#fff", true);
+  yazi("18+ · Kazanç vaadi yoktur · Geçmiş sonuçlar gelecekteki kazancı göstermez", 80, H - 60, 26, "#c9d8f0", false, "left", W - 160);
+}
+
+// ------------------------------------------------------------ sahneler
+const SAHNE = {
+  giris: {sure: 2.6, ciz(t){ const a = kolay(t * 1.6);
+    c.globalAlpha = a; c.drawImage(LOGO, W / 2 - 90, H * .30 - 90 + 40 * (1 - a), 180, 180);
+    yazi("Maç Analist", W / 2, H * .30 + 190, 96, "#fff", true, "center");
+    yazi("Maçı hisle değil, olasılıkla oku.", W / 2, H * .30 + 280, 48, "#dbe7fb", false, "center", W - 160);
+    c.globalAlpha = 1; }},
+  gun_karnesi: {sure: 5, ciz(t){ const k = KART.gun_karnesi; ust("Bir günün karnesi, eksiksiz", "GERÇEK VERİ", t);
+    const cx = W / 2, cy = KARE() ? 470 : H * .40, r = KARE() ? 150 : W * .2, p = kolay((t - .1) * 1.6);
+    c.lineWidth = r * .26; c.lineCap = "round"; c.strokeStyle = "#ffffff2b"; c.beginPath(); c.arc(cx, cy, r, 0, Math.PI * 2); c.stroke();
+    c.strokeStyle = "#4ade80"; c.beginPath(); c.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * k.isabet * p); c.stroke();
+    const b = -Math.PI / 2 + Math.PI * 2 * k.beklenen; c.strokeStyle = "#fde68a"; c.lineWidth = 10;
+    c.beginPath(); c.moveTo(cx + (r - r * .2) * Math.cos(b), cy + (r - r * .2) * Math.sin(b)); c.lineTo(cx + (r + r * .2) * Math.cos(b), cy + (r + r * .2) * Math.sin(b)); c.stroke();
+    yazi("%" + Math.round(k.isabet * 100 * p), cx, cy + (KARE() ? 28 : 34), KARE() ? 84 : 110, "#fff", true, "center");
+    const y = cy + r + (KARE() ? 105 : 150), ad = KARE() ? 52 : 60;
+    yazi(`${Math.round(k.kazandi * p)}/${k.toplam} tuttu`, cx, y, KARE() ? 62 : 76, "#fff", true, "center");
+    yazi(`${k.tarih} · ✅ ${k.kazandi} tuttu · ❌ ${k.kaybetti} tutmadı`, cx, y + ad, KARE() ? 32 : 36, "#dbe7fb", false, "center");
+    yazi(`Modelin beklediği ${yuzde(k.beklenen)} (sarı çizgi)`, cx, y + ad * 1.85, KARE() ? 32 : 36, "#fde68a", false, "center"); }},
+  kalibrasyon: {sure: 4.6, ciz(t){ const k = KART.kalibrasyon; let y = ust("Söylediğimiz ve olan: son 7 gün", "GERÇEK VERİ", t); const w = W - 160;
+    k.cubuklar.slice(0, H > W ? 4 : 3).forEach((x, i) => { const p = kolay((t - .15 - .12 * i) * 2.2);
+      yazi(`${x.ad} (${x.n})`, 80, y, 38, "#fff", true); yazi(`${yuzde(x.isabet)} / ${yuzde(x.beklenen)}`, W - 80, y, 38, "#fff", true, "right");
+      cubuk(80, y + 22, w, x.isabet * p, "#4ade80"); cubuk(80, y + 58, w, x.beklenen * p, "#ffffff88"); y += H > W ? 230 : 160; });
+    yazi("Yeşil: gerçekleşen · Açık: modelin beklediği", 80, y + 10, 32, "#dbe7fb"); }},
+  gunun_analizi: {sure: 4.8, ciz(t){ const k = KART.gunun_analizi; let y = ust("Bugünün ücretsiz analizi", "GERÇEK VERİ", t) + 30;
+    const a = kolay((t - .1) * 2); c.globalAlpha = a;
+    yazi(`Bugün ${k.saat}`, 80, y, 40, "#dbe7fb"); y = yazi(k.mac, 80, y + 90, 76, "#fff", true, "left", W - 160);
+    let x = 80; x += yonga(k.secim, x, y + 100) + 16; if (k.oran) yonga("oran " + Number(k.oran).toFixed(2), x, y + 100);
+    c.globalAlpha = 1; const p = kolay((t - .3) * 1.8);
+    const s = KARE() ? .8 : 1;
+    yazi("%" + Math.round(k.olasilik * 100 * p), 80, y + 300 * s, KARE() ? 110 : 150, "#fff", true);
+    yazi("modelin olasılığı", 80, y + 355 * s, 36, "#dbe7fb");
+    cubuk(80, y + 395 * s, W - 160, k.olasilik * p, "#4ade80");
+    if (k.daha > 0) yazi(`+${k.daha} seçim daha üyelere açık`, 80, y + 500 * s, 40, "#fff", true); }},
+  son_sonuclar: {sure: 5.2, ciz(t){ const k = KART.son_sonuclar; let y = ust("Son sonuçlananlar", "GERÇEK VERİ", t);
+    k.liste.slice(0, H > W ? 6 : 4).forEach((x, i) => { const a = kolay((t - .12 - .1 * i) * 3); c.globalAlpha = a;
+      yazi(`${x.tuttu ? "✅" : "❌"} ${x.mac}`, 80 + 30 * (1 - a), y, 38, "#fff", true, "left", W - 160);
+      yazi(`${x.secim} · ${yuzde(x.olasilik)}`, 140, y + 46, 30, "#dbe7fb"); y += H > W ? 165 : 108; });
+    c.globalAlpha = 1; yazi("Zaman sırasıyla, ayıklamadan.", 80, y + 10, 34, "#fde68a"); }},
+  deger: {sure: 4.4, ciz(t){ const k = KART.deger; let y = ust("Değer nedir?", "ÖRNEK", t) + 20; const p = kolay((t - .15) * 2); yazi(`Oran ${k.oran.toFixed(2)} → ${yuzde(k.ima)} ima eder`, 80, y, 42, "#dbe7fb");
+    yazi("Oranın ima ettiği", 80, y + 110, 38, "#fff", true); yazi(yuzde(k.ima), W - 80, y + 110, 38, "#fff", true, "right"); cubuk(80, y + 132, W - 160, k.ima * p, "#ffffff88");
+    yazi("Modelin bulduğu", 80, y + 240, 38, "#fff", true); yazi(yuzde(k.model), W - 80, y + 240, 38, "#fff", true, "right"); cubuk(80, y + 262, W - 160, k.model * p, "#4ade80");
+    const s = KARE() ? .78 : 1;
+    yazi("+%" + ((k.model * k.oran - 1) * 100 * p).toFixed(1), 80, y + 460 * s, KARE() ? 96 : 120, "#fff", true);
+    yazi("Değer yoksa cevap: pas.", 80, y + 530 * s, 40, "#fde68a", true); }},
+  cta: {sure: 3.6, ciz(t){ const a = kolay(t * 2.2); c.globalAlpha = a;
+    const cy = H * (H > W ? .36 : .30);
+    yazi(String(BONUS.analiz), W / 2, cy + 60, 260, "#fff", true, "center");
+    yazi("maç analizi ücretsiz", W / 2, cy + 150, 60, "#fff", true, "center");
+    yazi(`${BONUS.gun} gün içinde · kart bilgisi istenmez`, W / 2, cy + 220, 38, "#dbe7fb", false, "center");
+    c.fillStyle = "#fff"; yuvarlak(W / 2 - 330, cy + 290, 660, 110, 55); c.fill();
+    yazi(DAVET ? `Davet kodu: ${DAVET}` : "Profildeki bağlantıdan", W / 2, cy + 362, 46, "#0b3a82", true, "center");
+    if (/^https?:\/\//.test(LINK)) yazi(LINK.replace(/^https?:\/\//, ""), W / 2, cy + 480, 28, "#dbe7fb", false, "center", W - 120);
+    c.globalAlpha = 1; }}
+};
+const SABLON = {ozet: ["giris", "gun_karnesi", "kalibrasyon", "gunun_analizi", "cta"],
+                karne: ["giris", "gun_karnesi", "son_sonuclar", "cta"],
+                analiz: ["giris", "gunun_analizi", "deger", "cta"]};
+function sahneler(){
+  return SABLON[$("#sablon").value].filter(s => ["giris", "cta"].includes(s) || KART[s]).map(s => ({ad: s, ...SAHNE[s]}));
+}
+function kare(liste, sn){              // sn: videonun kaçıncı saniyesi
+  let bas = 0;
+  for (const s of liste){ if (sn < bas + s.sure){ fon(); const t = (sn - bas) / s.sure;
+      const gecis = Math.min(1, (sn - bas) / .35, (bas + s.sure - sn) / .35); c.globalAlpha = 1;
+      c.save(); c.globalAlpha = Math.max(0, gecis); s.ciz(t); c.restore(); c.globalAlpha = 1; alt(); return true; }
+    bas += s.sure; }
+  return false;
+}
+function toplamSure(l){ return l.reduce((a, s) => a + s.sure, 0); }
+
+// ------------------------------------------------------------ oynatma ve kayıt
+let oynuyor = false;
+function oynat(kayit){
+  return new Promise(son => {
+    boyut(); const l = sahneler(), T = toplamSure(l), t0 = performance.now(); oynuyor = true;
+    (function ad(){ const sn = (performance.now() - t0) / 1000; $("#bar").style.width = Math.min(100, sn / T * 100) + "%";
+      if (sn >= T || !kare(l, sn)){ kare(l, T - 0.001); oynuyor = false; son(); return; }
+      requestAnimationFrame(ad); })();
+  });
+}
+function bicimSec(){
+  for (const m of ["video/mp4;codecs=avc1.42E01E", "video/mp4;codecs=avc1", "video/mp4", "video/webm;codecs=vp9", "video/webm"])
+    if (window.MediaRecorder && MediaRecorder.isTypeSupported(m)) return m;
+  return null;
+}
+$("#onizle").onclick = async () => { if (oynuyor) return; $("#onizle").disabled = true; await oynat(false); $("#onizle").disabled = false; };
+$("#kaydet").onclick = async () => {
+  if (oynuyor) return;
+  const m = bicimSec();
+  if (!m){ $("#durum").textContent = "Bu tarayıcı video kaydedemiyor. Chrome ya da Edge'in güncel sürümünü kullanın."; return; }
+  $("#kaydet").disabled = $("#onizle").disabled = true; $("#durum").textContent = "Kaydediliyor… sekmeyi önde tutun.";
+  boyut(); kare(sahneler(), 0);
+  const akis = tuval.captureStream(30), parca = [];
+  const r = new MediaRecorder(akis, {mimeType: m, videoBitsPerSecond: 8_000_000});
+  r.ondataavailable = e => e.data.size && parca.push(e.data);
+  const bitti = new Promise(s => r.onstop = s);
+  r.start(250); await oynat(true); await new Promise(s => setTimeout(s, 300)); r.stop(); await bitti;
+  const uzanti = m.startsWith("video/mp4") ? "mp4" : "webm";
+  const blob = new Blob(parca, {type: m.split(";")[0]});
+  const ad = `mac-analist-${BUGUN}-${$("#sablon").value}-${$("#bicim").value}.${uzanti}`;
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = ad; a.textContent = `⬇ ${ad} (${(blob.size / 1e6).toFixed(1)} MB)`;
+  $("#indir").innerHTML = ""; $("#indir").appendChild(a); a.click();
+  $("#durum").textContent = uzanti === "mp4" ? "Hazır. Dosya indirildi; Instagram ve X'e yükleyebilirsiniz." :
+    "Hazır (WebM). Instagram WebM kabul etmez; Chrome'un güncel sürümünde MP4 olarak kaydedin.";
+  $("#kaydet").disabled = $("#onizle").disabled = false;
+};
+$("#sablon").onchange = $("#bicim").onchange = () => { boyut(); kare(sahneler(), Math.min(4, toplamSure(sahneler()) - .01)); };
+
+Promise.all([fetch("/api/reklam").then(r => r.json()), fetch("/api/yonetim/ozet").then(r => r.json()).catch(() => ({}))]).then(([r, y]) => {
+  (r.kartlar || []).forEach(k => KART[k.tur] = k);
+  if (KART.deneme) BONUS = {analiz: KART.deneme.analiz, gun: KART.deneme.gun};
+  LINK = y.link || ""; DAVET = y.davet_kodu || "";
+  const m = bicimSec();
+  if (!m || !m.startsWith("video/mp4")){ $("#mp4Uyari").style.display = ""; $("#mp4Uyari").textContent =
+    "Bu tarayıcı MP4 kaydedemiyor; video WebM olur ve Instagram kabul etmez. Chrome ya da Edge'in güncel sürümünü kullanın."; }
+  const eksik = ["gun_karnesi", "gunun_analizi"].filter(k => !KART[k]);
+  $("#durum").textContent = eksik.length ? "Bazı sahneler için bugün veri yok; o sahneler atlanır." : "Hazır. Önizleyin ya da videoyu oluşturun.";
+  const ciz = () => { boyut(); kare(sahneler(), 3.5); };
+  if (LOGO.complete) ciz(); else LOGO.onload = ciz;
+}).catch(() => { $("#durum").textContent = "Veriler alınamadı."; });
+</script>
+</body>
+</html>

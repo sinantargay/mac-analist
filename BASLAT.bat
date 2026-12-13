@@ -9,8 +9,11 @@ set MAC_ANALIST_BAT=1
 set MAC_ANALIST_YENIDEN=
 :basla
 python arayuz.py
-if %errorlevel%==3 (
-  set MAC_ANALIST_YENIDEN=1
-  goto basla
-)
-if errorlevel 1 pause
+set KOD=%errorlevel%
+set MAC_ANALIST_YENIDEN=1
+if %KOD%==3 goto basla
+echo.
+echo Program beklenmedik sekilde kapandi (kod %KOD%). 10 saniye sonra yeniden aciliyor...
+echo Tamamen kapatmak istiyorsaniz bu pencereyi kapatin.
+timeout /t 10 /nobreak >nul
+goto basla

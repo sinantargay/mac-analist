@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maç Analist · Hesabım</title>
+<link rel="icon" href="/icon-192.png">
+<meta name="theme-color" content="#0b3a82">
+<style>
+  :root{--bg:#eef3fa;--panel:#fff;--line:#d6e0ee;--txt:#0d1b33;--mut:#5a6b85;--lac:#0b3a82;--lac2:#0f4fa8;--yes:#15803d;--red:#d92d20;--sari:#b7791f}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  header{background:var(--lac);color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+  header h1{font-size:19px;margin:0;display:flex;align-items:center;gap:9px}
+  header h1 img{width:26px;height:26px;border-radius:6px}
+  header a{color:#fff;font-weight:600}
+  main{max-width:860px;margin:0 auto;padding:18px 16px 60px}
+  .kart{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px}
+  h2{font-size:17px;margin:0 0 12px}
+  .satirlar{display:grid;grid-template-columns:160px 1fr;gap:6px 14px}
+  .satirlar .e{color:var(--mut)}
+  .izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+  label{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:600;color:var(--mut)}
+  label.onay{flex-direction:row;align-items:flex-start;gap:8px;font-weight:500;color:var(--txt);font-size:14px}
+  label.onay input{margin-top:3px}
+  input,select{font:inherit;padding:9px 11px;border:1px solid var(--line);border-radius:9px;color:var(--txt);background:#fff}
+  input:focus{outline:2px solid var(--lac2);outline-offset:-1px;border-color:transparent}
+  button{font:inherit;border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px 14px;cursor:pointer;font-weight:600}
+  button.ana{background:var(--lac2);color:#fff;border-color:var(--lac2)}
+  button.tehlike{color:var(--red);border-color:#f1b8b3}
+  .mesaj{font-size:14px;margin-left:10px}
+  .ok{color:var(--yes)}.hata{color:var(--red)}
+  .rozet{display:inline-block;padding:2px 10px;border-radius:999px;font-size:13px;font-weight:700}
+  .r-abone{background:#e7f6ec;color:var(--yes)}.r-deneme{background:#fff4dc;color:var(--sari)}.r-yok{background:#fde8e6;color:var(--red)}.r-yon{background:#e6effb;color:var(--lac2)}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left}
+  th{color:var(--mut);font-size:12.5px;font-weight:600}
+  .mut{color:var(--mut);font-size:13px}
+  .planlar{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .plan{border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-width:130px}
+  .plan.one{border:2px solid var(--lac2)}
+  .giris-yok{text-align:center;padding:40px 20px}
+  .kap{overflow-x:auto}
+  @media (max-width:560px){.satirlar{grid-template-columns:1fr}.satirlar .e{margin-top:6px}}
+</style>
+</head>
+<body>
+<header><h1><img src="/icon-192.png" alt="">Hesabım</h1><a href="/">← Analizlere dön</a></header>
+<main id="ana">
+  <div class="kart giris-yok" id="girisYok" style="display:none">
+    <h2>Giriş yapmadınız</h2><p class="mut">Hesap bilgilerinizi görmek için giriş yapın.</p>
+    <a href="/giris"><button class="ana">Giriş yap</button></a>
+  </div>
+  <div id="icerik" style="display:none">
+
+  <section class="kart">
+    <h2>👤 Hesap bilgileri</h2>
+    <div class="satirlar">
+      <div class="e">E-posta</div><div id="hEposta"></div>
+      <div class="e">Üyelik tarihi</div><div id="hKayit"></div>
+      <div class="e">Durum</div><div id="hDurum"></div>
+      <div class="e">Bugünkü kullanım</div><div id="hKullanim"></div>
+    </div>
+  </section>
+
+  <section class="kart">
+    <h2>💳 Abonelik</h2>
+    <div id="abDurum"></div>
+    <div class="planlar" id="planlar"></div>
+    <div class="mut" id="odemeNot" style="margin-top:8px"></div>
+    <h3 style="font-size:15px;margin:18px 0 6px">Geçmiş</h3>
+    <div class="kap"><table id="gecmis"><thead><tr><th>Plan</th><th>Başlangıç</th><th>Bitiş</th><th>Kaynak</th><th>Liste fiyatı</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section class="kart">
+    <h2>📝 Profil</h2>
+    <form id="profilForm" autocomplete="on">
+      <div class="izgara">
+        <label>Ad soyad<input id="pAd" name="name" autocomplete="name" maxlength="80"></label>
+        <label>Görünen ad<input id="pGorunen" name="nickname" autocomplete="nickname" maxlength="80"></label>
+        <label>Telefon<input id="pTel" name="tel" type="tel" autocomplete="tel" placeholder="0532 123 45 67" maxlength="20"></label>
+        <label>Şehir<input id="pSehir" name="city" autocomplete="address-level2" maxlength="80"></label>
+        <label>Favori takım<input id="pTakim" name="favori_takim" autocomplete="off" maxlength="80"></label>
+        <label>Doğum yılı<input id="pYil" name="bday-year" type="number" inputmode="numeric" autocomplete="bday-year" min="1900" max="2100"></label>
+      </div>
+      <label class="onay" style="margin-top:12px"><input type="checkbox" id="pIzin"> Yeni özellik ve kampanyalardan e-posta / telefonla haberdar olmak istiyorum.</label>
+      <div class="mut" id="izinNot" style="margin:4px 0 10px 26px"></div>
+      <button class="ana" type="submit">Profili kaydet</button><span class="mesaj" id="pMesaj"></span>
+    </form>
+  </section>
+
+  <section class="kart">
+    <h2>🤝 Davet</h2>
+    <div id="davetMetin"></div>
+    <div style="margin-top:8px;font-weight:700;word-break:break-all" id="davetLink"></div>
+    <button id="davetKopya" style="margin-top:8px">Bağlantıyı kopyala</button>
+  </section>
+
+  <section class="kart">
+    <h2>🔒 Güvenlik</h2>
+    <form id="sifreForm">
+      <input type="text" name="username" autocomplete="username" id="sUser" style="display:none">
+      <div class="izgara">
+        <label>Mevcut şifre<input id="sEski" type="password" autocomplete="current-password"></label>
+        <label>Yeni şifre (en az 8 karakter)<input id="sYeni" type="password" autocomplete="new-password" minlength="8"></label>
+      </div>
+      <div style="margin-top:10px"><button class="ana" type="submit">Şifreyi değiştir</button><span class="mesaj" id="sMesaj"></span></div>
+    </form>
+    <div style="margin-top:16px"><span id="oturumMetin"></span>
+      <button id="oturumKapat" style="margin-left:8px">Diğer cihazlardan çıkış yap</button><span class="mesaj" id="oMesaj"></span></div>
+    <div style="margin-top:12px"><button id="cikis">Bu cihazdan çıkış yap</button></div>
+  </section>
+
+  <section class="kart">
+    <h2>Hesabı kapat</h2>
+    <p class="mut">Hesabınız kapatılır; ad, telefon gibi kişisel bilgileriniz silinir ve e-postanız sistemden kaldırılır.
+      Bu işlem geri alınamaz. Kalan abonelik süresi iade edilmez.</p>
+    <label style="max-width:320px">Onay için şifreniz<input id="kSifre" type="password" autocomplete="current-password"></label>
+    <div style="margin-top:10px"><button class="tehlike" id="kapat">Hesabımı kapat</button><span class="mesaj" id="kMesaj"></span></div>
+  </section>
+  </div>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+function el(t, m, c){ const e = document.createElement(t); if (m != null) e.textContent = m; if (c) e.className = c; return e; }
+async function gonder(yol, govde){
+  const r = await fetch(yol, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(govde || {})});
+  const j = await r.json().catch(() => ({ok: false, mesaj: "Sunucuya ulaşılamadı."}));
+  if (r.status === 401) location.href = "/giris";
+  return j;
+}
+function mesaj(id, j){ const m = $(id); m.textContent = j.mesaj || (j.ok ? "Tamam." : "İşlem yapılamadı."); m.className = "mesaj " + (j.ok ? "ok" : "hata"); }
+const ISIM = {sohbet: "sohbet", analiz: "analiz", goruntu: "görüntü okuma"};
+
+async function yukle(){
+  const r = await fetch("/api/uye/profil");
+  if (r.status === 401){ $("#girisYok").style.display = ""; return; }
+  const d = await r.json();
+  $("#icerik").style.display = "";
+  const h = d.hesap;
+  $("#hEposta").textContent = h.eposta; $("#sUser").value = h.eposta;
+  $("#hKayit").textContent = h.kayit;
+  const durum = $("#hDurum"); durum.innerHTML = "";
+  const [ad, sinif] = h.yonetici ? ["Yönetici", "r-yon"] : h.erisim === "abone" ? ["Abone", "r-abone"]
+                    : h.erisim === "deneme" ? ["Ücretsiz deneme", "r-deneme"] : ["Abonelik yok", "r-yok"];
+  durum.appendChild(el("span", ad, "rozet " + sinif));
+  const ku = Object.entries(d.kullanim_bugun || {}).map(([k, v]) => `${v} ${ISIM[k] || k}`).join(" · ");
+  $("#hKullanim").textContent = ku || "henüz yok";
+
+  const ab = $("#abDurum"); ab.innerHTML = "";
+  if (d.abonelik) ab.appendChild(el("div", `${d.abonelik.plan_ad} abonelik · ${d.abonelik.bitis_metin}'e kadar. Erken yenilerseniz yeni dönem bu tarihten başlar.`));
+  else if (d.deneme && d.deneme.aktif) ab.appendChild(el("div", `Ücretsiz deneme: ${d.deneme.kalan_analiz}/${d.deneme.toplam_analiz} maç analizi hakkı, ${d.deneme.bitis_metin}'e kadar.`));
+  else if (!h.yonetici) ab.appendChild(el("div", d.deneme ? "Ücretsiz deneme süreniz doldu. Devam etmek için bir plan seçin:" : "Aktif aboneliğiniz yok. Planlar:"));
+  else ab.appendChild(el("div", "Yönetici hesabı: bütün özellikler açık."));
+  const pl = $("#planlar"); pl.innerHTML = "";
+  if (!h.yonetici) d.planlar.forEach(p => { const k = el("div", null, "plan" + (p.one_cikan ? " one" : ""));
+    k.appendChild(el("div", p.ad + (p.one_cikan ? " ⭐" : ""), null)).style.fontWeight = "700";
+    k.appendChild(el("div", p.fiyat)).style.fontWeight = "700";
+    k.appendChild(el("div", `günü ${p.gunluk_maliyet}`, "mut")); pl.appendChild(k); });
+  try{ const j = await (await fetch("/api/uye/planlar")).json();
+    $("#odemeNot").textContent = h.yonetici ? "" : "Çevrim içi ödeme yakında. Şimdilik ödeme sonrası abonelik yönetici tarafından tanımlanıyor" + (j.iletisim ? ": " + j.iletisim : "."); }catch(e){}
+  const tb = $("#gecmis tbody"); tb.innerHTML = "";
+  if (!d.gecmis.length){ const tr = el("tr"); const td = el("td", "Henüz abonelik kaydı yok.", "mut"); td.colSpan = 5; tr.appendChild(td); tb.appendChild(tr); }
+  d.gecmis.forEach(g => { const tr = el("tr"); [g.plan, g.baslangic, g.bitis, g.kaynak, g.fiyat].forEach(v => tr.appendChild(el("td", v))); tb.appendChild(tr); });
+
+  const p = d.profil;
+  $("#pAd").value = p.ad_soyad || ""; $("#pGorunen").value = p.gorunen_ad || ""; $("#pTel").value = p.telefon || "";
+  $("#pSehir").value = p.sehir || ""; $("#pTakim").value = p.favori_takim || ""; $("#pYil").value = p.dogum_yili || "";
+  $("#pIzin").checked = !!p.pazarlama_izni;
+  $("#izinNot").textContent = p.pazarlama_izni_zaman ? "Son değişiklik: " + new Date(p.pazarlama_izni_zaman * 1000).toLocaleString("tr-TR") : "";
+
+  const dv = d.davet, link = location.origin + "/tanitim?davet=" + dv.kod;
+  $("#davetMetin").textContent = `Davet kodunuz ${dv.kod}. Bağlantınızla gelen arkadaşınız +${dv.ek_analiz} ücretsiz analiz alır; `
+    + `ilk aboneliğini aldığında size ${dv.odul_gun} gün eklenir. Davet ettikleriniz: ${dv.davet_edilen} · kazanılan ödül: ${dv.odul_sayisi}.`;
+  $("#davetLink").textContent = link;
+  $("#davetKopya").onclick = async () => { try{ await navigator.clipboard.writeText(link); $("#davetKopya").textContent = "Kopyalandı ✓"; }catch(e){}
+    setTimeout(() => $("#davetKopya").textContent = "Bağlantıyı kopyala", 2000); };
+  $("#oturumMetin").textContent = `Açık oturum: ${d.oturum_sayisi}`;
+  if (h.yonetici){ $("#kapat").disabled = true; $("#kMesaj").textContent = "Yönetici hesabı buradan kapatılamaz."; $("#kMesaj").className = "mesaj"; }
+}
+
+$("#profilForm").onsubmit = async e => { e.preventDefault();
+  const j = await gonder("/api/uye/profil", {profil: {ad_soyad: $("#pAd").value, gorunen_ad: $("#pGorunen").value, telefon: $("#pTel").value,
+    sehir: $("#pSehir").value, favori_takim: $("#pTakim").value, dogum_yili: $("#pYil").value, pazarlama_izni: $("#pIzin").checked}});
+  mesaj("#pMesaj", j); if (j.ok) yukle(); };
+$("#sifreForm").onsubmit = async e => { e.preventDefault();
+  const j = await gonder("/api/uye/sifre", {eski: $("#sEski").value, yeni: $("#sYeni").value});
+  mesaj("#sMesaj", j); if (j.ok){ $("#sEski").value = ""; $("#sYeni").value = ""; yukle(); } };
+$("#oturumKapat").onclick = async () => { mesaj("#oMesaj", await gonder("/api/uye/oturumlar")); yukle(); };
+$("#cikis").onclick = async () => { await gonder("/api/uye/cikis"); location.href = "/giris"; };
+$("#kapat").onclick = async () => {
+  if (!confirm("Hesabınız kapatılacak ve kişisel bilgileriniz silinecek. Bu işlem geri alınamaz. Emin misiniz?")) return;
+  const j = await gonder("/api/uye/hesap_kapat", {sifre: $("#kSifre").value});
+  mesaj("#kMesaj", j); if (j.ok) setTimeout(() => location.href = "/tanitim", 1500); };
+yukle();
+</script>
+</body>
+</html>

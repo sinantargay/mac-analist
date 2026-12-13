@@ -4,3 +4,9 @@
 # Python önbelleği
 __pycache__/
 *.pyc
+# Üye veritabanı (şifre özetleri), tünel durumu ve indirilen araçlar: asla yüklenmez
+veri/uyeler.db
+veri/uyeler.db-*
+veri/tunel.json
+veri/tunel.log
+veri/araclar/

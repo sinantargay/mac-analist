@@ -8,7 +8,9 @@ Yalnızca modelin oranın ima ettiğinden belirgin şekilde yüksek bulduğu bah
 ```bash
 pip install -r requirements.txt
 ```
-`.env` dosyasında `API_FOOTBALL_KEY` hazır. `ANTHROPIC_API_KEY` satırını kendi Claude API anahtarınızla doldurun.
+`.env.example` dosyasını `.env` adıyla kopyalayın; `API_FOOTBALL_KEY` ve `ANTHROPIC_API_KEY` satırlarına kendi anahtarlarınızı yazın (ya da arayüzdeki ⚙ menüsünden girin). `.env` GitHub'a yüklenmez.
+
+Windows'ta `BASLAT.bat` ile başlatın; arayüz http://localhost:8765 adresinde açılır.
 
 ## Kullanım
 | Komut | Ne yapar |
@@ -16,6 +18,16 @@ pip install -r requirements.txt
 | `python agent.py` | Türkçe sohbet: "Süper Lig'de şu an hangi maçlar var?", "Beşiktaş maçında şu an ne mantıklı?" |
 | `python watch.py <fixture_id> 4` | Maçı 4 dakikada bir yeniler, değerli bahis çıkınca 🔔 ile uyarır |
 | `python test_offline.py` | İnternet ya da anahtar olmadan modeli sahte veriyle dener |
+
+## Çok kullanıcılı site modu
+Sunucuda `.env` içinde `COK_KULLANICI=1` yapılınca giriş ve abonelik zorunlu olur (ayrıntılar `.env.example` içinde).
+API anahtarları yalnız sunucuda durur; kullanıcılar abonelik öder, sunucu verileri ortak önbellekten sunar.
+
+| Komut (sunucuda) | Ne yapar |
+|---|---|
+| `python uyelik.py yonetici <eposta>` | Siteden kayıt olmuş hesabı yönetici yapar |
+| `python uyelik.py abonelik <eposta> aylik` | Elle abonelik tanımlar (gunluk / haftalik / aylik / yillik) |
+| `python uyelik.py liste` | Üyeleri ve abonelik bitişlerini gösterir |
 
 ## Nasıl çalışır
 1. **Maç öncesi:** Takımların bu sezonki iç saha/deplasman gol ortalamalarından beklenen gol (λ) hesaplanır. Az maç oynanmışsa değer lig ortalamasına doğru çekilir. Ardından Dixon-Coles düzeltmeli Poisson ile skor matrisi çıkarılır.

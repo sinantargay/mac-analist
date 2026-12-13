@@ -2,7 +2,9 @@
 Ek paket gerekmez; http://localhost:8765 adresinde açılır."""
 from __future__ import annotations
 
+import hmac
 import json
+import os
 import threading
 import traceback
 import webbrowser
@@ -12,10 +14,13 @@ from urllib.parse import parse_qs, urlparse
 
 import analyzer
 import config
+import pazarlama
+import tunel
+import uyelik
 from api_football import APIFootball
 
-PORT = 8765
-SURUM = "2026.12.12-49"
+PORT = int(os.getenv("PORT", "8765"))          # barındırma servisleri portu PORT ile verir
+SURUM = "2026.12.13-60"
 KLASOR = Path(__file__).parent
 HTML = KLASOR / "arayuz.html"
 STATIK = {  # yol -> (dosya, içerik türü)
@@ -26,7 +31,15 @@ STATIK = {  # yol -> (dosya, içerik türü)
     "/toto": ("toto.html", "text/html; charset=utf-8"),
     "/gunluk": ("gunluk.html", "text/html; charset=utf-8"),
     "/sampiyonlar": ("sampiyonlar.html", "text/html; charset=utf-8"),
+    "/giris": ("giris.html", "text/html; charset=utf-8"),
+    "/uye.js": ("uye.js", "text/javascript; charset=utf-8"),
+    "/tanitim": ("tanitim.html", "text/html; charset=utf-8"),
+    "/yonetim": ("yonetim.html", "text/html; charset=utf-8"),
+    "/hesabim": ("hesabim.html", "text/html; charset=utf-8"),
+    "/reklam.js": ("reklam.js", "text/javascript; charset=utf-8"),
+    "/yonetim/video": ("video.html", "text/html; charset=utf-8"),
 }
+GOVDE_SINIRI = 15 * 1024 * 1024                # çok kullanıcılı modda en büyük istek gövdesi (resim yükleme dahil)
 
 _toto_yenileniyor = threading.Event()
 
@@ -85,6 +98,15 @@ def api():
     if _api is None:
         _api = APIFootball()
     return _api
+
+
+def _api_sayac() -> dict:
+    return {"cagri": _api.istek_sayisi, "onbellekten": _api.onbellekten, "kalan": _api.kalan_istek} if _api else {}
+
+
+uyelik.API_KALAN = lambda: _api.kalan_istek if _api else None          # bonus üyeleri kota azalınca durur
+pazarlama.API_SAYAC = _api_sayac
+pazarlama.ADRES = lambda: tunel.durum().get("adres") or os.getenv("SITE_ADRESI")
 
 
 def ajan():
@@ -150,26 +172,224 @@ class H(BaseHTTPRequestHandler):
         return self.client_address[0] in ("127.0.0.1", "::1")
 
     def _govde(self) -> dict:
-        n = int(self.headers.get("Content-Length", 0))
+        n = int(self.headers.get("Content-Length", 0) or 0)
+        if self._korumali() and n > GOVDE_SINIRI:
+            raise ValueError("İstek çok büyük.")
         return json.loads(self.rfile.read(n) or b"{}")
 
+    # ---------------------------------------------------------- üyelik (çok kullanıcılı mod)
+    UZAK_BASLIKLAR = ("CF-Connecting-IP", "Cf-Ray", "X-Forwarded-For", "Forwarded")
+
+    def _uzaktan(self) -> bool:
+        """İstek internetten mi geldi (Cloudflare tüneli ya da başka bir vekil üzerinden)?
+        Tünel bağlantısı bilgisayarın içinden (127.0.0.1) geldiği için adres yetmez; Cloudflare'in eklediği
+        ve dışarıdan silinemeyen başlıklara bakılır. Bilgisayardan doğrudan açılan sayfada bu başlıklar olmaz."""
+        return any(self.headers.get(b) for b in self.UZAK_BASLIKLAR)
+
+    def _korumali(self) -> bool:
+        return uyelik.cok_kullanici() or self._uzaktan()
+
+    def _istemci_ip(self) -> str:
+        cf = (self.headers.get("CF-Connecting-IP") or "").strip()
+        if cf and self._yerel_mi():                         # tünelden: gerçek ziyaretçi adresi
+            return cf
+        if os.getenv("PROXY_ARKASINDA", "0") == "1":      # yalnız güvenilir ters vekil (nginx, Render…) arkasında
+            ileri = (self.headers.get("X-Forwarded-For") or "").split(",")[0].strip()
+            if ileri:
+                return ileri
+        return self.client_address[0]
+
+    def _belirtec(self) -> str | None:
+        from http.cookies import SimpleCookie
+        try:
+            c = SimpleCookie(self.headers.get("Cookie") or "")
+        except Exception:
+            return None
+        m = c.get(uyelik.CEREZ_ADI)
+        return m.value if m else None
+
+    def _kullanici(self):
+        if not hasattr(self, "_k_onbellek"):
+            b = self._belirtec()
+            self._k_onbellek = uyelik.oturum_kullanici(b) if b else None
+        return self._k_onbellek
+
+    def _yonetici(self) -> bool:
+        k = self._kullanici()
+        return bool(k) and k.get("rol") == "yonetici"
+
+    def _cerez_yaz(self, belirtec: str | None) -> str:
+        ek = "; Secure" if (uyelik.GUVENLI_CEREZ or self._uzaktan()) else ""      # tünel https'dir
+        if belirtec is None:
+            return f"{uyelik.CEREZ_ADI}=; Path=/; Max-Age=0; HttpOnly; SameSite=Lax{ek}"
+        return f"{uyelik.CEREZ_ADI}={belirtec}; Path=/; Max-Age={uyelik.OTURUM_SURESI}; HttpOnly; SameSite=Lax{ek}"
+
+    def _json_cerezli(self, veri, belirtec: str | None, kod=200):
+        b = json.dumps(veri, ensure_ascii=False, default=str).encode("utf-8")
+        self.send_response(kod)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Set-Cookie", self._cerez_yaz(belirtec))
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("Content-Length", str(len(b)))
+        self.end_headers()
+        self.wfile.write(b)
+
+    def _kapi(self, yontem: str, yol: str, q: dict) -> bool:
+        """True = istek durduruldu (cevap gönderildi)."""
+        karar = uyelik.erisim_karari(yontem, yol, q, self._kullanici(), self._korumali())
+        if karar is None and self._korumali():
+            karar = uyelik.deneme_karari(yol, q, self._kullanici())        # ücretsiz deneme: maç başına hak
+        if karar is None:
+            return False
+        kod, mesaj = karar
+        if kod == 401 and not yol.startswith("/api/"):
+            self.send_response(302)
+            self.send_header("Location", "/tanitim" if yol == "/" else "/giris")
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+            return True
+        if kod == 403 and (yol == "/yonetim" or yol.startswith("/yonetim/")):
+            self.send_response(302)
+            self.send_header("Location", "/")
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+            return True
+        self._json({"hata": mesaj, "ok": False, "mesaj": mesaj, "cevap": mesaj,
+                    "giris_gerekli": kod == 401, "abonelik_gerekli": kod == 402}, kod)
+        return True
+
+    def _uye_post(self, yol: str) -> bool:
+        if not yol.startswith("/api/uye/"):
+            return False
+        g = self._govde()
+        try:
+            if yol == "/api/uye/kayit":
+                # bilgisayarın kendisinden yapılan ilk kayıt yönetici olur; internetten gelen kayıt asla
+                # sunucuda (bilgisayar yokken) ilk yönetici, kurulumda belirlenen gizli KURULUM_KODU ile kaydolan kişidir
+                kod = os.environ.get("KURULUM_KODU", "")
+                kod_ok = len(kod) >= 16 and hmac.compare_digest(str(g.get("kurulum_kodu") or ""), kod)
+                uyelik.kayit_ol(g.get("eposta", ""), g.get("sifre", ""),
+                                ilk_yonetici=(self._yerel_mi() and not self._uzaktan()) or kod_ok,
+                                ip=self._istemci_ip(), davet=(g.get("davet") or None),
+                                yas_onay=bool(g.get("yas_onay")), pazarlama_izni=bool(g.get("pazarlama_izni")))
+                b = uyelik.giris(g.get("eposta", ""), g.get("sifre", ""), self._istemci_ip())
+                self._json_cerezli({"ok": True}, b)
+            elif yol == "/api/uye/giris":
+                b = uyelik.giris(g.get("eposta", ""), g.get("sifre", ""), self._istemci_ip())
+                self._json_cerezli({"ok": True}, b)
+            elif yol == "/api/uye/cikis":
+                uyelik.cikis(self._belirtec())
+                self._json_cerezli({"ok": True}, None)
+            elif yol in ("/api/uye/profil", "/api/uye/sifre", "/api/uye/oturumlar", "/api/uye/hesap_kapat"):
+                k = self._kullanici()
+                if not k:
+                    self._json({"ok": False, "mesaj": "Devam etmek için giriş yapın.", "giris_gerekli": True}, 401)
+                elif yol == "/api/uye/profil":
+                    self._json({"ok": True, "mesaj": "Profiliniz kaydedildi.",
+                                "profil": uyelik.profil_guncelle(k["id"], g.get("profil") or {})})
+                elif yol == "/api/uye/sifre":
+                    b = uyelik.sifre_degistir(k["id"], g.get("eski", ""), g.get("yeni", ""))
+                    self._json_cerezli({"ok": True, "mesaj": "Şifreniz değişti; diğer cihazlardaki oturumlar kapatıldı."}, b)
+                elif yol == "/api/uye/oturumlar":
+                    n = uyelik.diger_oturumlari_kapat(k["id"], self._belirtec())
+                    self._json({"ok": True, "mesaj": f"{n} oturum kapatıldı." if n else "Başka açık oturum yok."})
+                else:
+                    uyelik.hesap_kapat(k["id"], g.get("sifre", ""))
+                    self._json_cerezli({"ok": True, "mesaj": "Hesabınız kapatıldı ve kişisel bilgileriniz silindi."}, None)
+            else:
+                self._json({"ok": False, "mesaj": "bulunamadı"}, 404)
+        except uyelik.UyelikHatasi as e:
+            self._json({"ok": False, "mesaj": str(e)}, 400)
+        return True
+
+    def _yonetim_ozet(self) -> dict:
+        from datetime import datetime as _dt
+        gun = pazarlama.yukle() or pazarlama.uret(davet=pazarlama.yonetici_davet_kodu())
+        with uyelik._kilit:
+            rs = uyelik.db().execute(
+                "SELECT k.id, k.eposta, k.rol, k.olusturma, k.aktif, d.eposta davet_eden, p.ad_soyad, p.telefon, "
+                "p.pazarlama_izni FROM kullanici k LEFT JOIN kullanici d ON d.id = k.davet_eden "
+                "LEFT JOIN profil p ON p.kullanici_id = k.id ORDER BY k.id DESC LIMIT 300").fetchall()
+        uyeler = []
+        for r in rs:
+            ab = uyelik.aktif_abonelik(r["id"])
+            dn = uyelik.deneme(r["id"])
+            durum = ("yönetici" if r["rol"] == "yonetici" else
+                     f"{ab['plan_ad']} → {ab['bitis_metin']}" if ab else "abonelik yok")
+            if not r["aktif"]:
+                durum = "kapatıldı"
+            uyeler.append({"eposta": r["eposta"], "kayit": _dt.fromtimestamp(r["olusturma"]).strftime("%d.%m.%Y"),
+                           "durum": durum, "davet_eden": r["davet_eden"], "ad_soyad": r["ad_soyad"] or "",
+                           "telefon": r["telefon"] or "", "izin": "evet" if r["pazarlama_izni"] else "hayır",
+                           "deneme": (f"{dn['kalan_analiz']}/{dn['toplam_analiz']} analiz · "
+                                      + ("aktif" if dn["aktif"] else "bitti")) if dn else "–"})
+        kod = pazarlama.yonetici_davet_kodu()
+        return {"rapor": pazarlama.rapor(), "gun": gun, "uyeler": uyeler, "planlar": uyelik.plan_listesi(),
+                "davet_kodu": kod, "link": pazarlama._link(kod)}
+
+    def _gonder_dosya(self, dosya: str, tur: str):
+        b = (KLASOR / dosya).read_bytes()
+        korumali = self._korumali()
+        if korumali and tur.startswith("text/html") and dosya not in ("giris.html", "tanitim.html"):
+            b = b.replace(b"</head>", b'<script src="/uye.js" defer></script>\n</head>', 1)
+        self.send_response(200)
+        self.send_header("Content-Type", tur)
+        if korumali:
+            self.send_header("X-Content-Type-Options", "nosniff")
+            self.send_header("Referrer-Policy", "same-origin")
+            if tur.startswith("text/html"):
+                self.send_header("X-Frame-Options", "DENY")
+                self.send_header("Cache-Control", "no-store")
+        self.send_header("Content-Length", str(len(b)))
+        self.end_headers()
+        self.wfile.write(b)
+
     def do_GET(self):
+        self.__dict__.pop("_k_onbellek", None)          # kullanıcı her istekte yeniden okunur
         u = urlparse(self.path)
         q = {k: v[0] for k, v in parse_qs(u.query).items()}
         try:
+            if self._kapi("GET", u.path, q):
+                return
             if u.path == "/" or u.path in STATIK:
                 dosya, tur = STATIK.get(u.path, ("arayuz.html", "text/html; charset=utf-8"))
-                b = (KLASOR / dosya).read_bytes()
-                self.send_response(200)
-                self.send_header("Content-Type", tur)
-                self.send_header("Content-Length", str(len(b)))
-                self.end_headers()
-                self.wfile.write(b)
+                self._gonder_dosya(dosya, tur)
+            elif u.path == "/api/uye/ben":
+                self._json(uyelik.ben(self._kullanici(), self._korumali()))
+            elif u.path == "/api/tunel/nabiz":
+                self._json({"kimlik": tunel.NABIZ})
+            elif u.path == "/api/tunel":
+                self._json({**tunel.durum(), "kurulu": bool(tunel.arac_yolu()),
+                            "yonetici_var": self._yonetici() or bool(uyelik.db().execute(
+                                "SELECT 1 FROM kullanici WHERE rol = 'yonetici' LIMIT 1").fetchone())})
+            elif u.path == "/api/uye/profil":
+                k = self._kullanici()
+                if not k:
+                    self._json({"hata": "Devam etmek için giriş yapın.", "giris_gerekli": True}, 401)
+                else:
+                    self._json(uyelik.hesap_ozeti(k))
+            elif u.path == "/api/uye/planlar":
+                self._json({"planlar": uyelik.plan_listesi(), "odeme_hazir": False,
+                            "iletisim": os.getenv("ILETISIM", "").strip() or None})
+            elif u.path == "/api/tanitim":
+                self._json({"vitrin": pazarlama.vitrin(), "planlar": uyelik.plan_listesi(), "bonus": uyelik.bonus_ayar(),
+                            "iletisim": os.getenv("ILETISIM", "").strip() or None})
+            elif u.path == "/api/reklam":
+                self._json({"kartlar": pazarlama.reklam_kartlari()})
+            elif u.path == "/api/yonetim/ozet":
+                self._json(self._yonetim_ozet())
             elif u.path == "/api/durum":
-                self._json({"surum": SURUM,"api_football": maskele(config.API_FOOTBALL_KEY),
-                            "anthropic": maskele(config.ANTHROPIC_API_KEY),
-                            "telefon_adresi": f"http://{yerel_ip()}:{PORT}",
-                            "bu_bilgisayar": self._yerel_mi()})
+                if self._korumali() and not self._yonetici():   # anahtar ipuçları ve iç adres yalnız yöneticiye
+                    self._json({"surum": SURUM, "cok_kullanici": True})
+                    return
+                d = {"surum": SURUM, "api_football": maskele(config.API_FOOTBALL_KEY),
+                     "anthropic": maskele(config.ANTHROPIC_API_KEY),
+                     "telefon_adresi": f"http://{yerel_ip()}:{PORT}",
+                     "bu_bilgisayar": self._yerel_mi() and not self._uzaktan()}
+                if uyelik.cok_kullanici() and _api is not None:
+                    d["api_cagri"] = _api.istek_sayisi
+                    d["onbellekten"] = _api.onbellekten
+                self._json(d)
             elif u.path == "/api/canli":
                 lig = int(q["lig"]) if q.get("lig") else None
                 self._json({"maclar": [analyzer.mac_ozeti(f) for f in api().canli_maclar(lig)],
@@ -292,6 +512,8 @@ class H(BaseHTTPRequestHandler):
                     oz_denetim.arkaplanda(lambda: api() if config.API_FOOTBALL_KEY else None, "elle")
                 self._json(oz_denetim.son())
             elif u.path == "/api/analiz":
+                if self._kullanici():
+                    uyelik.kullanim_yaz(self._kullanici()["id"], "analiz")
                 self._json(analyzer.mac_analizi(api(), int(q["id"]), oyuncular=True))
             else:
                 self._json({"hata": "bulunamadı"}, 404)
@@ -301,10 +523,40 @@ class H(BaseHTTPRequestHandler):
 
     def do_POST(self):
         global _api, _ajan
-        yol = urlparse(self.path).path
+        self.__dict__.pop("_k_onbellek", None)
+        u = urlparse(self.path)
+        yol = u.path
         try:
+            if self._kapi("POST", yol, {k: v[0] for k, v in parse_qs(u.query).items()}):
+                return
+            if self._uye_post(yol):
+                return
+            if self._kullanici() and yol in uyelik.CLAUDE_YOLLARI:      # Claude kullanımı kişi başı sayılır
+                uyelik.kullanim_yaz(self._kullanici()["id"], uyelik.CLAUDE_YOLLARI[yol])
+            if yol == "/api/yonetim/uret":
+                return self._json({"ok": True, "gun": pazarlama.uret(davet=pazarlama.yonetici_davet_kodu())})
+            if yol == "/api/yonetim/abonelik":
+                g = self._govde()
+                try:
+                    k = uyelik.kullanici_eposta(g.get("eposta", ""))
+                    if not k:
+                        return self._json({"ok": False, "mesaj": "Bu e-posta ile kayıtlı üye yok."})
+                    a = uyelik.abonelik_ekle(k["id"], g.get("plan", ""), kaynak="elle")
+                except uyelik.UyelikHatasi as e:
+                    return self._json({"ok": False, "mesaj": str(e)})
+                from datetime import datetime as _dt
+                return self._json({"ok": True, "mesaj": f"{k['eposta']}: {uyelik.PLANLAR[g['plan']]['ad']} abonelik tanımlandı, "
+                                                        f"bitiş {_dt.fromtimestamp(a['bitis']).strftime('%d.%m.%Y %H:%M')}."})
+            if yol in ("/api/tunel/ac", "/api/tunel/kapat"):
+                if self._uzaktan() and not self._yonetici():     # kapı zaten engeller; ikinci kilit
+                    return self._json({"ok": False, "mesaj": "Yalnızca bu bilgisayardan."}, 403)
+                if not self._uzaktan() and not self._yerel_mi():
+                    return self._json({"ok": False, "mesaj": "Yalnızca bu bilgisayardan."}, 403)
+                return self._json(tunel.ac(PORT) if yol.endswith("/ac") else tunel.kapat())
             if yol == "/api/ayarlar":
-                if not self._yerel_mi():   # anahtarlar yalnızca bilgisayarın kendisinden değiştirilebilir
+                # tek kişilik modda anahtarlar yalnızca bilgisayarın kendisinden değiştirilebilir;
+                # çok kullanıcılı modda (vekil arkasında herkes 'yerel' görünür) kapı yalnız yöneticiye izin verir
+                if not self._korumali() and not self._yerel_mi():
                     return self._json({"ok": False, "mesaj": "Güvenlik için anahtarlar sadece bilgisayardan değiştirilebilir."})
                 g = self._govde()
                 af = g.get("api_football")
@@ -480,7 +732,13 @@ def otomatik_yeniden_baslat(srv):
                 pass
             if os.environ.get("MAC_ANALIST_BAT") == "1":
                 os._exit(3)            # BASLAT.bat bu kodu görünce programı yeni sürümle tekrar açar
-            print("Yeni sürüm için programı BASLAT.bat ile yeniden açın.")
+            # BASLAT.bat dışında açıldıysa (ör. doğrudan python ile) kendini yeni sürümle yeniden aç; kapanıp kalmasın
+            try:
+                import subprocess, sys
+                ortam = dict(os.environ, MAC_ANALIST_YENIDEN="1")
+                subprocess.Popen([sys.executable] + sys.argv, env=ortam, cwd=str(Path(__file__).parent))
+            except Exception as e:
+                print("Yeniden açılamadı:", e, "— programı BASLAT.bat ile açın.")
             os._exit(0)
 
 
@@ -498,7 +756,7 @@ if __name__ == "__main__":
     srv = None
     for _ in range(20):                 # yeniden başlatmada port birkaç saniye meşgul kalabilir
         try:
-            srv = ThreadingHTTPServer(("0.0.0.0", PORT), H)   # ev ağındaki telefonlar da bağlanabilsin
+            srv = ThreadingHTTPServer((os.getenv("HOST", "0.0.0.0"), PORT), H)   # ev ağındaki telefonlar da bağlanabilsin (sunucuda HOST=127.0.0.1)
             break
         except OSError:
             time.sleep(0.5)
@@ -512,11 +770,19 @@ if __name__ == "__main__":
     if config.API_FOOTBALL_KEY:
         import istatistik
         threading.Thread(target=istatistik.dongu, args=(api,), daemon=True).start()
+    threading.Thread(target=pazarlama.dongu, daemon=True).start()      # 📣 pazarlama ajanları (saatte bir)
+    try:
+        tunel.otomatik(PORT)            # 🌍 her yerden erişim açık bırakıldıysa yeniden bağlan
+        threading.Thread(target=tunel.saglik_dongusu, args=(PORT,), daemon=True).start()   # kopan tüneli yeniden açar
+    except Exception:
+        traceback.print_exc()
     adres = f"http://localhost:{PORT}"
     print(f"Maç Analist arayüzü açık: {adres}")
     print(f"📱 Telefondan (aynı Wi-Fi): http://{yerel_ip()}:{PORT}")
     print("Kapatmak için bu pencereyi kapatın ya da Ctrl+C.")
-    if not yeniden:
+    if uyelik.cok_kullanici():
+        print("👥 Çok kullanıcılı mod açık: giriş ve abonelik zorunlu (yönetim: python uyelik.py)")
+    elif not yeniden:
         threading.Timer(1.0, lambda: webbrowser.open(adres)).start()
     else:
         print(f"✅ Yeni sürüm ({SURUM}) çalışıyor. Tarayıcı sayfası kendini yenileyecek.")

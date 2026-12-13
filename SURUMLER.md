@@ -1,5 +1,93 @@
 # Sürüm Notları
 
+## 2026.12.13-60
+- ☁️ Sunucuya taşıma hazırlığı: bilgisayar kapalıyken de sitenin açık kalması için `sunucu/kur.sh` kurulum betiği eklendi (Oracle Cloud ücretsiz sanal makine; Ubuntu + otomatik HTTPS + GitHub'dan 10 dakikada bir güncelleme).
+- Sunucuda ilk yönetici, kurulumda belirlenen gizli kurulum koduyla kaydolan kişi olur (`/giris?kayit=1&kurulum=…`). Kod yalnızca hiç yönetici yokken işe yarar.
+- Program `HOST` ayarıyla yalnız sunucunun içinden dinleyebilir; pazarlama paylaşımları tünel yokken site adresini (`SITE_ADRESI`) kullanır.
+
+## 2026.12.13-59
+- 🛟 Program kendiliğinden kapanıp kalmıyor. 16:35 civarında sunucu kapanmış, tünel ayakta kaldığı için telefonda "502 Geçersiz ağ geçidi" görünmüştü.
+  - BASLAT.bat: program hangi sebeple kapanırsa kapansın 10 saniye sonra yeniden açılır (pencereyi kapatmak tamamen durdurur).
+  - BASLAT.bat dışında açıldığında da güncelleme sonrası kendini yeniden açar; önceden kapanıp kalıyordu.
+- Tünel bilgisayardaki programa 127.0.0.1 üzerinden bağlanır (önce IPv6 ::1 deneniyordu).
+
+## 2026.12.13-58
+- 🌍 Tünel artık kendini kontrol ediyor: 2 dakikada bir internetteki adresin gerçekten bu programa ulaştığına bakılır; üst üste 2 kez ulaşılamazsa tünel kendiliğinden yeniden açılır. (12.13'te adres düşmüştü ama ekranda "açık" görünüyordu.)
+- Yeniden açılınca adres değişir; yeni adres yönetim panelinde, telefon bölümünde ve pazarlama paylaşımlarında otomatik görünür. Panelde son kontrol saati ve kaç kez yeniden açıldığı yazar.
+
+## 2026.12.13-57
+- 🎬 Video stüdyosu (`/yonetim/video`, yalnız yönetici; Yönetim → "Video stüdyosunu aç"). Günün gerçek verisiyle Instagram ve X için hareketli video üretir ve indirir. Ek program gerekmez; video tarayıcıda çizilip kaydedilir.
+  - Şablonlar: günlük özet (karne, son 7 gün kalibrasyonu, günün ücretsiz analizi, ücretsiz deneme), dünün karnesi (tutan ve tutmayanlar), günün analizi ve "değer nedir".
+  - Biçimler: dikey 1080×1920 (Reels, Hikâye, X) ve kare 1080×1080 (gönderi). Süre 15-20 saniye.
+  - MP4 (H.264): Instagram ve X'e doğrudan yüklenir. Tarayıcı MP4 kaydedemiyorsa uyarı çıkar.
+  - Her sahnede "GERÇEK VERİ" ya da "ÖRNEK" etiketi; altta sürekli "18+ · Kazanç vaadi yoktur · Geçmiş sonuçlar gelecekteki kazancı göstermez". Son sahnede davet kodu ve site bağlantısı (tünel açıksa).
+- Test: video stüdyosu üyeye kapalı, yöneticiye açık.
+
+## 2026.12.13-56
+- 🎞 Giriş ve tanıtım sayfasında dönen, görselli ve animasyonlu tanıtım kartları (`reklam.js`; veri `pazarlama.reklam_kartlari`, `/api/reklam`). Her açılışta bir sonraki karttan başlar ve 7 saniyede bir döner. İmleç üstündeyken durur, telefonda kaydırılabilir, "hareketi azalt" tercihinde kendiliğinden dönmez.
+  - Kartlar: bir günün eksiksiz karnesi (yüzde halkası ve modelin beklediği işaret), son 7 günde "söylediğimiz ve olan" çubukları, bugünün ücretsiz analizi, son sonuçlananlar (zaman sırasıyla, ayıklamadan), değer nedir, kasa disiplini, ücretsiz deneme.
+  - Rakamlar yalnızca tahmin defterinden gelir ("GERÇEK VERİ" etiketi). Anlatım amaçlı rakamlar "ÖRNEK" diye işaretlidir. Her kartta "18+ · Geçmiş sonuçlar gelecekteki kazancı göstermez" notu var. Gizli ya da bilinçaltı mesaj ve kazanç vaadi yok (yasak ifadeler kodla engellenir).
+- Telefonda giriş formu önce, kartlar altında. Kart sınıfları önekli: sayfanın kendi stilleriyle çakışmıyor.
+- Testler: kart rakamlarının defterle aynı olması, örnek etiketleri, tutmayanların gösterilmesi, yasak ifade ve 18+ notu, giriş yapmamış ziyaretçinin kartlara erişimi.
+
+## 2026.12.13-55
+- 👤 Üyelik paneli **Hesabım** (`/hesabim`; üye şeridindeki e-postaya ya da ⚙ menüsünde "👤 Hesabım"a tıklayınca açılır). Aboneliği olmayan üye de girebilir. Bölümler:
+  - **Hesap bilgileri:** e-posta, üyelik tarihi, durum (yönetici / abone / ücretsiz deneme / abonelik yok), bugünkü kullanım.
+  - **Abonelik:** aktif plan ve bitişi, deneme hakkı, planlar, abonelik geçmişi (plan, tarih, kaynak, liste fiyatı).
+  - **Profil:** ad soyad, görünen ad, telefon, şehir, favori takım, doğum yılı, iletişim izni. Hepsi üye veritabanında yeni `profil` tablosunda.
+  - **Davet:** kod, bağlantı, davet edilen ve kazanılan ödül sayısı.
+  - **Güvenlik:** şifre değiştirme (mevcut şifre ister; bütün eski oturumlar kapanır), diğer cihazlardan çıkış, bu cihazdan çıkış.
+  - **Hesabı kapat:** şifreyle onaylanır. Kişisel bilgiler silinir, e-posta anonimleşir. Abonelik kayıtları kişiyle bağı koparılmış olarak kalır. Yönetici hesabı buradan kapatılamaz.
+- Doğrulama: telefon biçimi, doğum yılı (18 yaş altı kabul edilmez), alan başına en fazla 80 karakter. Bilinmeyen alan (ör. rol) yazılamaz.
+- Kayıt formu: "18 yaşından büyüğüm" onayı zorunlu, onay zamanı kaydedilir. "Kampanyalardan haberdar olmak istiyorum" izni isteğe bağlı; verildiği ya da geri alındığı zaman kaydedilir. Yönetim panelindeki üye listesinde ad, telefon ve iletişim izni görünür.
+- Gizlilik: üye veritabanında `secure_delete` açık ve hesap kapatılınca günlük dosyası (`-wal`) temizleniyor. Silinen e-posta, ad ve telefon diskte iz bırakmıyor. Test, bu düzeltme olmadan e-postanın günlük dosyasında kaldığını gösterdi.
+- Testler: profil kaydı ve doğrulama, izin zamanı, yaş onayı, şifre değişince oturumların kapanması, hesap kapatmada iz kalmaması, aboneliği olmayan üyenin Hesabım'a girebilmesi ve profilinin veritabanına yazılması (toplam 113).
+
+## 2026.12.13-54
+- Düzeltme: "🔍 Takım ara" kutusunda e-posta adresi çıkmaya devam ediyordu. Kök neden: aynı sayfadaki API anahtarı kutuları "şifre" türündeydi, tarayıcı bu yüzden sayfayı giriş formu ve arama kutusunu "kullanıcı adı" sanıyordu. Anahtar kutuları artık şifre türü değil (yazılan yine noktalarla gizlenir). Arama kutusu tarayıcı otomatik doldurmasına kapalı. Kutuya @ içeren bir değer düşerse anında siliniyor.
+
+## 2026.12.13-53
+- 💳 Fiyatlar (varsayılan; `.env`'de `FIYAT_*` ile değişir): günlük 34,99 ₺ · haftalık 159,99 ₺ · **aylık 299,99 ₺** (öne çıkan) · yıllık 2.299,99 ₺. Benzer veri temelli analiz uygulamalarının (iTahmin haftalık 249,99 / aylık 449,99 / yıllık 2.499,99; BetterBet haftalık 99,99 / aylık 229,99; YZ Futbol aylık 299) ortalamasının biraz altı. Uzun plan günlük maliyette her zaman daha ucuz.
+- 🎁 Hoş geldin bonusu, API kotası düşünülerek sınırlı: yeni üyeye 3 gün içinde 10 maç analizi ve günde 3 sohbet (`BONUS_GUN`, `BONUS_ANALIZ`, `BONUS_SOHBET`).
+  - Hak maç başına düşer: aynı maçı tekrar açmak ve sayfanın kendini yenilemesi hak harcamaz. Listeler deneme süresince açık.
+  - Aynı yerden 30 gün içinde ikinci bonus verilmez; IP'nin kendisi değil tuzlu özeti saklanır.
+  - API-Football'da günlük kalan istek `API_YEDEK`'in (40) altına inerse deneme üyeleri o gün durur; yönetici ve aboneler etkilenmez.
+- 🤝 Davet: her üyenin davet bağlantısı var (şeritte "Davet et"). Davetle gelen +5 analiz alır; davet eden, davet ettiği kişinin ilk aboneliğinde +3 gün kazanır (bir kez).
+- 📣 Pazarlama ajanları (`pazarlama.py`, saatte bir çalışır). Hepsi yalnız gerçek veriyle çalışır, uydurma sonuç ve "garanti" vaadi üretmez, her paylaşımda 18+ notu var:
+  - **Vitrin:** tanıtım sayfasındaki karne (kaynak başına isabet, beklenen ve örnek sayısı; son sonuçlananlar, kazanan ve kaybeden birlikte).
+  - **İçerik:** her gün X (280 karakter), Instagram ve Telegram metinleri: günün ücretsiz analizi, dünün karnesi (tutmayanlar önce gösterilir), nasıl çalışır.
+  - **Dönüşüm:** üyeye durumuna göre teklif (deneme bitiyor, deneme bitti, abonelik bitiyor).
+  - **Rapor:** kayıt, deneme, denemeden aboneye geçiş, aktif abone, tahmini aylık gelir, son 30 gün ciro, API kullanımı.
+- 🌐 Tanıtım sayfası (`/tanitim`, herkese açık): internetten gelen ziyaretçi artık önce bunu görür.
+- 🛠 Yönetim paneli (`/yonetim`, yalnız yönetici; ⚙ menüsünde "📣 Yönetim ve pazarlama"): rapor, kopyalanmaya hazır paylaşımlar, tanıtım bağlantısı, fiyatlar, üye listesi ve tek tıkla abonelik tanımlama.
+- Düzeltme: internetten giren üyede sayfa, gizlenen anahtar bilgisini "anahtar girilmemiş" sanıp listeyi boşaltıyor ve ayarlar penceresini açıyordu.
+- Testler: deneme hakkı, aynı yerden ikinci bonus, kota koruması, davet ödülü, fiyat sırası, paylaşım kuralları (yasak ifade, 18+, 280 karakter, tutmayanların gösterilmesi), rapor, yönetim yetkisi.
+
+## 2026.12.13-52
+- Düzeltme: hesap açıldıktan sonra tarayıcı e-posta adresini "🔍 Takım ara" kutusuna otomatik dolduruyordu; liste o "takımı" aradığı için Bülten'de hiç maç görünmüyordu. Arama kutusu artık tarayıcı ve şifre yöneticisi otomatik doldurmasına kapalı. Kutuya yine de e-posta düşerse (takım adında @ olmaz) kendiliğinden temizleniyor. Giriş formundaki alanlar "kullanıcı adı / şifre" olarak işaretlendi; tarayıcı e-postayı doğru yere kaydeder.
+
+## 2026.12.13-51
+- 🌍 Her yerden erişim (başka Wi-Fi, mobil veri), ücretsiz: ⚙ → 📱 Telefondan aç → "Başka Wi-Fi'dan ya da mobil veriden" → **Aç**. Cloudflare'in ücretsiz hızlı tüneli (`tunel.py`) uygulamaya bir `https://….trycloudflare.com` adresi verir.
+  - cloudflared programı yoksa Cloudflare'in resmi GitHub sürümünden `veri/araclar/` içine bir kez indirilir.
+  - Program güncellenip yeniden başlasa da tünel açık kalır ve aynı adres kullanılır. Tünel kapatılıp yeniden açılırsa adres değişir.
+- 🔒 İnternetten (tünel ya da başka bir vekil üzerinden) gelen her istek, `COK_KULLANICI` kapalı olsa bile giriş ve abonelik kapısından geçer. İstek, Cloudflare'in eklediği ve dışarıdan silinemeyen başlıklardan tanınır. Bilgisayarın kendisinden kullanım eskisi gibi girişsizdir.
+  - Bilgisayardan açılan ilk hesap (henüz yönetici yoksa) otomatik yönetici olur. İnternetten açılan hesap hiçbir zaman otomatik yönetici olmaz.
+  - Tünelden gelen istek "bu bilgisayar" sayılmaz: anahtar ayarları ve tünel düğmeleri yalnız bilgisayarda ya da yönetici hesabında açılır.
+  - Tünel https olduğu için oturum çerezi orada Secure. Hatalı giriş sınırı ziyaretçinin gerçek adresine göre işler.
+- `.gitignore`: üye veritabanı (şifre özetleri), tünel durumu ve indirilen araçlar GitHub'a gitmez.
+- Testler: tünelden gelen isteğin korunması, internetten kaydın yönetici olamaması, ilk yerel hesabın yönetici olması, tünel adresinin okunması (toplam 100 test).
+
+## 2026.12.13-50
+- 👥 Çok kullanıcılı mod (site olarak yayın için ilk adım). `.env`'de `COK_KULLANICI=1` ile açılır. **Varsayılan kapalı:** bilgisayardaki tek kişilik kullanım hiç değişmez.
+  - Kullanıcı girişi (`/giris`): e-posta ve şifreyle kayıt ve giriş. Şifreler PBKDF2-SHA256 (600.000 tur, kişiye özel tuz) ile saklanır. Oturum çerezi HttpOnly ve SameSite=Lax; veritabanına çerezin kendisi değil özeti yazılır. Art arda yanlış girişe 15 dakikalık sınır var.
+  - Abonelik planları: günlük, haftalık, aylık, yıllık. Erken yenilemede gün kaybolmaz (yeni dönem eskisinin bitişinden başlar). Aynı ödeme numarası iki kez işlenmez. Çevrim içi ödeme henüz yok; abonelik şimdilik yönetici tarafından tanımlanıyor: `python uyelik.py abonelik <eposta> <plan>`.
+  - Erişim kapısı: giriş yoksa sayfalar giriş ekranına yönlendirir. Abonelik yoksa analiz uçları 402 döner ve sayfada plan bandı çıkar. Anahtar değiştirme, ortak dosyalara yazma, kişisel kupon listeleri ve API kotası harcayan elle yeniden hesaplatma (zorla/çalıştır/başlat/hazırla) yalnız yöneticiye açık.
+  - Kullanım sayacı: kişi başı günlük analiz, sohbet ve görüntü okuma sayılır. Claude kullanan uçlara günlük sınır uygulanır (`SOHBET_GUNLUK_SINIR`, varsayılan 30).
+  - API anahtarları yalnız sunucuda kalır. Üyelere `/api/durum`'da anahtar ipucu ve iç ağ adresi gösterilmez. Çok kullanıcılı modda anahtarlar yalnız yönetici hesabından değiştirilebilir (vekil arkasında "yerel bilgisayar" kontrolü güvenilmez olduğu için).
+- ⚡ Ortak önbellek (`api_football.py`): aynı veriyi aynı anda isteyen kullanıcılar için API'ye tek çağrı gider, ötekiler onun sonucunu bekler. Önbellek boyutu sınırlı. Yönetici `/api/durum`'da API çağrısı ve önbellekten karşılanan istek sayısını görür. Model ve olasılık hesapları değişmedi.
+- Sunucu portu `PORT` ortam değişkeniyle değiştirilebilir (barındırma servisleri için). Varsayılan 8765.
+- Yeni testler (`test_uyelik.py`, 15 test): şifre, oturum, deneme sınırı, abonelik zinciri, erişim kapısı tablosu, gerçek HTTP akışı (yönlendirme, çerez, 401/402/403), kapalı modda eski davranış, eşzamanlı istekte tek API çağrısı, önbellek sınırı.
+
 ## 2026.12.12-49
 - Tüm sistem tarandı: Paderborn hatasının (eşitlikte ev sahibini "daha olası" yazma) iki kopyası daha bulundu ve düzeltildi. Biri canlı sohbetteki, diğeri sayfadaki İlk Yarı kartındaki "gol olursa büyük ihtimalle X atar" etiketiydi. Artık bütün taraf etiketleri tek bir ortak kurala (`etiket.py`) bağlı: fark %10'dan küçükse taraf seçilmez, iki pay birlikte gösterilir.
 - "En olası sonuç" ve piyasa "favori" ifadeleri, ilk iki seçenek arasında 3 puandan az fark varsa "neredeyse eşit / net favori yok" der.

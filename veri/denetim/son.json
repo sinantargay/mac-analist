@@ -1,15 +1,15 @@
 {
  "tarih": "2026-12-13",
- "zaman": "2026-12-13T10:07:43",
+ "zaman": "2026-12-13T10:37:31",
  "neden": "elle",
- "surum": "2026.12.12-49",
- "sure_sn": 19,
+ "surum": "2026.12.13-50",
+ "sure_sn": 42,
  "hata": 0,
  "uyari": 0,
  "adimlar": [
   {
    "ad": "Kod ve testler",
-   "sonuc": "42 dosya derlendi · 82 test geçti · canlı analiz tamam: 10 sinyal, 7 oran grubu · maç önü analiz tamam: 24 oran grubu, yarı pazarları oranlı · maç öncesi yorum tamam: 4 bölüm, karar=pas · sürüm 2026.12.12-49 · HTML dosyaları dengeli · testler gerçek karne ve deftere yazmadı",
+   "sonuc": "44 dosya derlendi · 97 test geçti · canlı analiz tamam: 10 sinyal, 7 oran grubu · maç önü analiz tamam: 24 oran grubu, yarı pazarları oranlı · maç öncesi yorum tamam: 4 bölüm, karar=pas · sürüm 2026.12.13-50 · HTML dosyaları dengeli · testler gerçek karne ve deftere yazmadı",
    "sorun": 0
   },
   {

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maç Analist · Olasılık temelli futbol analizi</title>
+<meta name="description" content="Her maç için olasılık, piyasa oranıyla karşılaştırma ve herkese açık karne. Yeni üyeye ücretsiz analiz.">
+<link rel="icon" href="/icon-192.png">
+<meta name="theme-color" content="#0b3a82">
+<style>
+  :root{--bg:#eef3fa;--panel:#fff;--line:#d6e0ee;--txt:#0d1b33;--mut:#5a6b85;--lac:#0b3a82;--lac2:#0f4fa8;--yes:#15803d;--red:#d92d20;--sari:#b7791f}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--lac2)}
+  .kahraman{background:linear-gradient(135deg,#0b3a82,#1f6fd6);color:#fff;padding:44px 20px 52px}
+  .ic{max-width:980px;margin:0 auto}
+  .ust{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px}
+  .logo img{width:32px;height:32px;border-radius:8px}
+  .ust a{color:#fff;font-weight:600;text-decoration:none;border:1px solid #ffffff66;padding:7px 14px;border-radius:999px}
+  h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:0 0 14px;max-width:720px}
+  .alt{font-size:18px;color:#dbe7fb;max-width:640px;margin:0 0 24px}
+  .cta{display:inline-block;background:#fff;color:var(--lac);font-weight:800;padding:14px 22px;border-radius:12px;text-decoration:none;font-size:17px}
+  .cta-not{color:#c9d8f0;font-size:14px;margin-top:10px}
+  section{padding:40px 20px}
+  h2{font-size:26px;margin:0 0 6px}
+  .aciklama{color:var(--mut);margin:0 0 22px}
+  .izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+  .kart{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .kart h3{margin:0 0 6px;font-size:17px}
+  .kart p{margin:0;color:var(--mut);font-size:15px}
+  table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+  th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
+  th{background:#f2f6fc;color:var(--mut);font-weight:600;font-size:13px}
+  td.say{text-align:right;font-variant-numeric:tabular-nums}
+  .ok{color:var(--yes);font-weight:700}.yok{color:var(--red);font-weight:700}
+  .plan{position:relative}
+  .plan .fiyat{font-size:28px;font-weight:800;margin:6px 0 2px}
+  .plan .gun{color:var(--mut);font-size:14px}
+  .plan.one{border:2px solid var(--lac2)}
+  .rozet{position:absolute;top:-11px;right:14px;background:var(--lac2);color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px}
+  .uyari{background:#fff8e6;border:1px solid #f1d38a;border-radius:12px;padding:14px 16px;color:#6b4e0e;font-size:14px}
+  footer{padding:30px 20px 50px;color:var(--mut);font-size:13px;text-align:center}
+  .tablo-kap{overflow-x:auto}
+</style>
+</head>
+<body>
+<header class="kahraman">
+  <div class="ic">
+    <div class="ust">
+      <div class="logo"><img src="/icon-192.png" alt="">Maç Analist</div>
+      <a href="/giris" id="girisLink">Giriş yap</a>
+    </div>
+    <h1>Maçı hisle değil, olasılıkla oku.</h1>
+    <p class="alt">Her maç için gol, korner, kart ve sonuç olasılıkları; piyasa oranıyla karşılaştırma ve değer yoksa açıkça "pas".
+      Canlı maçta xG ve şutlarla anlık güncelleme.</p>
+    <a class="cta" id="ctaUst" href="/giris?kayit=1">Ücretsiz dene</a>
+    <div class="cta-not" id="bonusNot"></div>
+  </div>
+</header>
+
+<section><div class="ic">
+  <h2>Ne sunar?</h2>
+  <p class="aciklama">Bahis oynatmaz; analiz eder. Karar sizindir.</p>
+  <div class="izgara">
+    <div class="kart"><h3>📊 Maç öncesi analiz</h3><p>1X2, Alt/Üst, KG, İY/MS, korner ve kart olasılıkları. Sakat-cezalı, hava, zemin ve hakem kontrol listesi.</p></div>
+    <div class="kart"><h3>⏱ Canlı sinyaller</h3><p>Skor, xG, şut ve tempoyla dakika dakika güncellenen olasılıklar; "şu an ne mantıklı?"</p></div>
+    <div class="kart"><h3>💰 Değer ve kasa</h3><p>Olasılık oranın ima ettiğinden yüksekse "değer". Önerilen tutar kasanın en fazla %2'si.</p></div>
+    <div class="kart"><h3>📒 Açık karne</h3><p>Her tahmin maçtan önce deftere yazılır, bitince otomatik sonuçlanır. Kaybedenler silinmez.</p></div>
+  </div>
+</div></section>
+
+<section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="ic">
+  <h2>Karne: söylediğimiz ve olan</h2>
+  <p class="aciklama" id="karneNot"></p>
+  <div class="tablo-kap"><table id="karne"><thead><tr><th>Kaynak</th><th class="say">Sonuçlanan</th><th class="say">Tutan</th><th class="say">Modelin beklediği</th></tr></thead><tbody></tbody></table></div>
+  <h3 style="margin:26px 0 10px">Son sonuçlananlar</h3>
+  <div class="tablo-kap"><table id="son"><thead><tr><th>Tarih</th><th>Maç</th><th>Seçim</th><th class="say">Olasılık</th><th>Sonuç</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section><div class="ic">
+  <h2>Planlar</h2>
+  <p class="aciklama" id="planNot">Erken yenilemede gün kaybolmaz: yeni dönem eskisinin bitişinden başlar.</p>
+  <div class="izgara" id="planlar"></div>
+  <p style="margin-top:22px;text-align:center"><a class="cta" style="background:var(--lac2);color:#fff" id="ctaAlt" href="/giris?kayit=1">Ücretsiz dene</a></p>
+</div></section>
+
+<section><div class="ic">
+  <div class="uyari">18 yaşından küçükler kullanamaz. Maç Analist bir analiz aracıdır; bahis oynatmaz ve kazanç vaat etmez.
+    Her analiz bir olasılıktır ve yanılabilir. Kaybetmeyi göze alamayacağınız parayla oynamayın; yalnızca yasal ve lisanslı
+    platformları kullanın.</div>
+</div></section>
+<footer>© Maç Analist</footer>
+
+<script>
+const $ = s => document.querySelector(s);
+const davet = new URLSearchParams(location.search).get("davet") || "";
+const kayitLink = "/giris?kayit=1" + (davet ? "&davet=" + encodeURIComponent(davet) : "");
+$("#ctaUst").href = kayitLink; $("#ctaAlt").href = kayitLink;
+function hucre(tr, metin, sinif){ const td = document.createElement("td"); td.textContent = metin; if (sinif) td.className = sinif; tr.appendChild(td); return td; }
+const yuzde = x => x == null ? "–" : "%" + Math.round(x * 100);
+fetch("/api/tanitim").then(r => r.json()).then(d => {
+  const b = d.bonus || {};
+  $("#bonusNot").textContent = `Kayıt olana ${b.gun} gün içinde ${b.analiz} maç analizi ücretsiz. Kart bilgisi istenmez.`
+    + (davet ? ` Davetle gelene +${b.davet_ek_analiz} analiz.` : "");
+  const v = d.vitrin || {};
+  $("#karneNot").textContent = v.not || "";
+  const tb = $("#karne tbody");
+  (v.kaynaklar || []).forEach(k => { const tr = document.createElement("tr");
+    hucre(tr, k.ad); hucre(tr, k.sonuclanan, "say"); hucre(tr, yuzde(k.isabet), "say"); hucre(tr, yuzde(k.beklenen), "say"); tb.appendChild(tr); });
+  if (!(v.kaynaklar || []).length){ const tr = document.createElement("tr"); hucre(tr, "Karne yeni başladı; yeterli sonuç birikince burada görünecek.").colSpan = 4; tb.appendChild(tr); }
+  const ts = $("#son tbody");
+  (v.son || []).forEach(k => { const tr = document.createElement("tr");
+    hucre(tr, k.tarih.split("-").reverse().join(".")); hucre(tr, k.mac); hucre(tr, k.secim); hucre(tr, yuzde(k.olasilik), "say");
+    hucre(tr, k.sonuc === "kazandi" ? "✅ Tuttu" : "❌ Tutmadı", k.sonuc === "kazandi" ? "ok" : "yok"); ts.appendChild(tr); });
+  const pl = $("#planlar");
+  (d.planlar || []).forEach(p => {
+    const k = document.createElement("div"); k.className = "kart plan" + (p.one_cikan ? " one" : "");
+    if (p.one_cikan){ const r = document.createElement("div"); r.className = "rozet"; r.textContent = "En çok tercih edilen"; k.appendChild(r); }
+    const h = document.createElement("h3"); h.textContent = p.ad; k.appendChild(h);
+    const f = document.createElement("div"); f.className = "fiyat"; f.textContent = p.fiyat; k.appendChild(f);
+    const g = document.createElement("div"); g.className = "gun"; g.textContent = `${p.gun} gün · günü ${p.gunluk_maliyet}`; k.appendChild(g);
+    pl.appendChild(k);
+  });
+  if (d.iletisim) $("#planNot").textContent += " Ödeme ve sorular için: " + d.iletisim;
+}).catch(() => {});
+</script>
+</body>
+</html>

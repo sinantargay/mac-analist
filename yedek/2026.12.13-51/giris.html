@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maç Analist · Giriş</title>
+<link rel="icon" href="/icon-192.png">
+<meta name="theme-color" content="#0b3a82">
+<style>
+  :root{--bg:#eef3fa;--panel:#ffffff;--line:#d6e0ee;--txt:#0d1b33;--mut:#5a6b85;--lac:#0b3a82;--lac2:#0f4fa8;--red:#d92d20;--yesil:#15803d}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--bg);
+       font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--txt);padding:20px}
+  .kart{width:100%;max-width:400px;background:var(--panel);border:1px solid var(--line);border-radius:14px;
+        box-shadow:0 1px 2px #0b3a8214,0 6px 18px #0b3a8212;overflow:hidden}
+  .ust{background:var(--lac);color:#fff;padding:22px 24px}
+  .ust h1{margin:0;font-size:22px;display:flex;align-items:center;gap:10px}
+  .ust h1 img{width:30px;height:30px;border-radius:7px}
+  .ust p{margin:6px 0 0;color:#c9d8f0;font-size:14px}
+  .sekmeler{display:flex;border-bottom:1px solid var(--line)}
+  .sekmeler button{flex:1;padding:13px;border:0;background:none;font:inherit;font-weight:600;color:var(--mut);cursor:pointer;
+                   border-bottom:3px solid transparent}
+  .sekmeler button.aktif{color:var(--lac);border-bottom-color:var(--lac2)}
+  form{padding:22px 24px 24px;display:flex;flex-direction:column;gap:14px}
+  label{font-size:13px;font-weight:600;color:var(--mut);display:flex;flex-direction:column;gap:6px}
+  input{font:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:9px;color:var(--txt)}
+  input:focus{outline:2px solid var(--lac2);outline-offset:-1px;border-color:transparent}
+  .ana{padding:12px;border:0;border-radius:9px;background:var(--lac2);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+  .ana:disabled{opacity:.6;cursor:wait}
+  .mesaj{min-height:20px;font-size:14px;color:var(--red)}
+  .not{font-size:12.5px;color:var(--mut);margin:0}
+</style>
+</head>
+<body>
+<main class="kart">
+  <div class="ust">
+    <h1><img src="/icon-192.png" alt="">Maç Analist</h1>
+    <p>Olasılık temelli futbol analizi. Garanti yoktur; her öneri olasılığı ve riskiyle gösterilir.</p>
+  </div>
+  <div class="sekmeler" role="tablist">
+    <button type="button" id="tGiris" class="aktif" role="tab" aria-selected="true">Giriş yap</button>
+    <button type="button" id="tKayit" role="tab" aria-selected="false">Kayıt ol</button>
+  </div>
+  <form id="form" novalidate>
+    <label>E-posta<input id="eposta" type="email" autocomplete="email" required></label>
+    <label>Şifre<input id="sifre" type="password" autocomplete="current-password" minlength="8" required></label>
+    <div class="mesaj" id="mesaj" role="alert"></div>
+    <button class="ana" id="gonder" type="submit">Giriş yap</button>
+    <p class="not" id="not">Hesabınız yoksa "Kayıt ol" sekmesine geçin.</p>
+  </form>
+</main>
+<script>
+let kip = "giris";
+const $ = s => document.querySelector(s);
+function sekme(k){
+  kip = k;
+  $("#tGiris").classList.toggle("aktif", k === "giris"); $("#tGiris").setAttribute("aria-selected", k === "giris");
+  $("#tKayit").classList.toggle("aktif", k === "kayit"); $("#tKayit").setAttribute("aria-selected", k === "kayit");
+  $("#gonder").textContent = k === "giris" ? "Giriş yap" : "Hesap oluştur";
+  $("#sifre").autocomplete = k === "giris" ? "current-password" : "new-password";
+  $("#not").textContent = k === "giris" ? 'Hesabınız yoksa "Kayıt ol" sekmesine geçin.'
+                                        : "Şifre en az 8 karakter olmalı. Analizleri görmek için kayıttan sonra abonelik gerekir.";
+  $("#mesaj").textContent = "";
+}
+$("#tGiris").onclick = () => sekme("giris");
+$("#tKayit").onclick = () => sekme("kayit");
+$("#form").onsubmit = async e => {
+  e.preventDefault();
+  const b = $("#gonder"); b.disabled = true; $("#mesaj").textContent = "";
+  try{
+    const r = await fetch(kip === "giris" ? "/api/uye/giris" : "/api/uye/kayit", {method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({eposta: $("#eposta").value, sifre: $("#sifre").value})});
+    const j = await r.json();
+    if (j.ok) { location.href = "/"; return; }
+    $("#mesaj").textContent = j.mesaj || "İşlem yapılamadı.";
+  }catch(err){ $("#mesaj").textContent = "Sunucuya ulaşılamadı. Biraz sonra tekrar deneyin."; }
+  b.disabled = false;
+};
+fetch("/api/uye/ben").then(r => r.json()).then(j => { if (j.giris) location.href = "/"; }).catch(() => {});
+</script>
+</body>
+</html>

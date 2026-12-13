@@ -556,6 +556,8 @@
   .bultenBas b{font-size:16px;color:#0b3a82}
   .bultenBas .gunBtn{border:1px solid #c9d8ef;background:#f3f7fd;color:#0b3a82;border-radius:8px;padding:4px 10px;font-weight:700;cursor:pointer}
   .bultenBas .gunBtn.on{background:#0b3a82;color:#fff;border-color:#0b3a82}
+
+  input.gizli{-webkit-text-security:disc;text-security:disc}
 </style>
 </head>
 <body>
@@ -615,6 +617,8 @@
             <option value="tum">🔔 Tüm maçlar</option><option value="onemli">🔔 Önemli ligler</option><option value="kapali">🔕 Kapalı</option></select></label>
           <button id="bSes" title="Yeni yeşil sinyalde sesli uyarı">🔕 Ses kapalı</button>
           <button id="bTel">📱 Telefondan aç</button>
+          <button id="bHesap" onclick="location.href='/hesabim'">👤 Hesabım</button>
+          <button id="bYonetim" onclick="location.href='/yonetim'">📣 Yönetim ve pazarlama</button>
           <button id="bAyar">⚙ Diğer ayarlar (API anahtarı)</button>
           <div class="ipucu" id="kalan"></div>
         </div></div>
@@ -630,7 +634,7 @@
       <option value="61">Ligue 1</option><option value="2">Şampiyonlar Ligi</option>
       <option value="3">Avrupa Ligi</option><option value="848">Konferans Ligi</option>
     </select>
-    <input id="ara" placeholder="🔍 Takım ara" autocomplete="off">
+    <input id="ara" type="search" name="takim-ara" placeholder="🔍 Takım ara" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore data-form-type="other">
     <button id="bYenile">↻ <span class="yaz">Yenile</span></button>
   </div>
 </header>
@@ -644,16 +648,27 @@
   </ol>
   <div class="small mut">Bilgisayar ve bu program açık olduğu sürece çalışır. Telefon bağlanamazsa klasördeki
     <b>TELEFON_IZNI.bat</b> dosyasına sağ tıklayıp "Yönetici olarak çalıştır" deyin.</div>
+  <div id="uzakKutu" style="margin-top:14px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel2)">
+    <b>🌍 Başka Wi-Fi'dan ya da mobil veriden</b>
+    <div class="small mut" id="uzakBilgi" style="margin-top:4px"></div>
+    <div id="uzakYonetici" class="small" style="display:none;margin-top:6px;color:var(--warn)">
+      Önce bu bilgisayarda bir hesap oluşturun: <a href="/giris">Hesap oluştur</a>. Bilgisayardan açılan ilk hesap
+      yönetici olur; telefondan bu hesapla girersiniz.</div>
+    <div id="uzakAdres" style="font-size:17px;font-weight:700;color:var(--acc2);user-select:all;word-break:break-all;margin:8px 0"></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button id="bUzakAc" class="on">Aç</button><button id="bUzakKapat">Kapat</button><button id="bUzakKopya">Adresi kopyala</button>
+    </div>
+  </div>
   <div class="satir" style="display:flex;justify-content:flex-end;margin-top:16px"><button onclick="this.closest('.perde').classList.remove('acik')">Kapat</button></div>
 </div></div>
 <div id="perde"><div id="ayar">
   <h2>⚙ API anahtarları</h2>
   <div class="small mut">Anahtarlar yalnızca bu bilgisayardaki .env dosyasına kaydedilir.</div>
   <label>API-Football anahtarı <span class="mut small">(zorunlu: maçlar ve analiz)</span></label>
-  <input type="password" id="kAF" placeholder="örn. 577be792…" autocomplete="off">
+  <input type="text" id="kAF" class="gizli" placeholder="örn. 577be792…" autocomplete="off" spellcheck="false" data-lpignore="true" data-1p-ignore>
   <div class="small mut" id="mAF"></div>
   <label>Claude API anahtarı <span class="mut small">(isteğe bağlı: sadece sohbet için)</span></label>
-  <input type="password" id="kAN" placeholder="sk-ant-…" autocomplete="off">
+  <input type="text" id="kAN" class="gizli" placeholder="sk-ant-…" autocomplete="off" spellcheck="false" data-lpignore="true" data-1p-ignore>
   <div class="small mut" id="mAN"></div>
   <label class="small mut" style="font-weight:400"><input type="checkbox" id="goster" style="width:auto"> Anahtarları göster</label>
   <div id="ayarSonuc"></div>
@@ -1074,6 +1089,14 @@ function detayAc(id){
 }
 $("#geri").onclick = () => { gorunum("liste"); listeCiz(); };
 $("#ara").oninput = () => listeCiz();
+// Tarayıcı giriş yaptıktan sonra e-postayı arama kutusuna otomatik doldurabiliyor; o zaman hiç maç görünmüyordu.
+// Takım adında @ olmaz: kutu kendiliğinden e-posta ile dolduysa temizle.
+function araTemizle(){ const a = $("#ara"); if (a && /@/.test(a.value)) { a.value = ""; listeCiz(); } }
+$("#ara").addEventListener("blur", araTemizle);
+$("#ara").addEventListener("input", araTemizle);           // takım adında @ olmaz: e-posta önerisi seçilirse sil
+$("#ara").addEventListener("change", araTemizle);
+setTimeout(araTemizle, 300); setTimeout(araTemizle, 1500); window.addEventListener("pageshow", () => setTimeout(araTemizle, 300));
+let _araSay = 0; const _araIz = setInterval(() => { araTemizle(); if (++_araSay > 20) clearInterval(_araIz); }, 1500);
 
 // ----- detay sekmeleri: her kart (ve Oranlar kartındaki her pazar grubu) bir ya da birkaç sekmeye ait
 let aktifSekme = "tum";
@@ -1596,7 +1619,7 @@ function iptalSesi(){
 }
 
 // ---------------- sürüm kontrolü
-const ARAYUZ_SURUM = "2026.12.12-49";
+const ARAYUZ_SURUM = "2026.12.13-60";
 async function surumKontrol(){
   try{
     const d = await al("/api/durum");
@@ -2320,6 +2343,46 @@ document.querySelectorAll("#sekmeler button").forEach(b => b.onclick = () => b.d
 $("#bTel").onclick = async () => {
   try{ const d = await al("/api/durum"); $("#telAdres").textContent = d.telefon_adresi; }catch(e){}
   $("#perdeTel").classList.add("acik");
+  uzakGoster();
+};
+
+// 🌍 her yerden erişim (Cloudflare tüneli)
+let UZAK_ZAMAN = null;
+const UZAK_METIN = {
+  kapali: "Kapalı. Açınca telefonunuz her yerden bağlanır. İnternetten girenler hesapla giriş yapar; bu bilgisayardan kullanım eskisi gibi şifresizdir.",
+  kuruluyor: "Cloudflare'in ücretsiz tünel programı indiriliyor (bir kez, yaklaşık 30 MB)…",
+  aciliyor: "Tünel açılıyor…",
+  acik: "Açık. Bu adresi telefonda açıp hesabınızla giriş yapın. Ana ekrana ekleyebilirsiniz. Tünel kapatılıp yeniden açılırsa adres değişir.",
+  hata: "Açılamadı: "
+};
+async function uzakGoster(){
+  clearTimeout(UZAK_ZAMAN);
+  let d;
+  try{ d = await al("/api/tunel"); }catch(e){ $("#uzakKutu").style.display = "none"; return; }
+  $("#uzakKutu").style.display = "";
+  $("#uzakBilgi").textContent = (UZAK_METIN[d.durum] || "") + (d.durum === "hata" ? (d.hata || "") : "")
+    + (d.durum === "acik" && d.son_kontrol ? ` Son kontrol ${d.son_kontrol}: ${d.kontrol_ok ? "✓ erişilebilir" : "✗ ulaşılamadı, tekrar deneniyor"}.` : "")
+    + (d.yeniden_acilma ? ` Bağlantı koptuğu için tünel ${d.yeniden_acilma} kez yeniden açıldı; adres değişti.` : "");
+  $("#uzakAdres").textContent = d.adres || "";
+  $("#uzakYonetici").style.display = d.yonetici_var ? "none" : "";
+  $("#bUzakAc").style.display = ["kapali", "hata"].includes(d.durum) ? "" : "none";
+  $("#bUzakKapat").style.display = d.durum === "acik" ? "" : "none";
+  $("#bUzakKopya").style.display = d.adres ? "" : "none";
+  if (["kuruluyor", "aciliyor"].includes(d.durum) && $("#perdeTel").classList.contains("acik"))
+    UZAK_ZAMAN = setTimeout(uzakGoster, 2000);
+}
+$("#bUzakAc").onclick = async () => {
+  await fetch("/api/tunel/ac", {method: "POST", headers: {"Content-Type": "application/json"}, body: "{}"});
+  uzakGoster();
+};
+$("#bUzakKapat").onclick = async () => {
+  await fetch("/api/tunel/kapat", {method: "POST", headers: {"Content-Type": "application/json"}, body: "{}"});
+  uzakGoster();
+};
+$("#bUzakKopya").onclick = async () => {
+  try{ await navigator.clipboard.writeText($("#uzakAdres").textContent); $("#bUzakKopya").textContent = "Kopyalandı ✓"; }
+  catch(e){ $("#bUzakKopya").textContent = "Adresi elle seçin"; }
+  setTimeout(() => $("#bUzakKopya").textContent = "Adresi kopyala", 2000);
 };
 
 // ---------------- ayarlar
@@ -2334,7 +2397,7 @@ async function ayarAc(){
 }
 $("#bAyar").onclick = ayarAc;
 $("#bKapat").onclick = () => $("#perde").classList.remove("acik");
-$("#goster").onchange = e => { const t = e.target.checked ? "text" : "password"; $("#kAF").type = t; $("#kAN").type = t; };
+$("#goster").onchange = e => { const g = !e.target.checked; $("#kAF").classList.toggle("gizli", g); $("#kAN").classList.toggle("gizli", g); };
 $("#bKaydet").onclick = async () => {
   const s = $("#ayarSonuc"); s.className = "ok"; s.textContent = "Test ediliyor…";
   try{
@@ -2348,8 +2411,11 @@ $("#bKaydet").onclick = async () => {
 
 (async () => {
   try{ const d = await al("/api/durum");
-    if (!d.bu_bilgisayar){ $("#bAyar").style.display = "none"; $("#bTel").style.display = "none"; }
-    if (!d.api_football){ ayarAc(); $("#liste").innerHTML = '<div class="bos">Önce ⚙ Ayarlar\'dan API anahtarını girin.</div>'; return; } }catch(e){}
+    // internetten giren üye: sunucu anahtar bilgisini ona göndermez (gizli); bu "anahtar yok" demek değildir
+    const uye = d.cok_kullanici === true;
+    if (uye || !d.bu_bilgisayar){ $("#bAyar").style.display = "none"; $("#bTel").style.display = "none"; }
+    if (uye){ const y = $("#bYonetim"); if (y) y.style.display = "none"; }
+    if (!uye && !d.api_football){ ayarAc(); $("#liste").innerHTML = '<div class="bos">Önce ⚙ Ayarlar\'dan API anahtarını girin.</div>'; return; } }catch(e){}
   listeYukle();
 })();
 otoAyarla();

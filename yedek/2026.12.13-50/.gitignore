@@ -1,0 +1,6 @@
+# Gizli anahtarlar: asla yüklenmez
+.env
+*.env
+# Python önbelleği
+__pycache__/
+*.pyc
