@@ -1,6 +1,6 @@
 {
  "tarih": "2026-12-13",
- "olusturma": "13.12.2026 18:34",
+ "olusturma": "13.12.2026 20:36",
  "paylasimlar": [
   {
    "kanal": "X",
@@ -44,7 +44,7 @@
   }
  ],
  "rapor": {
-  "zaman": "13.12.2026 18:34",
+  "zaman": "13.12.2026 20:36",
   "uye": 3,
   "yeni_bugun": 3,
   "yeni_7gun": 3,
@@ -58,9 +58,9 @@
   "son30_satis": {},
   "son30_ciro": "0,00 ₺",
   "api": {
-   "cagri": 109,
-   "onbellekten": 28,
-   "kalan": "141599"
+   "cagri": 1293,
+   "onbellekten": 19103,
+   "kalan": "140423"
   },
   "not": "Ciro, tanımlanan aboneliklerin liste fiyatından hesaplanır (elle verilenler dahil, ödüller hariç)."
  }

@@ -7,6 +7,8 @@ KURULUM_KODU="BURAYA_KOD"
 REPO="https://github.com/sinantargay/mac-analist.git"
 
 set -e
+# 1 GB bellekli makinelerde takılmasın diye 2 GB takas alanı
+if [ ! -f /swapfile ]; then fallocate -l 2G /swapfile && chmod 600 /swapfile && mkswap /swapfile && swapon /swapfile && echo '/swapfile none swap sw 0 0' >> /etc/fstab; fi
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -y
 apt-get install -y python3 python3-venv python3-pip git curl debian-keyring debian-archive-keyring apt-transport-https iptables-persistent
@@ -60,10 +62,14 @@ RestartSec=5
 WantedBy=multi-user.target
 UNIT
 
-# GitHub'daki yeni sürümü 10 dakikada bir çek (program değişikliği görünce kendini yeniden başlatır)
-cat > /etc/cron.d/mac-analist-guncelle <<CRON
-*/10 * * * * macanalist cd /opt/mac-analist && git pull -q --ff-only >> /opt/mac-analist/veri/guncelleme.log 2>&1
-CRON
+# GitHub'daki yeni kodu 10 dakikada bir al: yalnız üst klasördeki kod dosyaları (veri/ klasörüne dokunmaz)
+cat > /usr/local/bin/mac-analist-guncelle <<'GUN'
+#!/bin/bash
+cd /opt/mac-analist && git fetch -q origin || exit 0
+for f in $(git ls-tree --name-only origin/master | grep -E '\.(py|html|js|json|txt|md|png)$'); do git checkout -q origin/master -- "$f"; done
+GUN
+chmod +x /usr/local/bin/mac-analist-guncelle
+echo '*/10 * * * * macanalist /usr/local/bin/mac-analist-guncelle >> /opt/mac-analist/veri/guncelleme.log 2>&1' > /etc/cron.d/mac-analist-guncelle
 
 cat > /etc/caddy/Caddyfile <<CADDY
 $ALAN {
@@ -80,4 +86,4 @@ netfilter-persistent save
 systemctl daemon-reload
 systemctl enable --now mac-analist
 systemctl restart caddy
-echo "Mac Analist hazır: https://$ALAN/giris?kayit=1&kurulum=$KURULUM_KODU" > /root/MAC_ANALIST_ADRES.txt
+echo "Mac Analist hazir: https://$ALAN/giris?kayit=1&kurulum=$KURULUM_KODU" > /root/MAC_ANALIST_ADRES.txt

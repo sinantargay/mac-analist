@@ -7912,17 +7912,17 @@
    "mac": "Lyon - Marseille",
    "saat": "2026-12-13T22:45:00+03:00",
    "kaynak": "ist_gol",
-   "baslik": "Gol 1.5 Üst",
+   "baslik": "Gol 3.5 Alt",
    "kural": {
     "pazar": "Alt/Üst",
-    "secim": "Üst",
-    "cizgi": 1.5
+    "secim": "Alt",
+    "cizgi": 3.5
    },
-   "oran": 1.24,
-   "p": 0.724,
+   "oran": 1.4,
+   "p": 0.729,
    "not": "piyasa+istatistik",
    "durum": "bekliyor",
-   "zaman": 1797161804.1595523
+   "zaman": 1797176181.8120477
   },
   {
    "anahtar": "1552854|ist_korner|",
@@ -7958,11 +7958,11 @@
     "cizgi": 5.5,
     "secim": "Alt"
    },
-   "oran": 1.38,
-   "p": 0.734,
+   "oran": 1.37,
+   "p": 0.745,
    "not": "piyasa+istatistik",
    "durum": "bekliyor",
-   "zaman": 1797161804.2746315
+   "zaman": 1797176181.8786025
   },
   {
    "anahtar": "1575565|ist_gol|",
@@ -8692,11 +8692,11 @@
     "secim": "Üst",
     "cizgi": 1.5
    },
-   "oran": 1.22,
-   "p": 0.778,
+   "oran": 1.2,
+   "p": 0.781,
    "not": "piyasa+istatistik",
    "durum": "bekliyor",
-   "zaman": 1797171181.406517
+   "zaman": 1797176205.7738788
   },
   {
    "anahtar": "1558702|ist_korner|",
@@ -8724,19 +8724,19 @@
    "mac": "Gent - St. Truiden",
    "saat": "2026-12-13T21:15:00+03:00",
    "kaynak": "ist_kart",
-   "baslik": "Kart 5.5 Alt",
+   "baslik": "Kart 2.5 Üst",
    "kural": {
     "tip": "istat",
     "olcu": "kart",
     "taraf": "toplam",
-    "cizgi": 5.5,
-    "secim": "Alt"
+    "cizgi": 2.5,
+    "secim": "Üst"
    },
-   "oran": 1.31,
-   "p": 0.732,
+   "oran": 1.28,
+   "p": 0.729,
    "not": "piyasa+istatistik",
    "durum": "bekliyor",
-   "zaman": 1797171181.5654976
+   "zaman": 1797176205.8522365
   },
   {
    "anahtar": "1650874|ist_gol|",
@@ -9371,6 +9371,374 @@
    "not": "izle",
    "durum": "bekliyor",
    "zaman": 1797175211.2900763
+  },
+  {
+   "anahtar": "1593380|ist_gol|",
+   "fid": 1593380,
+   "mac": "AEK Athens FC - Volos NFC",
+   "saat": "2026-12-13T20:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.36,
+   "p": 0.631,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797176215.750807
+  },
+  {
+   "anahtar": "1593380|ist_korner|",
+   "fid": 1593380,
+   "mac": "AEK Athens FC - Volos NFC",
+   "saat": "2026-12-13T20:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.22,
+   "p": 0.795,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797176215.8306317
+  },
+  {
+   "anahtar": "1593380|ist_kart|",
+   "fid": 1593380,
+   "mac": "AEK Athens FC - Volos NFC",
+   "saat": "2026-12-13T20:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 3.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 3.5,
+    "secim": "Üst"
+   },
+   "oran": 1.32,
+   "p": 0.748,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797176215.900891
+  },
+  {
+   "anahtar": "1593386|ist_gol|",
+   "fid": 1593386,
+   "mac": "PAOK - Panathinaikos",
+   "saat": "2026-12-13T20:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.29,
+   "p": 0.776,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797176218.9679577
+  },
+  {
+   "anahtar": "1593386|ist_korner|",
+   "fid": 1593386,
+   "mac": "PAOK - Panathinaikos",
+   "saat": "2026-12-13T20:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.2,
+   "p": 0.796,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797176219.0495296
+  },
+  {
+   "anahtar": "1593386|ist_kart|",
+   "fid": 1593386,
+   "mac": "PAOK - Panathinaikos",
+   "saat": "2026-12-13T20:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 3.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 3.5,
+    "secim": "Üst"
+   },
+   "oran": 1.2,
+   "p": 0.726,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797176219.149713
+  },
+  {
+   "anahtar": "1570060|ist_gol|",
+   "fid": 1570060,
+   "mac": "Cordoba - Castellón",
+   "saat": "2026-12-13T20:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.14,
+   "p": 0.801,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797176227.3192096
+  },
+  {
+   "anahtar": "1570060|ist_korner|",
+   "fid": 1570060,
+   "mac": "Cordoba - Castellón",
+   "saat": "2026-12-13T20:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.36,
+   "p": 0.762,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797176227.349182
+  },
+  {
+   "anahtar": "1570066|ist_gol|",
+   "fid": 1570066,
+   "mac": "Mallorca - Burgos",
+   "saat": "2026-12-13T20:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 3.5 Alt",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Alt",
+    "cizgi": 3.5
+   },
+   "oran": 1.22,
+   "p": 0.737,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797176230.1576166
+  },
+  {
+   "anahtar": "1570066|ist_korner|",
+   "fid": 1570066,
+   "mac": "Mallorca - Burgos",
+   "saat": "2026-12-13T20:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.25,
+   "p": 0.813,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797176230.2221777
+  },
+  {
+   "anahtar": "1570066|ist_kart|",
+   "fid": 1570066,
+   "mac": "Mallorca - Burgos",
+   "saat": "2026-12-13T20:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 3.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 3.5,
+    "secim": "Üst"
+   },
+   "oran": null,
+   "p": 0.717,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797176230.2656868
+  },
+  {
+   "anahtar": "1570068|ist_gol|",
+   "fid": 1570068,
+   "mac": "Valladolid - Tenerife",
+   "saat": "2026-12-13T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.33,
+   "p": 0.752,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797176235.453709
+  },
+  {
+   "anahtar": "1570068|ist_korner|",
+   "fid": 1570068,
+   "mac": "Valladolid - Tenerife",
+   "saat": "2026-12-13T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.27,
+   "p": 0.787,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797176235.5186584
+  },
+  {
+   "anahtar": "1570068|ist_kart|",
+   "fid": 1570068,
+   "mac": "Valladolid - Tenerife",
+   "saat": "2026-12-13T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": null,
+   "p": 0.771,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797176235.5607948
+  },
+  {
+   "anahtar": "1494828|ist_korner|",
+   "fid": 1494828,
+   "mac": "Bodo/Glimt - Sarpsborg 08 FF",
+   "saat": "2026-12-13T19:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.08,
+   "p": 0.81,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797176240.3684928
+  },
+  {
+   "anahtar": "1494828|ist_kart|",
+   "fid": 1494828,
+   "mac": "Bodo/Glimt - Sarpsborg 08 FF",
+   "saat": "2026-12-13T19:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 4.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 4.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.737,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797176240.411073
+  },
+  {
+   "anahtar": "1494829|ist_gol|",
+   "fid": 1494829,
+   "mac": "Brann - Aalesund",
+   "saat": "2026-12-13T19:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.18,
+   "p": 0.776,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797176242.6508038
+  },
+  {
+   "anahtar": "1494829|ist_korner|",
+   "fid": 1494829,
+   "mac": "Brann - Aalesund",
+   "saat": "2026-12-13T19:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 9.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 9.5,
+    "secim": "Üst"
+   },
+   "oran": 1.23,
+   "p": 0.766,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797176242.695482
+  },
+  {
+   "anahtar": "1494829|ist_kart|",
+   "fid": 1494829,
+   "mac": "Brann - Aalesund",
+   "saat": "2026-12-13T19:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 4.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 4.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.716,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797176242.7656214
   }
  ]
 }
