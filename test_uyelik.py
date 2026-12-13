@@ -488,6 +488,8 @@ class TestSunucuUyelik(_UyeTabani):
         # tanıtım herkese açık; yönetim paneli yalnız yöneticiye
         kod, _, sayfa = self._iste("/tanitim", uzak=True)
         self.assertEqual(kod, 200)
+        self.assertIn(b'property="og:title"', sayfa, "paylaşım önizlemesi (Open Graph) olmalı")
+        self.assertIn(b'og:image" content="http', sayfa, "önizleme resmi tam adres olmalı")
         self.assertNotIn(b"/uye.js", sayfa)
         self.assertEqual(json.loads(self._iste("/api/tanitim", uzak=True)[2])["planlar"][2]["fiyat"], "299,99 ₺")
         self.assertEqual(self._iste("/yonetim", cerez=yabanci, uzak=True)[0], 302)

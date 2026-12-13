@@ -20,7 +20,7 @@ import uyelik
 from api_football import APIFootball
 
 PORT = int(os.getenv("PORT", "8765"))          # barındırma servisleri portu PORT ile verir
-SURUM = "2026.12.13-61"
+SURUM = "2026.12.13-62"
 KLASOR = Path(__file__).parent
 HTML = KLASOR / "arayuz.html"
 STATIK = {  # yol -> (dosya, içerik türü)
@@ -154,6 +154,27 @@ def api_test() -> dict:
                                       f"Plan: {abone.get('plan', '?')} · Bugün kullanılan: {istek.get('current', '?')}/{istek.get('limit_day', '?')}"}
     except Exception as e:
         return {"ok": False, "mesaj": str(e)}
+
+
+def og_etiketleri(site: str) -> str:
+    """Bağlantı paylaşılınca çıkan önizleme kartı (Open Graph / Twitter). Kazanç vaadi içermez."""
+    from html import escape
+    baslik = "Maç Analist · Olasılık temelli futbol analizi"
+    aciklama = ("Her maç için gol, korner, kart ve sonuç olasılıkları; piyasa oranıyla karşılaştırma "
+                "ve herkese açık karne. Yeni üyeye ücretsiz analiz. 18+")
+    resim = (site + "/icon-192.png") if site else "/icon-192.png"
+    adres = (site + "/tanitim") if site else "/tanitim"
+    e = lambda x: escape(x, quote=True)
+    return (f'<meta property="og:type" content="website">\n'
+            f'<meta property="og:site_name" content="Maç Analist">\n'
+            f'<meta property="og:title" content="{e(baslik)}">\n'
+            f'<meta property="og:description" content="{e(aciklama)}">\n'
+            f'<meta property="og:url" content="{e(adres)}">\n'
+            f'<meta property="og:image" content="{e(resim)}">\n'
+            f'<meta name="twitter:card" content="summary">\n'
+            f'<meta name="twitter:title" content="{e(baslik)}">\n'
+            f'<meta name="twitter:description" content="{e(aciklama)}">\n'
+            f'<meta name="twitter:image" content="{e(resim)}">\n')
 
 
 class H(BaseHTTPRequestHandler):
@@ -327,11 +348,23 @@ class H(BaseHTTPRequestHandler):
         return {"rapor": pazarlama.rapor(), "gun": gun, "uyeler": uyeler, "planlar": uyelik.plan_listesi(),
                 "davet_kodu": kod, "link": pazarlama._link(kod)}
 
+    def _site_adresi(self) -> str:
+        """Paylaşım önizlemesi için sitenin dışarıdan görünen adresi (SITE_ADRESI ya da gelen isteğin adresi)."""
+        s = os.getenv("SITE_ADRESI", "").strip().rstrip("/")
+        if s:
+            return s
+        h = (self.headers.get("Host") or "").strip().lower()
+        if not h or not all(c.isalnum() or c in ".-:" for c in h):
+            return ""
+        return ("https://" if self._uzaktan() else "http://") + h
+
     def _gonder_dosya(self, dosya: str, tur: str):
         b = (KLASOR / dosya).read_bytes()
         korumali = self._korumali()
         if korumali and tur.startswith("text/html") and dosya not in ("giris.html", "tanitim.html"):
             b = b.replace(b"</head>", b'<script src="/uye.js" defer></script>\n</head>', 1)
+        if dosya in ("giris.html", "tanitim.html"):                # WhatsApp/X/Telegram bağlantı önizlemesi
+            b = b.replace(b"</head>", og_etiketleri(self._site_adresi()).encode("utf-8") + b"</head>", 1)
         self.send_response(200)
         self.send_header("Content-Type", tur)
         if korumali:

@@ -1,5 +1,8 @@
 # Sürüm Notları
 
+## 2026.12.13-62
+- 🔗 Bağlantı önizlemesi: tanıtım ve giriş sayfası WhatsApp, X ve Telegram'da paylaşılınca "Maç Analist · Olasılık temelli futbol analizi" başlığı, kısa açıklama (18+) ve logo ile görünür.
+
 ## 2026.12.13-61
 - ☁️ Site Oracle sunucusunda 7/24 açık: https://92-5-23-250.sslip.io (bilgisayar kapalıyken de çalışır; GitHub'daki yeni sürümü 10 dakikada bir kendisi alır).
 - Düzeltme: sunucuda yönetici "⚙ Diğer ayarlar (API anahtarı)" düğmesini göremiyordu; artık internetten giren yönetici anahtarları girebilir (diğer üyeler göremez).
