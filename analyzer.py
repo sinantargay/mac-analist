@@ -577,6 +577,12 @@ def mac_analizi(api, fixture_id: int, oranlari_dahil_et: bool = True,
         "ust": {str(c): round(v["ust"], 3) for c, v in pz["alt_ust"].items()},
         "en_olasi_skorlar": [(s, round(p, 3)) for s, p in pz["skorlar"]],
     }
+    if canli:
+        try:
+            import senaryo as SEN          # 🔄 baskın takım kontradan gol yerse ne olur (olasılıkları değiştirmez)
+            sonuc["karsi_senaryo"] = SEN.karsi_senaryo(sonuc)
+        except Exception as e:
+            sonuc["karsi_senaryo_hatasi"] = str(e)[:160]
 
     if oranlari_dahil_et:
         try:

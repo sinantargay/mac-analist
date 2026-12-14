@@ -111,6 +111,9 @@ def gol_yorumu(a: dict) -> list[str]:
                 out.append(f"Sonraki golde favori {fav}: {ev} {yz(sg['ev'])} · {dep} {yz(sg['dep'])} · gol yok {yz(sg['yok'])}.")
         kalan = c["kalan_beklenen_gol"]
         out.append(f"Kalan süre için beklenen gol: {round(kalan['ev'] + kalan['dep'], 2)}.")
+        ks = a.get("karsi_senaryo")
+        if ks:
+            out += ks["metin"]
     else:
         out.append(f"2.5 Üst {yz(o['ust']['2.5'])} · 1.5 Üst {yz(o['ust']['1.5'])} · 3.5 Üst {yz(o['ust']['3.5'])}.")
     out.append(f"Karşılıklı gol (KG Var): {yz(o['KG_var'])}.")

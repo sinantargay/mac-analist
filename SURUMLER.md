@@ -1,5 +1,11 @@
 # Sürüm Notları
 
+## 2026.12.14-1
+- 🔄 **Karşı senaryo (canlı maçlar):** Bir takım baskılıyken öbür takımın sonraki golü atma ihtimali, bu gol "şimdi" gelirse kazanma ihtimallerinin nasıl değişeceği ve hangi tahminlerin boşa düşeceği her canlı maçta ayrı kartta gösterilir. Baskının verimli olup olmadığı (şut başına xG) ve kontra tehlikesi (öbür tarafın az ama net pozisyonları) uyarı olarak yazılır. Model olasılıkları DEĞİŞTİRİLMEDİ; aynı modelden senaryo hesabı yapılır.
+- Sohbet asistanı (Claude ve yerel) canlı maçta tek yönlü yorum yapmaz; ikinci ihtimali ve kontra riskini mutlaka söyler.
+- ❤️ **Takımım:** Hesabım'daki favori takımın maçları listede en üstte ayrı grupta görünür (Türkçe harf farkı gözetilmez).
+- 🔎 **Araştırma ajanı (Yönetim):** Benzer site/uygulamalarla özellik karşılaştırması tablosu; "İnternetten yeniden tara" düğmesiyle Claude güncel eksikleri arar. Ajan kodu kendisi değiştirmez, öneriler yönetici onayına gelir.
+
 ## 2026.12.13-62
 - 🔗 Bağlantı önizlemesi: tanıtım ve giriş sayfası WhatsApp, X ve Telegram'da paylaşılınca "Maç Analist · Olasılık temelli futbol analizi" başlığı, kısa açıklama (18+) ve logo ile görünür.
 

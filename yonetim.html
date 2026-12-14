@@ -54,6 +54,13 @@
   <div class="mut" style="margin-bottom:10px">Metinler yalnız defterdeki gerçek sonuçlardan üretilir. Paylaşımı siz yaparsınız; hesaplarınıza otomatik gönderim yoktur.</div>
   <div id="paylasimlar"></div>
 
+  <h2>Rakip karşılaştırması (Araştırma ajanı)
+    <button class="ana" id="rakipTara" style="margin-left:10px;font-size:13px">🔎 İnternetten yeniden tara</button></h2>
+  <div class="mut" style="margin-bottom:8px">Benzer site ve uygulamalarda olup bizde olmayanlar. Ajan kodu kendisi değiştirmez;
+    bulduklarını buraya yazar, uygulanacakları siz seçersiniz. Model/olasılık değiştiren öneriler önce sınanır.</div>
+  <div class="kap"><table id="rakipTablo"><thead><tr><th>Özellik</th><th>Rakiplerde</th><th>Bizde</th><th>Öncelik</th><th>Not</th></tr></thead><tbody></tbody></table></div>
+  <div class="kart" id="rakipTarama" style="display:none;white-space:pre-wrap;margin-top:10px"></div>
+
   <h2>Fiyatlar</h2>
   <div class="izgara" id="fiyatlar"></div>
   <div class="mut" style="margin-top:6px">Telefon ve e-postayla tanıtım mesajı yalnız "İletişim izni: evet" olan üyelere gönderilebilir. Değiştirmek için .env'de FIYAT_GUNLUK / FIYAT_HAFTALIK / FIYAT_AYLIK / FIYAT_YILLIK.</div>
@@ -73,7 +80,24 @@ async function kopyala(metin, btn){
   try{ await navigator.clipboard.writeText(metin); btn.textContent = "Kopyalandı ✓"; }catch(e){ btn.textContent = "Elle seçin"; }
   setTimeout(() => btn.textContent = "Kopyala", 1800);
 }
+async function rakipYukle(){
+  try{
+    const d = await (await fetch("/api/yonetim/rakip")).json();
+    const tb = $("#rakipTablo tbody"); tb.innerHTML = "";
+    (d.ozellikler || []).forEach(o => {
+      const tr = document.createElement("tr");
+      const bz = o.bizde === true ? "✅ var" : o.bizde === "kısmen" ? "🟡 kısmen" : "❌ yok";
+      [o.ozellik, o.rakipler, bz, o.oncelik || "–", o.not || ""].forEach(v => tr.appendChild(el("td", v)));
+      tb.appendChild(tr);
+    });
+    if (d.son_tarama && d.son_tarama.metin){
+      $("#rakipTarama").style.display = "block";
+      $("#rakipTarama").textContent = "Son tarama (" + d.son_tarama.zaman + "):\n\n" + d.son_tarama.metin;
+    }
+  }catch(e){}
+}
 async function yukle(){
+  rakipYukle();
   const d = await (await fetch("/api/yonetim/ozet")).json();
   if (d.hata){ document.querySelector("main").textContent = d.hata; return; }
   const r = d.rapor;
@@ -108,6 +132,15 @@ $("#abVer").onclick = async () => {
   $("#abM").textContent = r.mesaj; $("#abM").style.color = r.ok ? "var(--yes)" : "var(--red)"; if (r.ok) yukle();
 };
 yukle();
+$("#rakipTara").onclick = async () => {
+  const b = $("#rakipTara"); b.disabled = true; b.textContent = "Taranıyor (1-2 dk)…";
+  try{
+    const j = await (await fetch("/api/yonetim/rakip/tara", {method: "POST", headers: {"Content-Type": "application/json"}, body: "{}"})).json();
+    if (!j.ok) alertYok(j.mesaj); await rakipYukle();
+  }catch(e){ alertYok("Tarama yapılamadı: " + e.message); }
+  b.disabled = false; b.textContent = "🔎 İnternetten yeniden tara";
+};
+function alertYok(m){ $("#rakipTarama").style.display = "block"; $("#rakipTarama").textContent = m; }
 </script>
 </body>
 </html>

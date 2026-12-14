@@ -20,7 +20,7 @@ import uyelik
 from api_football import APIFootball
 
 PORT = int(os.getenv("PORT", "8765"))          # barındırma servisleri portu PORT ile verir
-SURUM = "2026.12.13-62"
+SURUM = "2026.12.14-1"
 KLASOR = Path(__file__).parent
 HTML = KLASOR / "arayuz.html"
 STATIK = {  # yol -> (dosya, içerik türü)
@@ -411,6 +411,9 @@ class H(BaseHTTPRequestHandler):
                 self._json({"kartlar": pazarlama.reklam_kartlari()})
             elif u.path == "/api/yonetim/ozet":
                 self._json(self._yonetim_ozet())
+            elif u.path == "/api/yonetim/rakip":
+                import rakip
+                self._json(rakip.rapor())
             elif u.path == "/api/durum":
                 if self._korumali() and not self._yonetici():   # anahtar ipuçları ve iç adres yalnız yöneticiye
                     self._json({"surum": SURUM, "cok_kullanici": True})
@@ -567,6 +570,9 @@ class H(BaseHTTPRequestHandler):
                 return
             if self._kullanici() and yol in uyelik.CLAUDE_YOLLARI:      # Claude kullanımı kişi başı sayılır
                 uyelik.kullanim_yaz(self._kullanici()["id"], uyelik.CLAUDE_YOLLARI[yol])
+            if yol == "/api/yonetim/rakip/tara":          # 🔎 araştırma ajanı: rakiplerde olup bizde olmayanlar
+                import rakip
+                return self._json(rakip.tara(config.ANTHROPIC_API_KEY, config.CLAUDE_MODEL))
             if yol == "/api/yonetim/uret":
                 return self._json({"ok": True, "gun": pazarlama.uret(davet=pazarlama.yonetici_davet_kodu())})
             if yol == "/api/yonetim/abonelik":

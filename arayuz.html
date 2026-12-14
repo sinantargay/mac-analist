@@ -760,6 +760,15 @@ async function al(url){
 }
 
 let LISTE = [], GUNLUK = {}, SON_A = null, SON_A_ID = null;
+// favori takım (Hesabım → profil): listede en üstte "❤️ TAKIMIM" grubu
+let FAVORI = "";
+const sade = t => String(t || "").toLocaleLowerCase("tr").replace(/[çğıöşüâî]/g, c => ({"ç":"c","ğ":"g","ı":"i","ö":"o","ş":"s","ü":"u","â":"a","î":"i"}[c])).trim();
+try{ FAVORI = sade(localStorage.getItem("favoriTakim")); }catch(e){}
+fetch("/api/uye/profil").then(r => r.ok ? r.json() : null).then(j => {
+  const t = sade(((j || {}).profil || {}).favori_takim);
+  if (t.length >= 3 && t !== FAVORI){ FAVORI = t; try{ localStorage.setItem("favoriTakim", t); }catch(e){} listeCiz(); }
+}).catch(() => {});
+
 async function listeYukle(){
   const lig = $("#lig").value;
   if (!LISTE.length) $("#liste").innerHTML = '<div class="listeBos">Yükleniyor…</div>';
@@ -1012,13 +1021,15 @@ function listeCiz(){
   }
   // lig gruplama: analizi olan ligler önce
   const gruplar = new Map();
+  const fav = FAVORI ? maclar.filter(m => !YILDIZ[m.fixture_id] && sade(m.mac).includes(FAVORI)) : [];
   const takip = maclar.filter(m => YILDIZ[m.fixture_id]);
-  maclar.filter(m => !YILDIZ[m.fixture_id]).forEach(m => { if (!gruplar.has(m.lig)) gruplar.set(m.lig, []); gruplar.get(m.lig).push(m); });
+  maclar.filter(m => !YILDIZ[m.fixture_id] && !fav.includes(m)).forEach(m => { if (!gruplar.has(m.lig)) gruplar.set(m.lig, []); gruplar.get(m.lig).push(m); });
   const LIG_SIRA = [203, 204, 2, 3, 848, 39, 140, 135, 78, 61, 206, 88, 94, 144, 40, 179, 197];
   const ligSira = l => { const i = LIG_SIRA.indexOf(+(l[0] && l[0].lig_id)); return i < 0 ? (ONEMLI_LIG.has(+(l[0] && l[0].lig_id)) ? 50 : 100) : i; };
   const sirali = [...gruplar.entries()].sort((x, y) => mod === "gun"
     ? (ligSira(x[1]) - ligSira(y[1])) || (y[1].some(m => GUNLUK[m.fixture_id]) - x[1].some(m => GUNLUK[m.fixture_id])) || x[0].localeCompare(y[0], "tr")
     : (y[1].some(m => R[m.fixture_id] || GUNLUK[m.fixture_id]) - x[1].some(m => R[m.fixture_id] || GUNLUK[m.fixture_id])));
+  if (fav.length) sirali.unshift(["❤️ TAKIMIM", fav, true]);          // Hesabım'daki favori takım en üstte
   if (takip.length) sirali.unshift(["⭐ TAKİP ETTİKLERİM", takip, true]);
   const bultenBas = () => { const t = $("#tarih").value, d = t ? new Date(t + "T12:00:00") : new Date();
     const bug = new Date().toLocaleDateString("sv-SE"), yar = new Date(Date.now() + 86400000).toLocaleDateString("sv-SE");
@@ -1619,7 +1630,7 @@ function iptalSesi(){
 }
 
 // ---------------- sürüm kontrolü
-const ARAYUZ_SURUM = "2026.12.13-62";
+const ARAYUZ_SURUM = "2026.12.14-1";
 async function surumKontrol(){
   try{
     const d = await al("/api/durum");
@@ -2004,6 +2015,13 @@ function ciz(a){
     ${a.sonraki_gol ? `<div class="kutu"><span class="small mut">Sonraki gol: ev / dep / yok</span><b style="font-size:15px">${yuzde(a.sonraki_gol.ev)} / ${yuzde(a.sonraki_gol.dep)} / ${yuzde(a.sonraki_gol.yok)}</b></div>` : ""}
     </div><div class="not">Beklenen gol (maç öncesi): ${a.mac_oncesi_beklenen_gol.ev} – ${a.mac_oncesi_beklenen_gol.dep}
     ${c ? ` · Kalan süre için: ${c.kalan_beklenen_gol.ev} – ${c.kalan_beklenen_gol.dep}` : ""}</div></div>`;
+
+  const ks = a.karsi_senaryo;          // 🔄 baskın taraf kontradan gol yerse: ikinci ihtimal her zaman görünür
+  if (ks && ks.metin && ks.metin.length){
+    h += `<div class="kart" style="border-left:4px solid #e0a100"><h3>🔄 Karşı senaryo: ya öbür taraf atarsa?</h3>
+      ${ks.metin.slice(1).map(t => `<p style="margin:4px 0">${esc(t)}</p>`).join("")}
+      <div class="not">${esc(ks.metin[0].replace("🔄 Karşı senaryo: ", ""))} · Hesap aynı modelden "gol şimdi gelirse" varsayımıyla yapılır; olasılıklar değiştirilmez.</div></div>`;
+  }
 
   const z = a.zamanlama;
   if (z){
