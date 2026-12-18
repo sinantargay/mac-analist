@@ -567,6 +567,7 @@ def rapor(gun: int | None = None, seviye: str | None = None, surum: str | None =
         "genel": _ozet(secili),
         "seviyeler": {s: _ozet([r for r in tum if r["seviye"] == s]) for s in ("yesil", "sari", "kirmizi")},
         "kategoriler": grupla("kategori"),
+        "zamanlama": zamanlama_ozeti(secili),
         "kalibrasyon": kova,
         "gunluk": {k: _ozet(v) for k, v in sorted(gunluk.items(), reverse=True)[:14]},
         "son": [{k: r[k] for k in ("zaman", "mac", "lig", "dakika", "skor", "seviye", "kategori", "baslik",
@@ -577,6 +578,18 @@ def rapor(gun: int | None = None, seviye: str | None = None, surum: str | None =
                      for sv in ("v1", "v2")},
         "kalibrasyon_modeli": _kal_ozet(),
     }
+
+
+def zamanlama_ozeti(satirlar: list[dict]) -> dict:
+    """Maç öncesi / canlı ayrımı (yalnız görünüm; kayıtlar değişmez).
+    Canlı oranlar veri sağlayıcısından gecikmeli gelebilir: gol olmuş ama oran henüz güncellenmemişse
+    kâr gerçekte alınamayacak bir orandan hesaplanmış olur. Bu yüzden canlı, özellikle yüksek oranlı
+    sinyallerin getirisi ayrı ve temkinle okunmalıdır."""
+    on = [r for r in satirlar if (r.get("dakika") or 0) <= 1]
+    canli = [r for r in satirlar if (r.get("dakika") or 0) > 1]
+    yuksek = [r for r in canli if (r.get("oran") or 0) >= 2.5]
+    return {"Maç öncesi": _ozet(on), "Canlı": _ozet(canli),
+            "Canlı, oran ≥ 2.5 (gecikmeli oran riski yüksek)": _ozet(yuksek)}
 
 
 def _kal_ozet():

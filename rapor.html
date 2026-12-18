@@ -193,6 +193,10 @@ function ciz(r){
       Object.entries(r.seviyeler).map(([k, o]) => satir(`<span class="sev ${k}"></span>${SEV[k]}`, o)).join("")) +
     tablo("Kategorilere göre", "Hangi pazarlarda daha başarılı?",
       Object.entries(r.kategoriler).map(([k, o]) => satir(esc(k), o)).join("")) + `</div>`;
+  if (r.zamanlama)
+    h += tablo("Maç öncesi ve canlı", "Canlı oranlar bize gecikmeli gelebilir: gol olmuş ama oran henüz güncellenmemişse, kâr gerçekte alınamayacak bir orandan hesaplanır. "
+      + "Bu yüzden canlı, özellikle yüksek oranlı sinyallerin getirisini temkinle okuyun; en güvenilir ölçü maç öncesi satırıdır.",
+      Object.entries(r.zamanlama).map(([k, o]) => satir(esc(k), o)).join(""));
 
   // Öğrenilen düzeltmeler
   const km = r.kalibrasyon_modeli;

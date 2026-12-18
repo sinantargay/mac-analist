@@ -68,6 +68,11 @@
   <div class="kart" id="kesifKarar" style="margin-top:8px"></div>
   <div class="kap" style="margin-top:8px"><table id="kesifTablo"><thead><tr><th>Maç</th><th>Lig</th><th>Seçim</th><th>Oran</th><th>Olasılık</th><th>Sonuç</th></tr></thead><tbody></tbody></table></div>
 
+  <h2>⏱️ İlk yarı / ikinci yarı sınaması</h2>
+  <div class="mut" style="margin-bottom:8px">Bitmiş maçlarda gollerin ne kadarı ilk yarıda atılıyor? Model bunu sabit bir payla tahmin eder.
+    Gerçek pay ileriye dönük sınamada daha iyi sonuç verdiği KANITLANIRSA model kendini ona göre ayarlar; kanıt yoksa dokunmaz. Günde bir yenilenir.</div>
+  <div class="kart" id="yariKart">Yükleniyor…</div>
+
   <h2>Fiyatlar</h2>
   <div class="izgara" id="fiyatlar"></div>
   <div class="mut" style="margin-top:6px">Telefon ve e-postayla tanıtım mesajı yalnız "İletişim izni: evet" olan üyelere gönderilebilir. Değiştirmek için .env'de FIYAT_GUNLUK / FIYAT_HAFTALIK / FIYAT_AYLIK / FIYAT_YILLIK.</div>
@@ -122,8 +127,22 @@ async function kesifYukle(){
     });
   }catch(e){}
 }
+async function yariYukle(){
+  try{
+    const d = await (await fetch("/api/yonetim/yari")).json();
+    if (!d.mac){ $("#yariKart").textContent = "Henüz sınanmadı (sunucu açıldıktan 5 dk sonra çalışır)."; return; }
+    const yz = v => v == null ? "–" : (v * 100).toFixed(1) + "%";
+    const s = (ad, o) => o && o.n ? `${ad}: ${o.karar} (fark ${o.gol_basina_logolab_farki}, aralık ${o.alt} … ${o.ust})` : `${ad}: veri az`;
+    $("#yariKart").textContent = [
+      `Son sınama: ${d.zaman} · ${d.mac} maç, ${d.gol} gol`,
+      `Gerçek ilk yarı payı: ${yz(d.gercek_iy_payi)} · modelin temel payı: ${yz(d.model_iy_payi)} · şu an kullanılan: ${yz(d.uygulanan_iy_payi)}`,
+      s("Genel pay", d.genel_pay), s("Lige göre pay", d.lig_payi), s("Takıma göre pay", d.takim_payi),
+      d.kanitlandi ? "✅ Düzeltme UYGULANIYOR." : "Düzeltme uygulanmıyor (kanıt yok)."].join("\n");
+    $("#yariKart").style.whiteSpace = "pre-wrap";
+  }catch(e){}
+}
 async function yukle(){
-  rakipYukle(); kesifYukle();
+  rakipYukle(); kesifYukle(); yariYukle();
   const d = await (await fetch("/api/yonetim/ozet")).json();
   if (d.hata){ document.querySelector("main").textContent = d.hata; return; }
   const r = d.rapor;

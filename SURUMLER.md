@@ -1,5 +1,10 @@
 # Sürüm Notları
 
+## 2026.12.18-2
+- ⏱️ **İlk yarı / ikinci yarı sınaması (yari_sinama.py):** Bitmiş maçlarda (veri/mac_detay) gollerin ilk yarıya düşen gerçek payı, modelin sabit payıyla (%40.9) karşılaştırılır. Genel, lige ve takıma göre pay ileriye dönük (yalnız önceki maçlarla) sınanır. Günde bir çalışır; sonuç yönetim panelinde.
+- Model, genel pay sınamada daha iyi tahmin ettiği KANITLANIRSA (güven aralığının alt ucu > 0) ilk yarı ağırlığını kendiliğinden düzeltir (veri/yari_ayar.json; sınır ×0.8–1.3). Kanıt yoksa ya da kaybolursa temel modele döner. İlk ön sınama (276 maç): gerçek pay %44.9, model %40.9; fark henüz kanıtlanmadı.
+- 📊 **Karne: maç öncesi ve canlı ayrımı.** Canlı, özellikle oranı ≥2.5 sinyallerin getirisi ayrı gösterilir; canlı oranların gecikmeli gelebileceği açıkça yazılır. Kayıtlar değiştirilmedi, yalnız görünüm eklendi.
+
 ## 2026.12.18-1
 - 🧪 **Sürpriz avcısı (deneme modu):** Az bilinen liglerde (popüler lig listesi dışında), maç öncesi, iki takımı da en az 10 maç verisi olan maçları tarar; oranı 2.4–8 arasında ve modelin piyasadan belirgin yüksek gördüğü en fazla 2 seçimi ayrı bir deftere (veri/kesif_defter.json) yazar, maç bitince sonucunu işler.
 - Karnesi (isabet, ROI ve %95 güven aralığı) yönetim panelinde görünür. ≥300 sonuç ve ROI alt sınırı sıfırın üstü olmadan üyelere öneri olarak gösterilmez.

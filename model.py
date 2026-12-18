@@ -171,9 +171,27 @@ def sonraki_gol(lh_kalan: float, la_kalan: float) -> dict:
 
 
 # ---------------------------------------------------------------- gol zamanlaması
+IY_AGIRLIK, IIY_AGIRLIK = 0.85, 1.15      # temel dakika ağırlıkları (ilk yarı / ikinci yarı)
+
+
+def _iy_carpani() -> float:
+    """İlk yarı ağırlığı düzeltmesi. Yalnız yari_sinama.py ileriye dönük sınamada iyileşmeyi KANITLADIYSA
+    (veri/yari_ayar.json, "kanitlandi": true) uygulanır; yoksa 1.0 (temel model). Sınır: 0.8–1.3."""
+    try:
+        import json
+        from pathlib import Path
+        d = json.loads((Path(__file__).with_name("veri") / "yari_ayar.json").read_text(encoding="utf-8"))
+        return min(max(float(d["iy_carpani"]), 0.8), 1.3) if d.get("kanitlandi") else 1.0
+    except Exception:
+        return 1.0
+
+
+IY_CARPAN = _iy_carpani()
+
+
 def _dk_agirlik(m: int) -> float:
-    """Gollerin ~%55'i ikinci yarıda atılır; ikinci yarı dakikaları daha 'yoğun'."""
-    return 0.85 if m < 45 else 1.15
+    """İkinci yarı dakikaları daha 'yoğun'. İlk yarı ağırlığı, kanıtlanmış gerçek orana göre düzeltilebilir."""
+    return IY_AGIRLIK * IY_CARPAN if m < 45 else IIY_AGIRLIK
 
 
 def gol_zamanlamasi(lh_kalan: float, la_kalan: float, dakika: int) -> dict:
