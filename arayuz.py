@@ -20,7 +20,7 @@ import uyelik
 from api_football import APIFootball
 
 PORT = int(os.getenv("PORT", "8765"))          # barındırma servisleri portu PORT ile verir
-SURUM = "2026.12.14-1"
+SURUM = "2026.12.18-1"
 KLASOR = Path(__file__).parent
 HTML = KLASOR / "arayuz.html"
 STATIK = {  # yol -> (dosya, içerik türü)
@@ -414,6 +414,9 @@ class H(BaseHTTPRequestHandler):
             elif u.path == "/api/yonetim/rakip":
                 import rakip
                 self._json(rakip.rapor())
+            elif u.path == "/api/yonetim/kesif":           # 🧪 sürpriz avcısı (deneme defteri ve karnesi)
+                import kesif
+                self._json({**kesif.karne(), "acik": kesif.acik_mi()})
             elif u.path == "/api/durum":
                 if self._korumali() and not self._yonetici():   # anahtar ipuçları ve iç adres yalnız yöneticiye
                     self._json({"surum": SURUM, "cok_kullanici": True})
@@ -810,6 +813,9 @@ if __name__ == "__main__":
     if config.API_FOOTBALL_KEY:
         import istatistik
         threading.Thread(target=istatistik.dongu, args=(api,), daemon=True).start()
+    if config.API_FOOTBALL_KEY:
+        import kesif                    # 🧪 az bilinen liglerde yüksek oranlı değer avcısı (deneme modu)
+        threading.Thread(target=kesif.dongu, args=(api,), daemon=True).start()
     threading.Thread(target=pazarlama.dongu, daemon=True).start()      # 📣 pazarlama ajanları (saatte bir)
     try:
         tunel.otomatik(PORT)            # 🌍 her yerden erişim açık bırakıldıysa yeniden bağlan

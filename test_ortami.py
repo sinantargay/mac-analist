@@ -9,7 +9,7 @@ from pathlib import Path
 
 def kur() -> Path:
     tmp = Path(tempfile.mkdtemp(prefix="macanalist_test_"))
-    import kayit, kalibrasyon, hakem, gunluk, istatistik, on_kontrol, sinama, sampiyonlar, toto_program, yayin, oz_denetim, uyelik, tunel, pazarlama
+    import kayit, kalibrasyon, hakem, gunluk, istatistik, on_kontrol, sinama, sampiyonlar, toto_program, yayin, oz_denetim, uyelik, tunel, pazarlama, kesif
     kayit.KLASOR, kayit.DB, kayit._db = tmp, tmp / "sinyal_karnesi.db", None
     kalibrasyon.KLASOR, kalibrasyon.DOSYA, kalibrasyon.DB = tmp, tmp / "kalibrasyon.json", tmp / "sinyal_karnesi.db"
     hakem.KLASOR = tmp
@@ -24,4 +24,5 @@ def kur() -> Path:
     uyelik.KLASOR, uyelik.DB = tmp, tmp / "uyeler.db"
     tunel.KLASOR = tmp
     pazarlama.KLASOR = tmp
+    kesif.KLASOR = tmp
     return tmp

@@ -61,6 +61,13 @@
   <div class="kap"><table id="rakipTablo"><thead><tr><th>Özellik</th><th>Rakiplerde</th><th>Bizde</th><th>Öncelik</th><th>Not</th></tr></thead><tbody></tbody></table></div>
   <div class="kart" id="rakipTarama" style="display:none;white-space:pre-wrap;margin-top:10px"></div>
 
+  <h2>🧪 Sürpriz avcısı (deneme modu)</h2>
+  <div class="mut" style="margin-bottom:8px">Az bilinen liglerde, maç öncesi, oranı 2.4–8 arası ve modelin piyasadan belirgin yüksek gördüğü seçimler
+    ayrı bir deftere yazılır. Kanıt eşiği (≥300 sonuç, ROI güven alt sınırı &gt; 0) geçilmeden üyelere öneri olarak gösterilmez.</div>
+  <div class="izgara" id="kesifKart"></div>
+  <div class="kart" id="kesifKarar" style="margin-top:8px"></div>
+  <div class="kap" style="margin-top:8px"><table id="kesifTablo"><thead><tr><th>Maç</th><th>Lig</th><th>Seçim</th><th>Oran</th><th>Olasılık</th><th>Sonuç</th></tr></thead><tbody></tbody></table></div>
+
   <h2>Fiyatlar</h2>
   <div class="izgara" id="fiyatlar"></div>
   <div class="mut" style="margin-top:6px">Telefon ve e-postayla tanıtım mesajı yalnız "İletişim izni: evet" olan üyelere gönderilebilir. Değiştirmek için .env'de FIYAT_GUNLUK / FIYAT_HAFTALIK / FIYAT_AYLIK / FIYAT_YILLIK.</div>
@@ -96,8 +103,27 @@ async function rakipYukle(){
     }
   }catch(e){}
 }
+async function kesifYukle(){
+  try{
+    const d = await (await fetch("/api/yonetim/kesif")).json();
+    const g = d.genel || {}, yz = v => v == null ? "–" : (v * 100).toFixed(1) + "%";
+    const k = $("#kesifKart"); k.innerHTML = "";
+    [["Durum", d.acik ? "Çalışıyor" : "Kapalı (yalnız sunucuda)"], ["Sonuçlanan", g.n || 0], ["Bekleyen", d.bekleyen || 0],
+     ["İsabet / beklenen", g.n ? yz(g.isabet) + " / " + yz(g.beklenen_isabet) : "–"], ["Ort. oran", g.ort_oran ?? "–"],
+     ["ROI (%95 aralık)", g.n ? yz(g.roi) + " (" + yz(g.roi_alt) + " … " + yz(g.roi_ust) + ")" : "–"]]
+      .forEach(([a, v]) => { const c = el("div", null, "kart"); c.appendChild(el("div", a, "mut")); c.appendChild(el("b", String(v))); k.appendChild(c); });
+    $("#kesifKarar").textContent = d.karar || "";
+    const tb = $("#kesifTablo tbody"); tb.innerHTML = "";
+    (d.son || []).forEach(s => {
+      const tr = document.createElement("tr");
+      const so = s.sonuc === "kazandi" ? "✅" : s.sonuc === "kaybetti" ? "❌" : s.sonuc ? s.sonuc : "⏳";
+      [s.mac, s.lig, s.baslik, s.oran, yz(s.olasilik), so].forEach(v => tr.appendChild(el("td", String(v))));
+      tb.appendChild(tr);
+    });
+  }catch(e){}
+}
 async function yukle(){
-  rakipYukle();
+  rakipYukle(); kesifYukle();
   const d = await (await fetch("/api/yonetim/ozet")).json();
   if (d.hata){ document.querySelector("main").textContent = d.hata; return; }
   const r = d.rapor;

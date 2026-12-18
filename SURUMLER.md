@@ -1,5 +1,11 @@
 # Sürüm Notları
 
+## 2026.12.18-1
+- 🧪 **Sürpriz avcısı (deneme modu):** Az bilinen liglerde (popüler lig listesi dışında), maç öncesi, iki takımı da en az 10 maç verisi olan maçları tarar; oranı 2.4–8 arasında ve modelin piyasadan belirgin yüksek gördüğü en fazla 2 seçimi ayrı bir deftere (veri/kesif_defter.json) yazar, maç bitince sonucunu işler.
+- Karnesi (isabet, ROI ve %95 güven aralığı) yönetim panelinde görünür. ≥300 sonuç ve ROI alt sınırı sıfırın üstü olmadan üyelere öneri olarak gösterilmez.
+- Neden deneme: Geçmiş kayıt incelemesinde (6.989 sinyal) yüksek oranlı kârın çoğu canlı oranlarda çıktı; bu, gecikmeli gelen canlı oranlardan kaynaklanıyor olabilir. Maç öncesi yüksek oranlı seçimlerde avantaj henüz kanıtlanmadı.
+- Yalnız sunucuda çalışır (COK_KULLANICI=1); bilgisayarda kapalıdır (KESIF=1 ile açılır). API kotasına pay bırakır. Model olasılıkları ve mevcut sinyal eşikleri DEĞİŞTİRİLMEDİ.
+
 ## 2026.12.14-1
 - 🔄 **Karşı senaryo (canlı maçlar):** Bir takım baskılıyken öbür takımın sonraki golü atma ihtimali, bu gol "şimdi" gelirse kazanma ihtimallerinin nasıl değişeceği ve hangi tahminlerin boşa düşeceği her canlı maçta ayrı kartta gösterilir. Baskının verimli olup olmadığı (şut başına xG) ve kontra tehlikesi (öbür tarafın az ama net pozisyonları) uyarı olarak yazılır. Model olasılıkları DEĞİŞTİRİLMEDİ; aynı modelden senaryo hesabı yapılır.
 - Sohbet asistanı (Claude ve yerel) canlı maçta tek yönlü yorum yapmaz; ikinci ihtimali ve kontra riskini mutlaka söyler.
