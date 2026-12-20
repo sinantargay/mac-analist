@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maç Analist · Yönetim</title>
+<link rel="icon" href="/icon-192.png">
+<style>
+  :root{--bg:#eef3fa;--panel:#fff;--line:#d6e0ee;--txt:#0d1b33;--mut:#5a6b85;--lac:#0b3a82;--lac2:#0f4fa8;--yes:#15803d;--red:#d92d20}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  header{background:var(--lac);color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center}
+  header a{color:#fff}
+  main{max-width:1100px;margin:0 auto;padding:20px}
+  h1{font-size:20px;margin:0}
+  h2{font-size:18px;margin:26px 0 10px}
+  .izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+  .kart{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .kart .s{font-size:24px;font-weight:800}
+  .kart .e{color:var(--mut);font-size:13px}
+  .paylasim{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+  .paylasim .bas{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px;font-weight:700}
+  .paylasim pre{white-space:pre-wrap;margin:0;font:inherit;color:var(--txt)}
+  button{font:inherit;border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;cursor:pointer}
+  button.ana{background:var(--lac2);color:#fff;border-color:var(--lac2);font-weight:700}
+  table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}
+  th{background:#f2f6fc;color:var(--mut);font-size:12.5px}
+  .mut{color:var(--mut);font-size:13px}
+  select,input{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px}
+  .kap{overflow-x:auto}
+  .mesaj{margin-left:8px;font-size:13px}
+</style>
+</head>
+<body>
+<header><h1>📣 Maç Analist · Yönetim</h1><a href="/">← Uygulamaya dön</a></header>
+<main>
+  <div class="mut" id="zaman"></div>
+  <h2>Satış hunisi (Rapor ajanı)</h2>
+  <div class="izgara" id="huni"></div>
+  <div class="mut" id="raporNot" style="margin-top:6px"></div>
+
+  <h2>Tanıtım bağlantınız</h2>
+  <div class="kart"><div id="link" style="font-weight:700;word-break:break-all"></div>
+    <div class="mut">Bu bağlantıyla gelen yeni üye ek ücretsiz analiz alır; ilk aboneliğini aldığında size ödül gün eklenir.</div>
+    <div style="margin-top:8px"><button id="kopyaLink">Bağlantıyı kopyala</button></div></div>
+
+  <h2>Video reklamlar</h2>
+  <div class="kart">Günün gerçek verisiyle Instagram Reels / Hikâye ve X için hareketli video (MP4) oluşturun.
+    <div style="margin-top:8px"><a href="/yonetim/video"><button class="ana">🎬 Video stüdyosunu aç</button></a></div></div>
+
+  <h2>Bugünün paylaşımları (İçerik ajanı)
+    <button class="ana" id="yenile" style="margin-left:10px;font-size:13px">Yeniden üret</button></h2>
+  <div class="mut" style="margin-bottom:10px">Metinler yalnız defterdeki gerçek sonuçlardan üretilir. Paylaşımı siz yaparsınız; hesaplarınıza otomatik gönderim yoktur.</div>
+  <div id="paylasimlar"></div>
+
+  <h2>Rakip karşılaştırması (Araştırma ajanı)
+    <button class="ana" id="rakipTara" style="margin-left:10px;font-size:13px">🔎 İnternetten yeniden tara</button></h2>
+  <div class="mut" style="margin-bottom:8px">Benzer site ve uygulamalarda olup bizde olmayanlar. Ajan kodu kendisi değiştirmez;
+    bulduklarını buraya yazar, uygulanacakları siz seçersiniz. Model/olasılık değiştiren öneriler önce sınanır.</div>
+  <div class="kap"><table id="rakipTablo"><thead><tr><th>Özellik</th><th>Rakiplerde</th><th>Bizde</th><th>Öncelik</th><th>Not</th></tr></thead><tbody></tbody></table></div>
+  <div class="kart" id="rakipTarama" style="display:none;white-space:pre-wrap;margin-top:10px"></div>
+
+  <h2>🧪 Sürpriz avcısı (deneme modu)</h2>
+  <div class="mut" style="margin-bottom:8px">Az bilinen liglerde, maç öncesi, oranı 2.4–8 arası ve modelin piyasadan belirgin yüksek gördüğü seçimler
+    ayrı bir deftere yazılır. Kanıt eşiği (≥300 sonuç, ROI güven alt sınırı &gt; 0) geçilmeden üyelere öneri olarak gösterilmez.</div>
+  <div class="izgara" id="kesifKart"></div>
+  <div class="kart" id="kesifKarar" style="margin-top:8px"></div>
+  <div class="kap" style="margin-top:8px"><table id="kesifTablo"><thead><tr><th>Maç</th><th>Lig</th><th>Seçim</th><th>Oran</th><th>Olasılık</th><th>Sonuç</th></tr></thead><tbody></tbody></table></div>
+
+  <h2>⏱️ İlk yarı / ikinci yarı sınaması</h2>
+  <div class="mut" style="margin-bottom:8px">Bitmiş maçlarda gollerin ne kadarı ilk yarıda atılıyor? Model bunu sabit bir payla tahmin eder.
+    Gerçek pay ileriye dönük sınamada daha iyi sonuç verdiği KANITLANIRSA model kendini ona göre ayarlar; kanıt yoksa dokunmaz. Günde bir yenilenir.</div>
+  <div class="kart" id="yariKart">Yükleniyor…</div>
+
+  <h2>Fiyatlar</h2>
+  <div class="izgara" id="fiyatlar"></div>
+  <div class="mut" style="margin-top:6px">Telefon ve e-postayla tanıtım mesajı yalnız "İletişim izni: evet" olan üyelere gönderilebilir. Değiştirmek için .env'de FIYAT_GUNLUK / FIYAT_HAFTALIK / FIYAT_AYLIK / FIYAT_YILLIK.</div>
+
+  <h2>Üyeler</h2>
+  <div class="kart" style="margin-bottom:10px">
+    Abonelik tanımla: <input id="abE" placeholder="e-posta" style="min-width:220px">
+    <select id="abP"></select> <button class="ana" id="abVer">Tanımla</button><span class="mesaj" id="abM"></span>
+    <div class="mut">Ödeme alındıktan sonra kullanın (çevrim içi ödeme bağlanınca bu adım otomatik olacak).</div>
+  </div>
+  <div class="kap"><table id="uyeler"><thead><tr><th>E-posta</th><th>Ad soyad</th><th>Telefon</th><th>Kayıt</th><th>Durum</th><th>Deneme</th><th>Davet eden</th><th>İletişim izni</th></tr></thead><tbody></tbody></table></div>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+function el(t, m, c){ const e = document.createElement(t); if (m != null) e.textContent = m; if (c) e.className = c; return e; }
+async function kopyala(metin, btn){
+  try{ await navigator.clipboard.writeText(metin); btn.textContent = "Kopyalandı ✓"; }catch(e){ btn.textContent = "Elle seçin"; }
+  setTimeout(() => btn.textContent = "Kopyala", 1800);
+}
+async function rakipYukle(){
+  try{
+    const d = await (await fetch("/api/yonetim/rakip")).json();
+    const tb = $("#rakipTablo tbody"); tb.innerHTML = "";
+    (d.ozellikler || []).forEach(o => {
+      const tr = document.createElement("tr");
+      const bz = o.bizde === true ? "✅ var" : o.bizde === "kısmen" ? "🟡 kısmen" : "❌ yok";
+      [o.ozellik, o.rakipler, bz, o.oncelik || "–", o.not || ""].forEach(v => tr.appendChild(el("td", v)));
+      tb.appendChild(tr);
+    });
+    if (d.son_tarama && d.son_tarama.metin){
+      $("#rakipTarama").style.display = "block";
+      $("#rakipTarama").textContent = "Son tarama (" + d.son_tarama.zaman + "):\n\n" + d.son_tarama.metin;
+    }
+  }catch(e){}
+}
+async function kesifYukle(){
+  try{
+    const d = await (await fetch("/api/yonetim/kesif")).json();
+    const g = d.genel || {}, yz = v => v == null ? "–" : (v * 100).toFixed(1) + "%";
+    const k = $("#kesifKart"); k.innerHTML = "";
+    [["Durum", d.acik ? "Çalışıyor" : "Kapalı (yalnız sunucuda)"], ["Sonuçlanan", g.n || 0], ["Bekleyen", d.bekleyen || 0],
+     ["İsabet / beklenen", g.n ? yz(g.isabet) + " / " + yz(g.beklenen_isabet) : "–"], ["Ort. oran", g.ort_oran ?? "–"],
+     ["ROI (%95 aralık)", g.n ? yz(g.roi) + " (" + yz(g.roi_alt) + " … " + yz(g.roi_ust) + ")" : "–"]]
+      .forEach(([a, v]) => { const c = el("div", null, "kart"); c.appendChild(el("div", a, "mut")); c.appendChild(el("b", String(v))); k.appendChild(c); });
+    $("#kesifKarar").textContent = d.karar || "";
+    const tb = $("#kesifTablo tbody"); tb.innerHTML = "";
+    (d.son || []).forEach(s => {
+      const tr = document.createElement("tr");
+      const so = s.sonuc === "kazandi" ? "✅" : s.sonuc === "kaybetti" ? "❌" : s.sonuc ? s.sonuc : "⏳";
+      [s.mac, s.lig, s.baslik, s.oran, yz(s.olasilik), so].forEach(v => tr.appendChild(el("td", String(v))));
+      tb.appendChild(tr);
+    });
+  }catch(e){}
+}
+async function yariYukle(){
+  try{
+    const d = await (await fetch("/api/yonetim/yari")).json();
+    if (!d.mac){ $("#yariKart").textContent = "Henüz sınanmadı (sunucu açıldıktan 5 dk sonra çalışır)."; return; }
+    const yz = v => v == null ? "–" : (v * 100).toFixed(1) + "%";
+    const s = (ad, o) => o && o.n ? `${ad}: ${o.karar} (fark ${o.gol_basina_logolab_farki}, aralık ${o.alt} … ${o.ust})` : `${ad}: veri az`;
+    $("#yariKart").textContent = [
+      `Son sınama: ${d.zaman} · ${d.mac} maç, ${d.gol} gol`,
+      `Gerçek ilk yarı payı: ${yz(d.gercek_iy_payi)} · modelin temel payı: ${yz(d.model_iy_payi)} · şu an kullanılan: ${yz(d.uygulanan_iy_payi)}`,
+      s("Genel pay", d.genel_pay), s("Lige göre pay", d.lig_payi), s("Takıma göre pay", d.takim_payi),
+      d.kanitlandi ? "✅ Düzeltme UYGULANIYOR." : "Düzeltme uygulanmıyor (kanıt yok)."].join("\n");
+    $("#yariKart").style.whiteSpace = "pre-wrap";
+  }catch(e){}
+}
+async function yukle(){
+  rakipYukle(); kesifYukle(); yariYukle();
+  const d = await (await fetch("/api/yonetim/ozet")).json();
+  if (d.hata){ document.querySelector("main").textContent = d.hata; return; }
+  const r = d.rapor;
+  $("#zaman").textContent = "Rapor: " + r.zaman;
+  const kartlar = [["Üye", r.uye], ["Bugün yeni", r.yeni_bugun], ["7 günde yeni", r.yeni_7gun], ["Aktif deneme", r.deneme_aktif],
+    ["Denemeden aboneye", r.denemeden_aboneye], ["Aktif abone", r.aktif_abone_toplam], ["Aylık gelir (tahmini)", r.aylik_gelir_tahmini],
+    ["Son 30 gün ciro", r.son30_ciro], ["Davetle gelen", r.davetle_gelen],
+    ["API çağrısı (bu oturum)", (r.api || {}).cagri ?? "–"], ["Önbellekten", (r.api || {}).onbellekten ?? "–"],
+    ["API kalan (bugün)", (r.api || {}).kalan ?? "–"]];
+  const h = $("#huni"); h.innerHTML = "";
+  kartlar.forEach(([e, s]) => { const k = el("div", null, "kart"); k.appendChild(el("div", String(s), "s")); k.appendChild(el("div", e, "e")); h.appendChild(k); });
+  $("#raporNot").textContent = r.not;
+  $("#link").textContent = d.link;
+  $("#kopyaLink").onclick = () => kopyala(d.link, $("#kopyaLink"));
+  const p = $("#paylasimlar"); p.innerHTML = "";
+  ((d.gun || {}).paylasimlar || []).forEach(x => {
+    const k = el("div", null, "paylasim"); const b = el("div", null, "bas");
+    b.appendChild(el("span", `${x.kanal} · ${x.tur}`)); const btn = el("button", "Kopyala"); btn.onclick = () => kopyala(x.metin, btn); b.appendChild(btn);
+    k.appendChild(b); k.appendChild(el("pre", x.metin)); p.appendChild(k);
+  });
+  if (!p.children.length) p.appendChild(el("div", "Bugün için paylaşım yok (defterde henüz bugünün seçimi ya da dünün sonucu yok).", "mut"));
+  const f = $("#fiyatlar"); f.innerHTML = ""; $("#abP").innerHTML = "";
+  d.planlar.forEach(x => { const k = el("div", null, "kart"); k.appendChild(el("div", x.fiyat, "s")); k.appendChild(el("div", `${x.ad} · günü ${x.gunluk_maliyet}`, "e")); f.appendChild(k);
+    const o = el("option", `${x.ad} (${x.fiyat})`); o.value = x.kod; $("#abP").appendChild(o); });
+  const tb = $("#uyeler tbody"); tb.innerHTML = "";
+  d.uyeler.forEach(u => { const tr = el("tr"); [u.eposta, u.ad_soyad, u.telefon, u.kayit, u.durum, u.deneme, u.davet_eden || "", u.izin].forEach(v => tr.appendChild(el("td", v))); tb.appendChild(tr); });
+}
+$("#yenile").onclick = async () => { await fetch("/api/yonetim/uret", {method: "POST", headers: {"Content-Type": "application/json"}, body: "{}"}); yukle(); };
+$("#abVer").onclick = async () => {
+  const r = await (await fetch("/api/yonetim/abonelik", {method: "POST", headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({eposta: $("#abE").value, plan: $("#abP").value})})).json();
+  $("#abM").textContent = r.mesaj; $("#abM").style.color = r.ok ? "var(--yes)" : "var(--red)"; if (r.ok) yukle();
+};
+yukle();
+$("#rakipTara").onclick = async () => {
+  const b = $("#rakipTara"); b.disabled = true; b.textContent = "Taranıyor (1-2 dk)…";
+  try{
+    const j = await (await fetch("/api/yonetim/rakip/tara", {method: "POST", headers: {"Content-Type": "application/json"}, body: "{}"})).json();
+    if (!j.ok) alertYok(j.mesaj); await rakipYukle();
+  }catch(e){ alertYok("Tarama yapılamadı: " + e.message); }
+  b.disabled = false; b.textContent = "🔎 İnternetten yeniden tara";
+};
+function alertYok(m){ $("#rakipTarama").style.display = "block"; $("#rakipTarama").textContent = m; }
+</script>
+</body>
+</html>

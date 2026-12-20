@@ -4413,8 +4413,10 @@
    "oran": 2.65,
    "p": 0.309,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797172801.4621677
+   "durum": "kaybetti",
+   "zaman": 1797172801.4621677,
+   "skor": "İY 1-1 · MS 3-1",
+   "cozum": 1797769242.721401
   },
   {
    "anahtar": "1584497|yorumcu_cift|",
@@ -4441,8 +4443,10 @@
    "oran": 1.75,
    "p": 0.475,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797172801.9843314
+   "durum": "kazandi",
+   "zaman": 1797172801.9843314,
+   "skor": "İY 1-1 · MS 3-1",
+   "cozum": 1797769242.7215073
   },
   {
    "anahtar": "1558706|ist_gol|",
@@ -6519,8 +6523,10 @@
    "oran": 1.25,
    "p": 0.784,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797104261.7076313
+   "durum": "kazandi",
+   "zaman": 1797104261.7076313,
+   "skor": "İY 1-1 · MS 4-1",
+   "cozum": 1797769242.7216225
   },
   {
    "anahtar": "1557507|yorumcu_iyms|",
@@ -6537,8 +6543,10 @@
    "oran": 2.5,
    "p": 0.333,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797104261.765493
+   "durum": "kaybetti",
+   "zaman": 1797104261.765493,
+   "skor": "İY 1-1 · MS 4-1",
+   "cozum": 1797769242.7216678
   },
   {
    "anahtar": "1557507|ist_korner|",
@@ -6557,8 +6565,10 @@
    "oran": 1.18,
    "p": 0.78,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797104261.820593
+   "durum": "kazandi",
+   "zaman": 1797104261.820593,
+   "skor": "İY 1-1 · MS 4-1",
+   "cozum": 1797769242.7217348
   },
   {
    "anahtar": "1557507|yorumcu_cift|",
@@ -6585,8 +6595,10 @@
    "oran": 1.63,
    "p": 0.515,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797104261.8762834
+   "durum": "kazandi",
+   "zaman": 1797104261.8762834,
+   "skor": "İY 1-1 · MS 4-1",
+   "cozum": 1797769242.72184
   },
   {
    "anahtar": "1557507|ist_kart|",
@@ -6605,8 +6617,10 @@
    "oran": 1.13,
    "p": 0.795,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147529.2606506
+   "durum": "kazandi",
+   "zaman": 1797147529.2606506,
+   "skor": "İY 1-1 · MS 4-1",
+   "cozum": 1797769242.721904
   },
   {
    "anahtar": "1576263|en_saglam|",
@@ -6623,8 +6637,10 @@
    "oran": 1.16,
    "p": 0.833,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797145588.0909524
+   "durum": "kazandi",
+   "zaman": 1797145588.0909524,
+   "skor": "İY 0-1 · MS 0-2",
+   "cozum": 1797769242.7219222
   },
   {
    "anahtar": "1570483|en_saglam|",
@@ -6641,8 +6657,10 @@
    "oran": 1.1,
    "p": 0.865,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797145588.1805909
+   "durum": "kazandi",
+   "zaman": 1797145588.1805909,
+   "skor": "İY 2-2 · MS 2-2",
+   "cozum": 1797769242.721938
   },
   {
    "anahtar": "1550230|en_saglam|",
@@ -6659,8 +6677,10 @@
    "oran": 1.13,
    "p": 0.854,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797145588.278891
+   "durum": "kazandi",
+   "zaman": 1797145588.278891,
+   "skor": "İY 1-2 · MS 3-3",
+   "cozum": 1797769242.7219534
   },
   {
    "anahtar": "1558700|en_saglam|",
@@ -6677,8 +6697,10 @@
    "oran": 1.1,
    "p": 0.873,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797145588.3648324
+   "durum": "kazandi",
+   "zaman": 1797145588.3648324,
+   "skor": "İY 2-0 · MS 2-1",
+   "cozum": 1797769242.7219672
   },
   {
    "anahtar": "1584497|en_saglam|",
@@ -6695,8 +6717,10 @@
    "oran": 1.15,
    "p": 0.852,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797145588.448052
+   "durum": "kazandi",
+   "zaman": 1797145588.448052,
+   "skor": "İY 1-1 · MS 3-1",
+   "cozum": 1797769242.721979
   },
   {
    "anahtar": "1585865|en_saglam|",
@@ -6713,8 +6737,10 @@
    "oran": 1.14,
    "p": 0.824,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797145588.531728
+   "durum": "kazandi",
+   "zaman": 1797145588.531728,
+   "skor": "İY 0-2 · MS 0-2",
+   "cozum": 1797769242.721992
   },
   {
    "anahtar": "1575255|en_saglam|",
@@ -6731,8 +6757,10 @@
    "oran": 1.12,
    "p": 0.876,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797145588.613981
+   "durum": "kazandi",
+   "zaman": 1797145588.613981,
+   "skor": "İY 0-1 · MS 0-3",
+   "cozum": 1797769242.722005
   },
   {
    "anahtar": "1552252|en_saglam|",
@@ -6749,8 +6777,10 @@
    "oran": 1.1,
    "p": 0.89,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797145588.7001717
+   "durum": "kazandi",
+   "zaman": 1797145588.7001717,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1797769242.7220168
   },
   {
    "anahtar": "1557510|en_saglam|",
@@ -6767,8 +6797,10 @@
    "oran": 1.17,
    "p": 0.84,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797145588.788901
+   "durum": "kazandi",
+   "zaman": 1797145588.788901,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1797769242.7220287
   },
   {
    "anahtar": "1575567|en_saglam|",
@@ -6785,8 +6817,10 @@
    "oran": 1.1,
    "p": 0.879,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797145588.8724937
+   "durum": "kazandi",
+   "zaman": 1797145588.8724937,
+   "skor": "İY 1-1 · MS 3-2",
+   "cozum": 1797769242.7220416
   },
   {
    "anahtar": "1584500|ist_gol|",
@@ -6803,8 +6837,10 @@
    "oran": 1.3,
    "p": 0.76,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147521.8631287
+   "durum": "kazandi",
+   "zaman": 1797147521.8631287,
+   "skor": "İY 2-1 · MS 2-1",
+   "cozum": 1797769242.722055
   },
   {
    "anahtar": "1584500|ist_korner|",
@@ -6823,8 +6859,10 @@
    "oran": 1.23,
    "p": 0.743,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147521.948087
+   "durum": "kazandi",
+   "zaman": 1797147521.948087,
+   "skor": "İY 2-1 · MS 2-1",
+   "cozum": 1797769242.7220833
   },
   {
    "anahtar": "1584499|ist_gol|",
@@ -6841,8 +6879,10 @@
    "oran": 1.31,
    "p": 0.729,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797161752.466007
+   "durum": "kaybetti",
+   "zaman": 1797161752.466007,
+   "skor": "İY 1-0 · MS 3-1",
+   "cozum": 1797769242.7220998
   },
   {
    "anahtar": "1584499|ist_korner|",
@@ -6861,8 +6901,10 @@
    "oran": 1.13,
    "p": 0.81,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147524.3308606
+   "durum": "kazandi",
+   "zaman": 1797147524.3308606,
+   "skor": "İY 1-0 · MS 3-1",
+   "cozum": 1797769242.722123
   },
   {
    "anahtar": "1584501|ist_gol|",
@@ -6879,8 +6921,10 @@
    "oran": 1.43,
    "p": 0.691,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797161754.026223
+   "durum": "kaybetti",
+   "zaman": 1797161754.026223,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1797769242.722139
   },
   {
    "anahtar": "1584501|ist_korner|",
@@ -6899,8 +6943,10 @@
    "oran": 1.15,
    "p": 0.803,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147526.6430779
+   "durum": "kaybetti",
+   "zaman": 1797147526.6430779,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1797769242.72216
   },
   {
    "anahtar": "1584501|ist_kart|",
@@ -6919,8 +6965,10 @@
    "oran": null,
    "p": 0.751,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147526.723838
+   "durum": "kaybetti",
+   "zaman": 1797147526.723838,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1797769242.7221866
   },
   {
    "anahtar": "1584497|ist_gol|",
@@ -6937,8 +6985,10 @@
    "oran": 1.47,
    "p": 0.63,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171138.852011
+   "durum": "kazandi",
+   "zaman": 1797171138.852011,
+   "skor": "İY 1-1 · MS 3-1",
+   "cozum": 1797769242.722197
   },
   {
    "anahtar": "1584497|ist_korner|",
@@ -6957,8 +7007,10 @@
    "oran": 1.18,
    "p": 0.781,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147527.6441607
+   "durum": "kazandi",
+   "zaman": 1797147527.6441607,
+   "skor": "İY 1-1 · MS 3-1",
+   "cozum": 1797769242.7222197
   },
   {
    "anahtar": "1584497|ist_kart|",
@@ -6977,8 +7029,10 @@
    "oran": 1.72,
    "p": 0.699,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147527.7187684
+   "durum": "kazandi",
+   "zaman": 1797147527.7187684,
+   "skor": "İY 1-1 · MS 3-1",
+   "cozum": 1797769242.7222462
   },
   {
    "anahtar": "1557508|ist_gol|",
@@ -6995,8 +7049,10 @@
    "oran": 1.25,
    "p": 0.753,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797161766.900417
+   "durum": "kazandi",
+   "zaman": 1797161766.900417,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1797769242.722261
   },
   {
    "anahtar": "1557508|ist_korner|",
@@ -7015,8 +7071,10 @@
    "oran": 1.19,
    "p": 0.773,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797165367.3680253
+   "durum": "kaybetti",
+   "zaman": 1797165367.3680253,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1797769242.7222812
   },
   {
    "anahtar": "1557508|ist_kart|",
@@ -7035,8 +7093,10 @@
    "oran": 1.16,
    "p": 0.813,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147531.5889134
+   "durum": "kazandi",
+   "zaman": 1797147531.5889134,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1797769242.722305
   },
   {
    "anahtar": "1557516|ist_gol|",
@@ -7053,8 +7113,10 @@
    "oran": 1.18,
    "p": 0.802,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797167530.5307484
+   "durum": "kaybetti",
+   "zaman": 1797167530.5307484,
+   "skor": "İY 1-1 · MS 2-2",
+   "cozum": 1797769242.7223198
   },
   {
    "anahtar": "1557516|ist_korner|",
@@ -7073,8 +7135,10 @@
    "oran": 1.24,
    "p": 0.783,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797161768.5247686
+   "durum": "kazandi",
+   "zaman": 1797161768.5247686,
+   "skor": "İY 1-1 · MS 2-2",
+   "cozum": 1797769242.7223413
   },
   {
    "anahtar": "1557516|ist_kart|",
@@ -7093,8 +7157,10 @@
    "oran": 1.36,
    "p": 0.738,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147533.8932428
+   "durum": "kazandi",
+   "zaman": 1797147533.8932428,
+   "skor": "İY 1-1 · MS 2-2",
+   "cozum": 1797769242.7223678
   },
   {
    "anahtar": "1557509|ist_gol|",
@@ -7111,8 +7177,10 @@
    "oran": 1.2,
    "p": 0.817,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797161770.3292527
+   "durum": "kazandi",
+   "zaman": 1797161770.3292527,
+   "skor": "İY 0-2 · MS 0-6",
+   "cozum": 1797769242.7223825
   },
   {
    "anahtar": "1557509|ist_korner|",
@@ -7131,8 +7199,10 @@
    "oran": 1.18,
    "p": 0.795,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147536.0953224
+   "durum": "kazandi",
+   "zaman": 1797147536.0953224,
+   "skor": "İY 0-2 · MS 0-6",
+   "cozum": 1797769242.7224023
   },
   {
    "anahtar": "1557509|ist_kart|",
@@ -7151,8 +7221,10 @@
    "oran": 1.15,
    "p": 0.807,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147536.1893318
+   "durum": "kazandi",
+   "zaman": 1797147536.1893318,
+   "skor": "İY 0-2 · MS 0-6",
+   "cozum": 1797769242.7224767
   },
   {
    "anahtar": "1557510|ist_gol|",
@@ -7169,8 +7241,10 @@
    "oran": 1.53,
    "p": 0.651,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797165377.2591531
+   "durum": "kazandi",
+   "zaman": 1797165377.2591531,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1797769242.722489
   },
   {
    "anahtar": "1557510|ist_korner|",
@@ -7189,8 +7263,10 @@
    "oran": 1.2,
    "p": 0.768,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147537.010496
+   "durum": "kazandi",
+   "zaman": 1797147537.010496,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1797769242.7225115
   },
   {
    "anahtar": "1557510|ist_kart|",
@@ -7209,8 +7285,10 @@
    "oran": 1.23,
    "p": 0.806,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147537.1394393
+   "durum": "kazandi",
+   "zaman": 1797147537.1394393,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1797769242.7225335
   },
   {
    "anahtar": "1570483|ist_gol|",
@@ -7227,8 +7305,10 @@
    "oran": 1.24,
    "p": 0.801,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797161773.6702726
+   "durum": "kazandi",
+   "zaman": 1797161773.6702726,
+   "skor": "İY 2-2 · MS 2-2",
+   "cozum": 1797769242.7225444
   },
   {
    "anahtar": "1570483|ist_korner|",
@@ -7247,8 +7327,10 @@
    "oran": 1.21,
    "p": 0.805,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147538.5409288
+   "durum": "kazandi",
+   "zaman": 1797147538.5409288,
+   "skor": "İY 2-2 · MS 2-2",
+   "cozum": 1797769242.7225626
   },
   {
    "anahtar": "1570485|ist_gol|",
@@ -7265,8 +7347,10 @@
    "oran": 1.29,
    "p": 0.794,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147540.7663643
+   "durum": "kazandi",
+   "zaman": 1797147540.7663643,
+   "skor": "İY 1-0 · MS 1-1",
+   "cozum": 1797769242.722577
   },
   {
    "anahtar": "1570485|ist_korner|",
@@ -7285,8 +7369,10 @@
    "oran": 1.17,
    "p": 0.803,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147540.834466
+   "durum": "kazandi",
+   "zaman": 1797147540.834466,
+   "skor": "İY 1-0 · MS 1-1",
+   "cozum": 1797769242.722596
   },
   {
    "anahtar": "1570485|ist_kart|",
@@ -7305,8 +7391,10 @@
    "oran": 1.21,
    "p": 0.794,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797161775.2716513
+   "durum": "kazandi",
+   "zaman": 1797161775.2716513,
+   "skor": "İY 1-0 · MS 1-1",
+   "cozum": 1797769242.7226176
   },
   {
    "anahtar": "1570491|ist_gol|",
@@ -7323,8 +7411,10 @@
    "oran": 1.25,
    "p": 0.763,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147543.6101935
+   "durum": "kazandi",
+   "zaman": 1797147543.6101935,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1797769242.7257977
   },
   {
    "anahtar": "1570491|ist_korner|",
@@ -7343,8 +7433,10 @@
    "oran": 1.22,
    "p": 0.778,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147543.6829445
+   "durum": "kazandi",
+   "zaman": 1797147543.6829445,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1797769242.7258625
   },
   {
    "anahtar": "1570491|ist_kart|",
@@ -7363,8 +7455,10 @@
    "oran": 1.23,
    "p": 0.728,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147543.7405064
+   "durum": "kazandi",
+   "zaman": 1797147543.7405064,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1797769242.7258976
   },
   {
    "anahtar": "1570490|ist_gol|",
@@ -7381,8 +7475,10 @@
    "oran": 1.29,
    "p": 0.716,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147545.7436378
+   "durum": "kazandi",
+   "zaman": 1797147545.7436378,
+   "skor": "İY 1-0 · MS 5-0",
+   "cozum": 1797769242.7259214
   },
   {
    "anahtar": "1570490|ist_korner|",
@@ -7401,8 +7497,10 @@
    "oran": 1.17,
    "p": 0.789,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147545.8211477
+   "durum": "kazandi",
+   "zaman": 1797147545.8211477,
+   "skor": "İY 1-0 · MS 5-0",
+   "cozum": 1797769242.725945
   },
   {
    "anahtar": "1570490|ist_kart|",
@@ -7421,8 +7519,10 @@
    "oran": 1.32,
    "p": 0.785,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797165383.784321
+   "durum": "kazandi",
+   "zaman": 1797165383.784321,
+   "skor": "İY 1-0 · MS 5-0",
+   "cozum": 1797769242.7259722
   },
   {
    "anahtar": "1550232|ist_gol|",
@@ -7439,8 +7539,10 @@
    "oran": 1.61,
    "p": 0.655,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147548.0387874
+   "durum": "kazandi",
+   "zaman": 1797147548.0387874,
+   "skor": "İY 1-1 · MS 2-1",
+   "cozum": 1797769242.7259917
   },
   {
    "anahtar": "1550232|ist_korner|",
@@ -7459,8 +7561,10 @@
    "oran": 1.17,
    "p": 0.782,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147548.116877
+   "durum": "kaybetti",
+   "zaman": 1797147548.116877,
+   "skor": "İY 1-1 · MS 2-1",
+   "cozum": 1797769242.7260206
   },
   {
    "anahtar": "1550232|ist_kart|",
@@ -7479,8 +7583,10 @@
    "oran": 1.09,
    "p": 0.718,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147548.2047122
+   "durum": "kazandi",
+   "zaman": 1797147548.2047122,
+   "skor": "İY 1-1 · MS 2-1",
+   "cozum": 1797769242.72605
   },
   {
    "anahtar": "1550230|ist_gol|",
@@ -7497,8 +7603,10 @@
    "oran": 1.12,
    "p": 0.81,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147549.066447
+   "durum": "kazandi",
+   "zaman": 1797147549.066447,
+   "skor": "İY 1-2 · MS 3-3",
+   "cozum": 1797769242.726069
   },
   {
    "anahtar": "1550230|ist_korner|",
@@ -7517,8 +7625,10 @@
    "oran": 1.23,
    "p": 0.762,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147549.148256
+   "durum": "kazandi",
+   "zaman": 1797147549.148256,
+   "skor": "İY 1-2 · MS 3-3",
+   "cozum": 1797769242.7260902
   },
   {
    "anahtar": "1550230|ist_kart|",
@@ -7537,8 +7647,10 @@
    "oran": 1.14,
    "p": 0.816,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147549.1928184
+   "durum": "kazandi",
+   "zaman": 1797147549.1928184,
+   "skor": "İY 1-2 · MS 3-3",
+   "cozum": 1797769242.7261178
   },
   {
    "anahtar": "1550235|ist_gol|",
@@ -7555,8 +7667,10 @@
    "oran": 1.26,
    "p": 0.778,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797167551.2302601
+   "durum": "kaybetti",
+   "zaman": 1797167551.2302601,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1797769242.726136
   },
   {
    "anahtar": "1550235|ist_korner|",
@@ -7575,8 +7689,10 @@
    "oran": 1.18,
    "p": 0.788,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797161781.6298196
+   "durum": "kazandi",
+   "zaman": 1797161781.6298196,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1797769242.7261605
   },
   {
    "anahtar": "1550235|ist_kart|",
@@ -7595,8 +7711,10 @@
    "oran": 1.3,
    "p": 0.759,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147551.669643
+   "durum": "kaybetti",
+   "zaman": 1797147551.669643,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1797769242.726209
   },
   {
    "anahtar": "1550234|ist_gol|",
@@ -7613,8 +7731,10 @@
    "oran": 1.24,
    "p": 0.762,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171149.2975273
+   "durum": "kazandi",
+   "zaman": 1797171149.2975273,
+   "skor": "İY 0-0 · MS 1-1",
+   "cozum": 1797769242.726229
   },
   {
    "anahtar": "1550234|ist_korner|",
@@ -7633,8 +7753,10 @@
    "oran": 1.13,
    "p": 0.803,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147553.618721
+   "durum": "kazandi",
+   "zaman": 1797147553.618721,
+   "skor": "İY 0-0 · MS 1-1",
+   "cozum": 1797769242.7262557
   },
   {
    "anahtar": "1575252|ist_gol|",
@@ -7651,8 +7773,10 @@
    "oran": 1.28,
    "p": 0.771,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797167559.2762191
+   "durum": "kazandi",
+   "zaman": 1797167559.2762191,
+   "skor": "İY 1-2 · MS 1-4",
+   "cozum": 1797769242.7262728
   },
   {
    "anahtar": "1575252|ist_korner|",
@@ -7671,8 +7795,10 @@
    "oran": 1.13,
    "p": 0.81,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147555.941469
+   "durum": "kazandi",
+   "zaman": 1797147555.941469,
+   "skor": "İY 1-2 · MS 1-4",
+   "cozum": 1797769242.726295
   },
   {
    "anahtar": "1575252|ist_kart|",
@@ -7691,8 +7817,10 @@
    "oran": 1.23,
    "p": 0.785,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797167559.6534956
+   "durum": "kazandi",
+   "zaman": 1797167559.6534956,
+   "skor": "İY 1-2 · MS 1-4",
+   "cozum": 1797769242.726319
   },
   {
    "anahtar": "1575248|ist_gol|",
@@ -7709,8 +7837,10 @@
    "oran": 1.28,
    "p": 0.677,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797167561.301844
+   "durum": "kazandi",
+   "zaman": 1797167561.301844,
+   "skor": "İY 1-1 · MS 3-1",
+   "cozum": 1797769242.726335
   },
   {
    "anahtar": "1575248|ist_korner|",
@@ -7729,8 +7859,10 @@
    "oran": 1.14,
    "p": 0.797,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147558.3320765
+   "durum": "kaybetti",
+   "zaman": 1797147558.3320765,
+   "skor": "İY 1-1 · MS 3-1",
+   "cozum": 1797769242.7263553
   },
   {
    "anahtar": "1575255|ist_gol|",
@@ -7747,8 +7879,10 @@
    "oran": 1.36,
    "p": 0.719,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797167562.930391
+   "durum": "kazandi",
+   "zaman": 1797167562.930391,
+   "skor": "İY 0-1 · MS 0-3",
+   "cozum": 1797769242.7263703
   },
   {
    "anahtar": "1575255|ist_korner|",
@@ -7767,8 +7901,10 @@
    "oran": 1.16,
    "p": 0.817,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147559.137181
+   "durum": "kazandi",
+   "zaman": 1797147559.137181,
+   "skor": "İY 0-1 · MS 0-3",
+   "cozum": 1797769242.7263904
   },
   {
    "anahtar": "1575255|ist_kart|",
@@ -7787,8 +7923,10 @@
    "oran": 1.32,
    "p": 0.733,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797167563.0917342
+   "durum": "kaybetti",
+   "zaman": 1797167563.0917342,
+   "skor": "İY 0-1 · MS 0-3",
+   "cozum": 1797769242.7264147
   },
   {
    "anahtar": "1552850|ist_gol|",
@@ -7805,8 +7943,10 @@
    "oran": 1.59,
    "p": 0.642,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797167959.234155
+   "durum": "kazandi",
+   "zaman": 1797167959.234155,
+   "skor": "İY 0-0 · MS 2-0",
+   "cozum": 1797769242.7264292
   },
   {
    "anahtar": "1552850|ist_korner|",
@@ -7825,8 +7965,10 @@
    "oran": 1.09,
    "p": 0.817,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797167959.40681
+   "durum": "kazandi",
+   "zaman": 1797167959.40681,
+   "skor": "İY 0-0 · MS 2-0",
+   "cozum": 1797769242.7264512
   },
   {
    "anahtar": "1552850|ist_kart|",
@@ -7845,8 +7987,10 @@
    "oran": 1.27,
    "p": 0.749,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797167959.6698346
+   "durum": "kazandi",
+   "zaman": 1797167959.6698346,
+   "skor": "İY 0-0 · MS 2-0",
+   "cozum": 1797769242.7264755
   },
   {
    "anahtar": "1552853|ist_gol|",
@@ -7863,8 +8007,10 @@
    "oran": 1.56,
    "p": 0.644,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171155.0882046
+   "durum": "kazandi",
+   "zaman": 1797171155.0882046,
+   "skor": "İY 2-1 · MS 4-2",
+   "cozum": 1797769242.72649
   },
   {
    "anahtar": "1552853|ist_korner|",
@@ -7883,8 +8029,10 @@
    "oran": 1.31,
    "p": 0.755,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147563.8540833
+   "durum": "kaybetti",
+   "zaman": 1797147563.8540833,
+   "skor": "İY 2-1 · MS 4-2",
+   "cozum": 1797769242.7265117
   },
   {
    "anahtar": "1552853|ist_kart|",
@@ -7903,8 +8051,10 @@
    "oran": 1.29,
    "p": 0.757,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171155.1651258
+   "durum": "kazandi",
+   "zaman": 1797171155.1651258,
+   "skor": "İY 2-1 · MS 4-2",
+   "cozum": 1797769242.7265365
   },
   {
    "anahtar": "1552854|ist_gol|",
@@ -7921,8 +8071,10 @@
    "oran": 1.4,
    "p": 0.729,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176181.8120477
+   "durum": "kazandi",
+   "zaman": 1797176181.8120477,
+   "skor": "İY 1-2 · MS 1-2",
+   "cozum": 1797769242.72656
   },
   {
    "anahtar": "1552854|ist_korner|",
@@ -7941,8 +8093,10 @@
    "oran": 1.15,
    "p": 0.803,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147566.189139
+   "durum": "kaybetti",
+   "zaman": 1797147566.189139,
+   "skor": "İY 1-2 · MS 1-2",
+   "cozum": 1797769242.7265906
   },
   {
    "anahtar": "1552854|ist_kart|",
@@ -7961,8 +8115,10 @@
    "oran": 1.37,
    "p": 0.745,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176181.8786025
+   "durum": "kazandi",
+   "zaman": 1797176181.8786025,
+   "skor": "İY 1-2 · MS 1-2",
+   "cozum": 1797769242.7266264
   },
   {
    "anahtar": "1575565|ist_gol|",
@@ -7979,8 +8135,10 @@
    "oran": 1.22,
    "p": 0.776,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147568.2600796
+   "durum": "kazandi",
+   "zaman": 1797147568.2600796,
+   "skor": "İY 0-1 · MS 0-1",
+   "cozum": 1797769242.7266428
   },
   {
    "anahtar": "1575565|ist_korner|",
@@ -7999,8 +8157,10 @@
    "oran": 1.21,
    "p": 0.766,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147568.4888866
+   "durum": "kazandi",
+   "zaman": 1797147568.4888866,
+   "skor": "İY 0-1 · MS 0-1",
+   "cozum": 1797769242.726666
   },
   {
    "anahtar": "1575565|ist_kart|",
@@ -8019,8 +8179,10 @@
    "oran": 1.21,
    "p": 0.75,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147568.7417696
+   "durum": "kazandi",
+   "zaman": 1797147568.7417696,
+   "skor": "İY 0-1 · MS 0-1",
+   "cozum": 1797769242.7266946
   },
   {
    "anahtar": "1575570|ist_korner|",
@@ -8039,8 +8201,10 @@
    "oran": 1.19,
    "p": 0.788,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797161807.3126135
+   "durum": "kazandi",
+   "zaman": 1797161807.3126135,
+   "skor": "İY 2-1 · MS 2-2",
+   "cozum": 1797769242.726723
   },
   {
    "anahtar": "1575570|ist_kart|",
@@ -8059,8 +8223,10 @@
    "oran": null,
    "p": 0.82,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147571.6402793
+   "durum": "kazandi",
+   "zaman": 1797147571.6402793,
+   "skor": "İY 2-1 · MS 2-2",
+   "cozum": 1797769242.7267497
   },
   {
    "anahtar": "1575571|ist_gol|",
@@ -8077,8 +8243,10 @@
    "oran": 1.3,
    "p": 0.742,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147573.779229
+   "durum": "kazandi",
+   "zaman": 1797147573.779229,
+   "skor": "İY 2-0 · MS 2-1",
+   "cozum": 1797769242.726766
   },
   {
    "anahtar": "1575571|ist_korner|",
@@ -8097,8 +8265,10 @@
    "oran": 1.25,
    "p": 0.766,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147573.8628755
+   "durum": "kazandi",
+   "zaman": 1797147573.8628755,
+   "skor": "İY 2-0 · MS 2-1",
+   "cozum": 1797769242.726788
   },
   {
    "anahtar": "1575571|ist_kart|",
@@ -8117,8 +8287,10 @@
    "oran": 1.28,
    "p": 0.715,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147573.9473176
+   "durum": "kazandi",
+   "zaman": 1797147573.9473176,
+   "skor": "İY 2-0 · MS 2-1",
+   "cozum": 1797769242.726813
   },
   {
    "anahtar": "1575567|ist_gol|",
@@ -8135,8 +8307,10 @@
    "oran": 1.13,
    "p": 0.799,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147574.9875932
+   "durum": "kazandi",
+   "zaman": 1797147574.9875932,
+   "skor": "İY 1-1 · MS 3-2",
+   "cozum": 1797769242.7268283
   },
   {
    "anahtar": "1575567|ist_korner|",
@@ -8155,8 +8329,10 @@
    "oran": 1.21,
    "p": 0.771,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147575.077057
+   "durum": "kazandi",
+   "zaman": 1797147575.077057,
+   "skor": "İY 1-1 · MS 3-2",
+   "cozum": 1797769242.726849
   },
   {
    "anahtar": "1575567|ist_kart|",
@@ -8175,8 +8351,10 @@
    "oran": 1.23,
    "p": 0.789,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147575.1674848
+   "durum": "kaybetti",
+   "zaman": 1797147575.1674848,
+   "skor": "İY 1-1 · MS 3-2",
+   "cozum": 1797769242.726874
   },
   {
    "anahtar": "1552256|ist_gol|",
@@ -8193,8 +8371,10 @@
    "oran": 1.19,
    "p": 0.729,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147577.4294877
+   "durum": "kazandi",
+   "zaman": 1797147577.4294877,
+   "skor": "İY 2-0 · MS 4-1",
+   "cozum": 1797769242.7268913
   },
   {
    "anahtar": "1552256|ist_korner|",
@@ -8213,8 +8393,10 @@
    "oran": 1.07,
    "p": 0.816,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147577.5129907
+   "durum": "kazandi",
+   "zaman": 1797147577.5129907,
+   "skor": "İY 2-0 · MS 4-1",
+   "cozum": 1797769242.7269113
   },
   {
    "anahtar": "1552256|ist_kart|",
@@ -8233,8 +8415,10 @@
    "oran": 1.32,
    "p": 0.754,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147577.596998
+   "durum": "kazandi",
+   "zaman": 1797147577.596998,
+   "skor": "İY 2-0 · MS 4-1",
+   "cozum": 1797769242.7269342
   },
   {
    "anahtar": "1552254|ist_korner|",
@@ -8253,8 +8437,10 @@
    "oran": 1.19,
    "p": 0.807,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797167574.5960617
+   "durum": "kazandi",
+   "zaman": 1797167574.5960617,
+   "skor": "İY 3-2 · MS 6-5",
+   "cozum": 1797769242.7269611
   },
   {
    "anahtar": "1552259|ist_gol|",
@@ -8271,8 +8457,10 @@
    "oran": 1.2,
    "p": 0.787,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147581.9461515
+   "durum": "kaybetti",
+   "zaman": 1797147581.9461515,
+   "skor": "İY 0-0 · MS 0-0",
+   "cozum": 1797769242.7269778
   },
   {
    "anahtar": "1552259|ist_korner|",
@@ -8291,8 +8479,10 @@
    "oran": 1.17,
    "p": 0.798,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147582.014567
+   "durum": "kaybetti",
+   "zaman": 1797147582.014567,
+   "skor": "İY 0-0 · MS 0-0",
+   "cozum": 1797769242.727
   },
   {
    "anahtar": "1552259|ist_kart|",
@@ -8311,8 +8501,10 @@
    "oran": 1.44,
    "p": 0.666,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797147582.0963495
+   "durum": "kaybetti",
+   "zaman": 1797147582.0963495,
+   "skor": "İY 0-0 · MS 0-0",
+   "cozum": 1797769242.7270277
   },
   {
    "anahtar": "1552254|ist_gol|",
@@ -8329,8 +8521,10 @@
    "oran": 1.44,
    "p": 0.669,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797167574.495193
+   "durum": "kazandi",
+   "zaman": 1797167574.495193,
+   "skor": "İY 3-2 · MS 6-5",
+   "cozum": 1797769242.7270396
   },
   {
    "anahtar": "1552253|ist_gol|",
@@ -8347,8 +8541,10 @@
    "oran": 1.44,
    "p": 0.668,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797161816.4437225
+   "durum": "kaybetti",
+   "zaman": 1797161816.4437225,
+   "skor": "İY 0-1 · MS 0-1",
+   "cozum": 1797769242.7270544
   },
   {
    "anahtar": "1552253|ist_korner|",
@@ -8367,8 +8563,10 @@
    "oran": 1.23,
    "p": 0.792,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797161816.5447035
+   "durum": "kaybetti",
+   "zaman": 1797161816.5447035,
+   "skor": "İY 0-1 · MS 0-1",
+   "cozum": 1797769242.7270775
   },
   {
    "anahtar": "1552253|ist_kart|",
@@ -8387,8 +8585,10 @@
    "oran": null,
    "p": 0.768,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797161816.6508899
+   "durum": "kaybetti",
+   "zaman": 1797161816.6508899,
+   "skor": "İY 0-1 · MS 0-1",
+   "cozum": 1797769242.7271035
   },
   {
    "anahtar": "1552257|ist_gol|",
@@ -8463,8 +8663,10 @@
    "oran": 1.27,
    "p": 0.734,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797161829.3862603
+   "durum": "kazandi",
+   "zaman": 1797161829.3862603,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1797769242.7271228
   },
   {
    "anahtar": "1552252|ist_korner|",
@@ -8483,8 +8685,10 @@
    "oran": 1.15,
    "p": 0.807,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797161829.4936192
+   "durum": "kaybetti",
+   "zaman": 1797161829.4936192,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1797769242.7271454
   },
   {
    "anahtar": "1552252|ist_kart|",
@@ -8503,8 +8707,10 @@
    "oran": 1.42,
    "p": 0.677,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797161829.6018927
+   "durum": "kaybetti",
+   "zaman": 1797161829.6018927,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1797769242.7271729
   },
   {
    "anahtar": "1585865|ist_gol|",
@@ -8521,8 +8727,10 @@
    "oran": 1.2,
    "p": 0.799,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797167583.1145573
+   "durum": "kazandi",
+   "zaman": 1797167583.1145573,
+   "skor": "İY 0-2 · MS 0-2",
+   "cozum": 1797769242.727188
   },
   {
    "anahtar": "1585865|ist_korner|",
@@ -8541,8 +8749,10 @@
    "oran": 1.17,
    "p": 0.802,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797167583.2233717
+   "durum": "kazandi",
+   "zaman": 1797167583.2233717,
+   "skor": "İY 0-2 · MS 0-2",
+   "cozum": 1797769242.7272093
   },
   {
    "anahtar": "1585865|ist_kart|",
@@ -8561,8 +8771,10 @@
    "oran": null,
    "p": 0.818,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797167583.317633
+   "durum": "kaybetti",
+   "zaman": 1797167583.317633,
+   "skor": "İY 0-2 · MS 0-2",
+   "cozum": 1797769242.7272315
   },
   {
    "anahtar": "1558700|ist_gol|",
@@ -8579,8 +8791,10 @@
    "oran": 1.18,
    "p": 0.744,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797167585.80338
+   "durum": "kazandi",
+   "zaman": 1797167585.80338,
+   "skor": "İY 2-0 · MS 2-1",
+   "cozum": 1797769242.727246
   },
   {
    "anahtar": "1558700|ist_korner|",
@@ -8599,8 +8813,10 @@
    "oran": 1.08,
    "p": 0.77,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171175.1001594
+   "durum": "kazandi",
+   "zaman": 1797171175.1001594,
+   "skor": "İY 2-0 · MS 2-1",
+   "cozum": 1797769242.7272663
   },
   {
    "anahtar": "1558700|ist_kart|",
@@ -8619,8 +8835,10 @@
    "oran": 1.24,
    "p": 0.741,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797167586.0279815
+   "durum": "kazandi",
+   "zaman": 1797167586.0279815,
+   "skor": "İY 2-0 · MS 2-1",
+   "cozum": 1797769242.7272897
   },
   {
    "anahtar": "1558704|ist_gol|",
@@ -8637,8 +8855,10 @@
    "oran": 1.62,
    "p": 0.639,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797167588.5445366
+   "durum": "kazandi",
+   "zaman": 1797167588.5445366,
+   "skor": "İY 0-2 · MS 0-4",
+   "cozum": 1797769242.7273057
   },
   {
    "anahtar": "1558704|ist_korner|",
@@ -8657,8 +8877,10 @@
    "oran": 1.21,
    "p": 0.769,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797167588.6476576
+   "durum": "kaybetti",
+   "zaman": 1797167588.6476576,
+   "skor": "İY 0-2 · MS 0-4",
+   "cozum": 1797769242.7273276
   },
   {
    "anahtar": "1558704|ist_kart|",
@@ -8677,8 +8899,10 @@
    "oran": 1.13,
    "p": 0.814,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797167588.7519872
+   "durum": "kazandi",
+   "zaman": 1797167588.7519872,
+   "skor": "İY 0-2 · MS 0-4",
+   "cozum": 1797769242.7273529
   },
   {
    "anahtar": "1558702|ist_gol|",
@@ -8695,8 +8919,10 @@
    "oran": 1.2,
    "p": 0.781,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176205.7738788
+   "durum": "kazandi",
+   "zaman": 1797176205.7738788,
+   "skor": "İY 0-1 · MS 2-2",
+   "cozum": 1797769242.727367
   },
   {
    "anahtar": "1558702|ist_korner|",
@@ -8715,8 +8941,10 @@
    "oran": 1.21,
    "p": 0.765,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171181.491958
+   "durum": "kazandi",
+   "zaman": 1797171181.491958,
+   "skor": "İY 0-1 · MS 2-2",
+   "cozum": 1797769242.727388
   },
   {
    "anahtar": "1558702|ist_kart|",
@@ -8735,8 +8963,10 @@
    "oran": 1.28,
    "p": 0.729,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176205.8522365
+   "durum": "kazandi",
+   "zaman": 1797176205.8522365,
+   "skor": "İY 0-1 · MS 2-2",
+   "cozum": 1797769242.727413
   },
   {
    "anahtar": "1650874|ist_gol|",
@@ -8753,8 +8983,10 @@
    "oran": 1.4,
    "p": 0.629,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171184.6135387
+   "durum": "kazandi",
+   "zaman": 1797171184.6135387,
+   "skor": "İY 1-0 · MS 4-0",
+   "cozum": 1797769242.7274287
   },
   {
    "anahtar": "1650874|ist_korner|",
@@ -8773,8 +9005,10 @@
    "oran": 1.16,
    "p": 0.794,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171184.6990967
+   "durum": "kazandi",
+   "zaman": 1797171184.6990967,
+   "skor": "İY 1-0 · MS 4-0",
+   "cozum": 1797769242.7274485
   },
   {
    "anahtar": "1650874|ist_kart|",
@@ -8793,8 +9027,10 @@
    "oran": null,
    "p": 0.708,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171184.7755206
+   "durum": "kazandi",
+   "zaman": 1797171184.7755206,
+   "skor": "İY 1-0 · MS 4-0",
+   "cozum": 1797769242.7274756
   },
   {
    "anahtar": "1601653|ist_gol|",
@@ -8811,8 +9047,10 @@
    "oran": 1.25,
    "p": 0.746,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171187.7228549
+   "durum": "kazandi",
+   "zaman": 1797171187.7228549,
+   "skor": "İY 1-1 · MS 4-3",
+   "cozum": 1797769242.7274907
   },
   {
    "anahtar": "1601653|ist_korner|",
@@ -8831,8 +9069,10 @@
    "oran": 1.23,
    "p": 0.765,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171187.8133392
+   "durum": "kazandi",
+   "zaman": 1797171187.8133392,
+   "skor": "İY 1-1 · MS 4-3",
+   "cozum": 1797769242.7275093
   },
   {
    "anahtar": "1601653|ist_kart|",
@@ -8851,8 +9091,10 @@
    "oran": 1.32,
    "p": 0.77,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171187.8998008
+   "durum": "kazandi",
+   "zaman": 1797171187.8998008,
+   "skor": "İY 1-1 · MS 4-3",
+   "cozum": 1797769242.7275627
   },
   {
    "anahtar": "1601659|ist_gol|",
@@ -9153,8 +9395,10 @@
    "oran": 3.0,
    "p": 0.278,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797174909.887677
+   "durum": "kazandi",
+   "zaman": 1797174909.887677,
+   "skor": "İY 0-2 · MS 0-6",
+   "cozum": 1797769242.727674
   },
   {
    "anahtar": "1557509|yorumcu_cift|",
@@ -9181,8 +9425,10 @@
    "oran": 1.94,
    "p": 0.435,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797174910.0605874
+   "durum": "kazandi",
+   "zaman": 1797174910.0605874,
+   "skor": "İY 0-2 · MS 0-6",
+   "cozum": 1797769242.7284563
   },
   {
    "anahtar": "1561986|yorumcu_iyms|",
@@ -9305,8 +9551,10 @@
    "oran": 1.18,
    "p": 0.797,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797175210.7150974
+   "durum": "kazandi",
+   "zaman": 1797175210.7150974,
+   "skor": "İY 1-1 · MS 3-1",
+   "cozum": 1797769242.7285035
   },
   {
    "anahtar": "1575248|yorumcu_iyms|",
@@ -9323,8 +9571,10 @@
    "oran": 2.9,
    "p": 0.284,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797175211.0760887
+   "durum": "kaybetti",
+   "zaman": 1797175211.0760887,
+   "skor": "İY 1-1 · MS 3-1",
+   "cozum": 1797769242.728543
   },
   {
    "anahtar": "1575248|yorumcu_cift|",
@@ -9351,8 +9601,10 @@
    "oran": 1.99,
    "p": 0.421,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797175211.1794338
+   "durum": "kaybetti",
+   "zaman": 1797175211.1794338,
+   "skor": "İY 1-1 · MS 3-1",
+   "cozum": 1797769242.7286057
   },
   {
    "anahtar": "1575248|on_karar|",
@@ -9369,8 +9621,10 @@
    "oran": 2.32,
    "p": 0.456,
    "not": "izle",
-   "durum": "bekliyor",
-   "zaman": 1797175211.2900763
+   "durum": "kaybetti",
+   "zaman": 1797175211.2900763,
+   "skor": "İY 1-1 · MS 3-1",
+   "cozum": 1797769242.7286181
   },
   {
    "anahtar": "1593380|ist_gol|",
@@ -9739,6 +9993,1706 @@
    "not": "yalnız istatistik",
    "durum": "bekliyor",
    "zaman": 1797176242.7656214
+  },
+  {
+   "anahtar": "1584509|ist_gol|",
+   "fid": 1584509,
+   "mac": "Samsunspor - Gaziantep FK",
+   "saat": "2026-12-20T16:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.2,
+   "p": 0.784,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769348.9844813
+  },
+  {
+   "anahtar": "1584509|ist_korner|",
+   "fid": 1584509,
+   "mac": "Samsunspor - Gaziantep FK",
+   "saat": "2026-12-20T16:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.22,
+   "p": 0.769,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769349.2239268
+  },
+  {
+   "anahtar": "1584509|ist_kart|",
+   "fid": 1584509,
+   "mac": "Samsunspor - Gaziantep FK",
+   "saat": "2026-12-20T16:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.757,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769349.4370549
+  },
+  {
+   "anahtar": "1584504|ist_gol|",
+   "fid": 1584504,
+   "mac": "Beşiktaş - Rizespor",
+   "saat": "2026-12-20T19:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.37,
+   "p": 0.68,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797771436.610475
+  },
+  {
+   "anahtar": "1584504|ist_korner|",
+   "fid": 1584504,
+   "mac": "Beşiktaş - Rizespor",
+   "saat": "2026-12-20T19:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.21,
+   "p": 0.764,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769353.0250077
+  },
+  {
+   "anahtar": "1584504|ist_kart|",
+   "fid": 1584504,
+   "mac": "Beşiktaş - Rizespor",
+   "saat": "2026-12-20T19:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.746,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769353.1860065
+  },
+  {
+   "anahtar": "1557520|ist_gol|",
+   "fid": 1557520,
+   "mac": "Brighton - Ipswich",
+   "saat": "2026-12-20T17:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.17,
+   "p": 0.791,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769356.8249204
+  },
+  {
+   "anahtar": "1557520|ist_korner|",
+   "fid": 1557520,
+   "mac": "Brighton - Ipswich",
+   "saat": "2026-12-20T17:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.22,
+   "p": 0.806,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769356.9781892
+  },
+  {
+   "anahtar": "1557520|ist_kart|",
+   "fid": 1557520,
+   "mac": "Brighton - Ipswich",
+   "saat": "2026-12-20T17:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.803,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769357.1992362
+  },
+  {
+   "anahtar": "1557525|ist_gol|",
+   "fid": 1557525,
+   "mac": "Nottingham Forest - Everton",
+   "saat": "2026-12-20T17:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 3.5 Alt",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Alt",
+    "cizgi": 3.5
+   },
+   "oran": 1.25,
+   "p": 0.725,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769361.5948987
+  },
+  {
+   "anahtar": "1557525|ist_korner|",
+   "fid": 1557525,
+   "mac": "Nottingham Forest - Everton",
+   "saat": "2026-12-20T17:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.17,
+   "p": 0.802,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769361.7600343
+  },
+  {
+   "anahtar": "1557525|ist_kart|",
+   "fid": 1557525,
+   "mac": "Nottingham Forest - Everton",
+   "saat": "2026-12-20T17:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.818,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769361.9281638
+  },
+  {
+   "anahtar": "1557526|ist_gol|",
+   "fid": 1557526,
+   "mac": "Sunderland - Crystal Palace",
+   "saat": "2026-12-20T17:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.33,
+   "p": 0.757,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769366.4669156
+  },
+  {
+   "anahtar": "1557526|ist_korner|",
+   "fid": 1557526,
+   "mac": "Sunderland - Crystal Palace",
+   "saat": "2026-12-20T17:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.26,
+   "p": 0.75,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769366.7101514
+  },
+  {
+   "anahtar": "1557526|ist_kart|",
+   "fid": 1557526,
+   "mac": "Sunderland - Crystal Palace",
+   "saat": "2026-12-20T17:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": null,
+   "p": 0.752,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769366.931645
+  },
+  {
+   "anahtar": "1557517|ist_gol|",
+   "fid": 1557517,
+   "mac": "Arsenal - Manchester United",
+   "saat": "2026-12-20T19:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.44,
+   "p": 0.666,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769372.039942
+  },
+  {
+   "anahtar": "1557517|ist_korner|",
+   "fid": 1557517,
+   "mac": "Arsenal - Manchester United",
+   "saat": "2026-12-20T19:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.16,
+   "p": 0.78,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769372.2045038
+  },
+  {
+   "anahtar": "1557517|ist_kart|",
+   "fid": 1557517,
+   "mac": "Arsenal - Manchester United",
+   "saat": "2026-12-20T19:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.799,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769372.39587
+  },
+  {
+   "anahtar": "1570500|ist_gol|",
+   "fid": 1570500,
+   "mac": "Rayo Vallecano - Malaga",
+   "saat": "2026-12-20T16:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.2,
+   "p": 0.801,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769377.3395722
+  },
+  {
+   "anahtar": "1570500|ist_korner|",
+   "fid": 1570500,
+   "mac": "Rayo Vallecano - Malaga",
+   "saat": "2026-12-20T16:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.14,
+   "p": 0.786,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769377.5310857
+  },
+  {
+   "anahtar": "1570500|ist_kart|",
+   "fid": 1570500,
+   "mac": "Rayo Vallecano - Malaga",
+   "saat": "2026-12-20T16:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.42,
+   "p": 0.705,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769377.7309659
+  },
+  {
+   "anahtar": "1570496|ist_gol|",
+   "fid": 1570496,
+   "mac": "Celta Vigo - Atletico Madrid",
+   "saat": "2026-12-20T18:15:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.38,
+   "p": 0.741,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769381.7427263
+  },
+  {
+   "anahtar": "1570496|ist_korner|",
+   "fid": 1570496,
+   "mac": "Celta Vigo - Atletico Madrid",
+   "saat": "2026-12-20T18:15:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.15,
+   "p": 0.807,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769381.9270697
+  },
+  {
+   "anahtar": "1570496|ist_kart|",
+   "fid": 1570496,
+   "mac": "Celta Vigo - Atletico Madrid",
+   "saat": "2026-12-20T18:15:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.777,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769382.0794423
+  },
+  {
+   "anahtar": "1570493|ist_gol|",
+   "fid": 1570493,
+   "mac": "Alaves - Elche",
+   "saat": "2026-12-20T20:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.28,
+   "p": 0.779,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769385.7191055
+  },
+  {
+   "anahtar": "1570493|ist_korner|",
+   "fid": 1570493,
+   "mac": "Alaves - Elche",
+   "saat": "2026-12-20T20:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.14,
+   "p": 0.81,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769385.8696024
+  },
+  {
+   "anahtar": "1570493|ist_kart|",
+   "fid": 1570493,
+   "mac": "Alaves - Elche",
+   "saat": "2026-12-20T20:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.751,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769386.042919
+  },
+  {
+   "anahtar": "1570498|ist_gol|",
+   "fid": 1570498,
+   "mac": "Getafe - Levante",
+   "saat": "2026-12-20T20:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 3.5 Alt",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Alt",
+    "cizgi": 3.5
+   },
+   "oran": 1.28,
+   "p": 0.735,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769391.4626913
+  },
+  {
+   "anahtar": "1570498|ist_korner|",
+   "fid": 1570498,
+   "mac": "Getafe - Levante",
+   "saat": "2026-12-20T20:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.23,
+   "p": 0.745,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769391.5921967
+  },
+  {
+   "anahtar": "1570498|ist_kart|",
+   "fid": 1570498,
+   "mac": "Getafe - Levante",
+   "saat": "2026-12-20T20:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": 1.35,
+   "p": 0.747,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769391.7423007
+  },
+  {
+   "anahtar": "1570497|ist_gol|",
+   "fid": 1570497,
+   "mac": "Deportivo La Coruna - Real Madrid",
+   "saat": "2026-12-20T23:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.33,
+   "p": 0.703,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769395.030311
+  },
+  {
+   "anahtar": "1570497|ist_korner|",
+   "fid": 1570497,
+   "mac": "Deportivo La Coruna - Real Madrid",
+   "saat": "2026-12-20T23:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 8.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 8.5,
+    "secim": "Üst"
+   },
+   "oran": 1.27,
+   "p": 0.745,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769395.2616994
+  },
+  {
+   "anahtar": "1570497|ist_kart|",
+   "fid": 1570497,
+   "mac": "Deportivo La Coruna - Real Madrid",
+   "saat": "2026-12-20T23:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.794,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769395.4487193
+  },
+  {
+   "anahtar": "1550245|ist_gol|",
+   "fid": 1550245,
+   "mac": "Torino - Cagliari",
+   "saat": "2026-12-20T17:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.36,
+   "p": 0.748,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769399.9000938
+  },
+  {
+   "anahtar": "1550245|ist_korner|",
+   "fid": 1550245,
+   "mac": "Torino - Cagliari",
+   "saat": "2026-12-20T17:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.13,
+   "p": 0.806,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769400.0533862
+  },
+  {
+   "anahtar": "1550245|ist_kart|",
+   "fid": 1550245,
+   "mac": "Torino - Cagliari",
+   "saat": "2026-12-20T17:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 4.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 4.5,
+    "secim": "Alt"
+   },
+   "oran": 1.33,
+   "p": 0.771,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769400.1667755
+  },
+  {
+   "anahtar": "1550246|ist_gol|",
+   "fid": 1550246,
+   "mac": "Venezia - Monza",
+   "saat": "2026-12-20T17:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.25,
+   "p": 0.75,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769404.6905482
+  },
+  {
+   "anahtar": "1550246|ist_korner|",
+   "fid": 1550246,
+   "mac": "Venezia - Monza",
+   "saat": "2026-12-20T17:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.21,
+   "p": 0.768,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769404.789629
+  },
+  {
+   "anahtar": "1550246|ist_kart|",
+   "fid": 1550246,
+   "mac": "Venezia - Monza",
+   "saat": "2026-12-20T17:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.793,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769404.910388
+  },
+  {
+   "anahtar": "1550242|ist_korner|",
+   "fid": 1550242,
+   "mac": "Genoa - Udinese",
+   "saat": "2026-12-20T20:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.13,
+   "p": 0.818,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769407.8636742
+  },
+  {
+   "anahtar": "1550242|ist_kart|",
+   "fid": 1550242,
+   "mac": "Genoa - Udinese",
+   "saat": "2026-12-20T20:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 4.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 4.5,
+    "secim": "Alt"
+   },
+   "oran": 1.33,
+   "p": 0.72,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769407.96779
+  },
+  {
+   "anahtar": "1550239|ist_gol|",
+   "fid": 1550239,
+   "mac": "Atalanta - Napoli",
+   "saat": "2026-12-20T22:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.43,
+   "p": 0.648,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769412.7635005
+  },
+  {
+   "anahtar": "1550239|ist_korner|",
+   "fid": 1550239,
+   "mac": "Atalanta - Napoli",
+   "saat": "2026-12-20T22:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.18,
+   "p": 0.802,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769412.8979228
+  },
+  {
+   "anahtar": "1575260|ist_gol|",
+   "fid": 1575260,
+   "mac": "SC Freiburg - VfB Stuttgart",
+   "saat": "2026-12-20T17:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.17,
+   "p": 0.809,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769417.7798846
+  },
+  {
+   "anahtar": "1575260|ist_korner|",
+   "fid": 1575260,
+   "mac": "SC Freiburg - VfB Stuttgart",
+   "saat": "2026-12-20T17:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.12,
+   "p": 0.804,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769417.9612782
+  },
+  {
+   "anahtar": "1575260|ist_kart|",
+   "fid": 1575260,
+   "mac": "SC Freiburg - VfB Stuttgart",
+   "saat": "2026-12-20T17:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.793,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797771464.6555688
+  },
+  {
+   "anahtar": "1575262|ist_gol|",
+   "fid": 1575262,
+   "mac": "Union Berlin - 1899 Hoffenheim",
+   "saat": "2026-12-20T19:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.12,
+   "p": 0.817,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769421.8579288
+  },
+  {
+   "anahtar": "1575262|ist_korner|",
+   "fid": 1575262,
+   "mac": "Union Berlin - 1899 Hoffenheim",
+   "saat": "2026-12-20T19:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.18,
+   "p": 0.77,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769421.9580274
+  },
+  {
+   "anahtar": "1575262|ist_kart|",
+   "fid": 1575262,
+   "mac": "Union Berlin - 1899 Hoffenheim",
+   "saat": "2026-12-20T19:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.808,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769422.0667534
+  },
+  {
+   "anahtar": "1575263|ist_gol|",
+   "fid": 1575263,
+   "mac": "FC Schalke 04 - Borussia Mönchengladbach",
+   "saat": "2026-12-20T21:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.19,
+   "p": 0.791,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769425.9658046
+  },
+  {
+   "anahtar": "1575263|ist_korner|",
+   "fid": 1575263,
+   "mac": "FC Schalke 04 - Borussia Mönchengladbach",
+   "saat": "2026-12-20T21:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.15,
+   "p": 0.802,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769426.0507088
+  },
+  {
+   "anahtar": "1575263|ist_kart|",
+   "fid": 1575263,
+   "mac": "FC Schalke 04 - Borussia Mönchengladbach",
+   "saat": "2026-12-20T21:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": 1.34,
+   "p": 0.759,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769426.1640441
+  },
+  {
+   "anahtar": "1575577|ist_gol|",
+   "fid": 1575577,
+   "mac": "Nacional - Moreirense",
+   "saat": "2026-12-20T18:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 3.5 Alt",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Alt",
+    "cizgi": 3.5
+   },
+   "oran": 1.18,
+   "p": 0.753,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769432.226493
+  },
+  {
+   "anahtar": "1575577|ist_korner|",
+   "fid": 1575577,
+   "mac": "Nacional - Moreirense",
+   "saat": "2026-12-20T18:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.21,
+   "p": 0.803,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769432.3745701
+  },
+  {
+   "anahtar": "1575577|ist_kart|",
+   "fid": 1575577,
+   "mac": "Nacional - Moreirense",
+   "saat": "2026-12-20T18:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.806,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769432.5090568
+  },
+  {
+   "anahtar": "1575575|ist_gol|",
+   "fid": 1575575,
+   "mac": "Estrela - Maritimo",
+   "saat": "2026-12-20T21:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.35,
+   "p": 0.74,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769437.3205504
+  },
+  {
+   "anahtar": "1575575|ist_korner|",
+   "fid": 1575575,
+   "mac": "Estrela - Maritimo",
+   "saat": "2026-12-20T21:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.2,
+   "p": 0.808,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769437.4812684
+  },
+  {
+   "anahtar": "1575575|ist_kart|",
+   "fid": 1575575,
+   "mac": "Estrela - Maritimo",
+   "saat": "2026-12-20T21:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": null,
+   "p": 0.793,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769437.635494
+  },
+  {
+   "anahtar": "1575579|ist_gol|",
+   "fid": 1575579,
+   "mac": "Santa Clara - Vitória SC",
+   "saat": "2026-12-20T23:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 3.5 Alt",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Alt",
+    "cizgi": 3.5
+   },
+   "oran": 1.25,
+   "p": 0.798,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769441.8564024
+  },
+  {
+   "anahtar": "1575579|ist_korner|",
+   "fid": 1575579,
+   "mac": "Santa Clara - Vitória SC",
+   "saat": "2026-12-20T23:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.12,
+   "p": 0.794,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769442.1260438
+  },
+  {
+   "anahtar": "1552261|ist_gol|",
+   "fid": 1552261,
+   "mac": "Cambuur - Groningen",
+   "saat": "2026-12-20T16:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.4,
+   "p": 0.736,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769446.7674084
+  },
+  {
+   "anahtar": "1552261|ist_korner|",
+   "fid": 1552261,
+   "mac": "Cambuur - Groningen",
+   "saat": "2026-12-20T16:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.35,
+   "p": 0.743,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769446.9421089
+  },
+  {
+   "anahtar": "1552263|ist_gol|",
+   "fid": 1552263,
+   "mac": "Feyenoord - Twente",
+   "saat": "2026-12-20T16:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.38,
+   "p": 0.643,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769451.0953608
+  },
+  {
+   "anahtar": "1552263|ist_korner|",
+   "fid": 1552263,
+   "mac": "Feyenoord - Twente",
+   "saat": "2026-12-20T16:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.2,
+   "p": 0.795,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769451.2804747
+  },
+  {
+   "anahtar": "1552263|ist_kart|",
+   "fid": 1552263,
+   "mac": "Feyenoord - Twente",
+   "saat": "2026-12-20T16:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.801,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769451.4712877
+  },
+  {
+   "anahtar": "1552264|ist_gol|",
+   "fid": 1552264,
+   "mac": "GO Ahead Eagles - Ajax",
+   "saat": "2026-12-20T18:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.33,
+   "p": 0.698,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797771491.5857189
+  },
+  {
+   "anahtar": "1552264|ist_korner|",
+   "fid": 1552264,
+   "mac": "GO Ahead Eagles - Ajax",
+   "saat": "2026-12-20T18:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 7.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 7.5,
+    "secim": "Üst"
+   },
+   "oran": 1.13,
+   "p": 0.763,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769455.639981
+  },
+  {
+   "anahtar": "1552264|ist_kart|",
+   "fid": 1552264,
+   "mac": "GO Ahead Eagles - Ajax",
+   "saat": "2026-12-20T18:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 4.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 4.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.77,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769455.8160934
+  },
+  {
+   "anahtar": "1552266|ist_gol|",
+   "fid": 1552266,
+   "mac": "PSV Eindhoven - PEC Zwolle",
+   "saat": "2026-12-20T22:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.17,
+   "p": 0.704,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769459.6672623
+  },
+  {
+   "anahtar": "1552266|ist_korner|",
+   "fid": 1552266,
+   "mac": "PSV Eindhoven - PEC Zwolle",
+   "saat": "2026-12-20T22:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 8.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 8.5,
+    "secim": "Üst"
+   },
+   "oran": 1.16,
+   "p": 0.769,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797771494.0741796
+  },
+  {
+   "anahtar": "1552266|ist_kart|",
+   "fid": 1552266,
+   "mac": "PSV Eindhoven - PEC Zwolle",
+   "saat": "2026-12-20T22:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 3.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 3.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.727,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769459.9904091
+  },
+  {
+   "anahtar": "1585872|ist_gol|",
+   "fid": 1585872,
+   "mac": "Iğdır FK - Vanspor FK",
+   "saat": "2026-12-20T16:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 3.5 Alt",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Alt",
+    "cizgi": 3.5
+   },
+   "oran": 1.3,
+   "p": 0.725,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769464.2771406
+  },
+  {
+   "anahtar": "1585872|ist_korner|",
+   "fid": 1585872,
+   "mac": "Iğdır FK - Vanspor FK",
+   "saat": "2026-12-20T16:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.17,
+   "p": 0.785,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769464.450126
+  },
+  {
+   "anahtar": "1585872|ist_kart|",
+   "fid": 1585872,
+   "mac": "Iğdır FK - Vanspor FK",
+   "saat": "2026-12-20T16:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.765,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769464.6321967
+  },
+  {
+   "anahtar": "1585878|ist_gol|",
+   "fid": 1585878,
+   "mac": "Muğlaspor - Keçiörengücü",
+   "saat": "2026-12-20T19:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.22,
+   "p": 0.773,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769468.5725126
+  },
+  {
+   "anahtar": "1585878|ist_korner|",
+   "fid": 1585878,
+   "mac": "Muğlaspor - Keçiörengücü",
+   "saat": "2026-12-20T19:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.15,
+   "p": 0.811,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769468.7444885
+  },
+  {
+   "anahtar": "1585878|ist_kart|",
+   "fid": 1585878,
+   "mac": "Muğlaspor - Keçiörengücü",
+   "saat": "2026-12-20T19:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.797,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769468.8765464
+  },
+  {
+   "anahtar": "1558713|ist_gol|",
+   "fid": 1558713,
+   "mac": "Standard Liege - Anderlecht",
+   "saat": "2026-12-20T15:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.2,
+   "p": 0.777,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769472.4678059
+  },
+  {
+   "anahtar": "1558713|ist_korner|",
+   "fid": 1558713,
+   "mac": "Standard Liege - Anderlecht",
+   "saat": "2026-12-20T15:30:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.2,
+   "p": 0.765,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769472.6112168
+  },
+  {
+   "anahtar": "1558713|ist_kart|",
+   "fid": 1558713,
+   "mac": "Standard Liege - Anderlecht",
+   "saat": "2026-12-20T15:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Üst",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Üst"
+   },
+   "oran": null,
+   "p": 0.795,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769472.763191
+  },
+  {
+   "anahtar": "1653659|ist_gol|",
+   "fid": 1653659,
+   "mac": "Lyon - Nancy",
+   "saat": "2026-12-20T16:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.2,
+   "p": 0.765,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769475.8577461
+  },
+  {
+   "anahtar": "1653659|ist_korner|",
+   "fid": 1653659,
+   "mac": "Lyon - Nancy",
+   "saat": "2026-12-20T16:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 12.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 12.5,
+    "secim": "Alt"
+   },
+   "oran": 1.15,
+   "p": 0.806,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769475.9813433
+  },
+  {
+   "anahtar": "1653659|ist_kart|",
+   "fid": 1653659,
+   "mac": "Lyon - Nancy",
+   "saat": "2026-12-20T16:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 4.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 4.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.764,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769476.134187
+  },
+  {
+   "anahtar": "1653665|ist_gol|",
+   "fid": 1653665,
+   "mac": "Paris FC - Sochaux",
+   "saat": "2026-12-20T16:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.11,
+   "p": 0.779,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769479.6984522
+  },
+  {
+   "anahtar": "1653665|ist_korner|",
+   "fid": 1653665,
+   "mac": "Paris FC - Sochaux",
+   "saat": "2026-12-20T16:45:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.801,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769479.864797
+  },
+  {
+   "anahtar": "1653665|ist_kart|",
+   "fid": 1653665,
+   "mac": "Paris FC - Sochaux",
+   "saat": "2026-12-20T16:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.801,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797769480.0501537
+  },
+  {
+   "anahtar": "1653671|ist_gol|",
+   "fid": 1653671,
+   "mac": "Sablé - Rennes",
+   "saat": "2026-12-20T16:45:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": null,
+   "p": 0.674,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797771505.7078483
+  },
+  {
+   "anahtar": "1653671|ist_kart|",
+   "fid": 1653671,
+   "mac": "Sablé - Rennes",
+   "saat": "2026-12-20T16:45:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 4.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 4.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.801,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1797771505.9265587
   }
  ]
 }

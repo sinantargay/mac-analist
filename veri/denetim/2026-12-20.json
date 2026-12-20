@@ -1,0 +1,38 @@
+{
+ "tarih": "2026-12-20",
+ "zaman": "2026-12-20T15:21:43",
+ "neden": "elle",
+ "surum": "2026.12.18-2",
+ "sure_sn": 65,
+ "hata": 0,
+ "uyari": 1,
+ "adimlar": [
+  {
+   "ad": "Kod ve testler",
+   "sonuc": "53 dosya derlendi · 136 test geçti · canlı analiz tamam: 10 sinyal, 7 oran grubu · maç önü analiz tamam: 24 oran grubu, yarı pazarları oranlı · maç öncesi yorum tamam: 4 bölüm, karar=pas · sürüm 2026.12.18-2 · HTML dosyaları dengeli · testler gerçek karne ve deftere yazmadı",
+   "sorun": 0
+  },
+  {
+   "ad": "Bugünün maçları",
+   "sonuc": "12 maç gerçek veriyle analiz edildi",
+   "sorun": 0
+  },
+  {
+   "ad": "Günün en sağlam seçimleri",
+   "sonuc": "0 seçim",
+   "sorun": 0
+  },
+  {
+   "ad": "Tahmin defteri",
+   "sonuc": "467 kayıt",
+   "sorun": 1
+  }
+ ],
+ "bulgular": [
+  {
+   "seviye": "uyari",
+   "alan": "Defter",
+   "mesaj": "42 kayıt maçtan 8 saat sonra hâlâ sonuçlanmadı (ör. Twente - Sparta Rotterdam)"
+  }
+ ]
+}
