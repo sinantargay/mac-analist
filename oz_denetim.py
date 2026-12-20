@@ -174,6 +174,23 @@ def en_saglam_tutarliligi(r: dict) -> list[dict]:
     return out
 
 
+def kombo_tutarliligi(son: dict | None) -> list[dict]:
+    """🧪 KG Var + 2.5 Üst kombo kuponu: denetçiden geçmiş kupondaki sayılar kendi içinde tutarlı mı?"""
+    out = []
+    k = (son or {}).get("kupon") or {}
+    if not k.get("ayaklar"):
+        return out
+    import kombo
+    for c in k["ayaklar"]:
+        if c["p_model"] > min(c["p_kg"], c["p_ust25"]) + 1e-6:
+            out.append(_b("hata", "Kombo", f"{c['mac']}: kombo olasılığı KG/2.5 Üst olasılığından büyük", c["mac"]))
+        if abs(c["olasilik"] * c["oran"] - 1 - c["deger"]) > 0.006:
+            out.append(_b("hata", "Kombo", f"{c['mac']}: beklenen getiri hesabı tutmuyor", c["mac"]))
+    for m in kombo.kupon_denetle(k):
+        out.append(_b("hata", "Kombo", m))
+    return out
+
+
 # ───────────────────────── 4. tahmin defteri ─────────────────────────
 def defter_kontrolu(kayitlar: list[dict], simdi: float | None = None) -> list[dict]:
     simdi = simdi or time.time()
@@ -280,6 +297,17 @@ def calistir(api, neden: str = "gunluk") -> dict:
                 adimlar.append({"ad": "Günün en sağlam seçimleri", "sonuc": f"{len(r.get('secimler') or [])} seçim", "sorun": len(b)})
             except Exception as e:
                 bulgular.append(_b("uyari", "En sağlam", f"kontrol edilemedi: {str(e)[:150]}"))
+        try:
+            import kombo
+            ks = kombo.son()
+            if ks and ks.get("tarih") == datetime.now().strftime("%Y-%m-%d"):
+                b = kombo_tutarliligi(ks)
+                bulgular += b
+                n_ayak = len((ks.get("kupon") or {}).get("ayaklar") or [])
+                adimlar.append({"ad": "Kombo kuponu (deneme)", "sonuc": f"{n_ayak} ayak denetlendi" if n_ayak else "bugün kupon yok",
+                                "sorun": len(b)})
+        except Exception as e:
+            bulgular.append(_b("uyari", "Kombo", f"kontrol edilemedi: {str(e)[:150]}"))
         try:
             import yayin
             ks = yayin._oku()["kayitlar"]

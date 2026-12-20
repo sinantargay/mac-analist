@@ -1,5 +1,13 @@
 # Sürüm Notları
 
+## 2026.12.20-1
+- 🧪 **KG Var + 2.5 Üst kombo kuponu (deneme modu, kombo.py):** 3 maçlık, toplam oranı en az 3.00 olan "Maç sonu karşılıklı gol + 2.5 üst" kuponu. Az bilinen ligler önce taranır. Kombo olasılığı skor matrisinden doğrudan hesaplanır, bahisçinin kombo oranı ayrıca okunur; maç önü harmanı günlük taramayla aynıdır (piyasa %80).
+- 💪 **Takım güç profili:** Her takımın son 10 maçı (puan/maç, gol farkı, attığı/yediği, KG ve 2.5 Üst sıklığı). Kadro piyasa değeri ("yatırım gücü") veri kaynağımızda yok; güç sonuçlardan çıkar.
+- 🔎 **Denetçi:** Kupon sunulmadan önce her sayıyı yeniden hesaplar (kombo ≤ KG ve ≤ 2.5 Üst, beklenen getiri, toplam oran ve olasılık çarpımı), beklenen golü düşük maçları, formla ve kontrol listesiyle çelişen ayakları eler, yerine sıradakini koyar. Yapılan düzeltmeler kuponla gösterilir. Değeri olmayan ya da tutarsız kupon sunulmaz.
+- Gerçek tutma olasılığı her zaman gösterilir: 3.00+ oranlı bir kuponun %85 tutması mümkün değildir. Garanti yoktur.
+- Ayrı defter (veri/kombo_defter.json) ve karne. ≥100 sonuçlanmış kupon ve ROI güven alt sınırı > 0 olmadan üyelere öneri olarak açılmaz. Yönetim paneli → "🧪 KG Var + 2.5 Üst kombo kuponu"; Analizler menüsünden bağlantı. Bilgisayarda otomatik tarama kapalı (KOMBO=1 ile açılır), "Şimdi tara" ile elle çalışır.
+- Öz-denetime "Kombo kuponu" adımı eklendi; 14 yeni test (test_kombo.py). Model olasılıkları ve mevcut sinyal eşikleri DEĞİŞTİRİLMEDİ.
+
 ## 2026.12.18-2
 - ⏱️ **İlk yarı / ikinci yarı sınaması (yari_sinama.py):** Bitmiş maçlarda (veri/mac_detay) gollerin ilk yarıya düşen gerçek payı, modelin sabit payıyla (%40.9) karşılaştırılır. Genel, lige ve takıma göre pay ileriye dönük (yalnız önceki maçlarla) sınanır. Günde bir çalışır; sonuç yönetim panelinde.
 - Model, genel pay sınamada daha iyi tahmin ettiği KANITLANIRSA (güven aralığının alt ucu > 0) ilk yarı ağırlığını kendiliğinden düzeltir (veri/yari_ayar.json; sınır ×0.8–1.3). Kanıt yoksa ya da kaybolursa temel modele döner. İlk ön sınama (276 maç): gerçek pay %44.9, model %40.9; fark henüz kanıtlanmadı.

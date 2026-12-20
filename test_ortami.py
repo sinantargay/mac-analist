@@ -9,7 +9,7 @@ from pathlib import Path
 
 def kur() -> Path:
     tmp = Path(tempfile.mkdtemp(prefix="macanalist_test_"))
-    import kayit, kalibrasyon, hakem, gunluk, istatistik, on_kontrol, sinama, sampiyonlar, toto_program, yayin, oz_denetim, uyelik, tunel, pazarlama, kesif, yari_sinama
+    import kayit, kalibrasyon, hakem, gunluk, istatistik, on_kontrol, sinama, sampiyonlar, toto_program, yayin, oz_denetim, uyelik, tunel, pazarlama, kesif, yari_sinama, kombo
     kayit.KLASOR, kayit.DB, kayit._db = tmp, tmp / "sinyal_karnesi.db", None
     kalibrasyon.KLASOR, kalibrasyon.DOSYA, kalibrasyon.DB = tmp, tmp / "kalibrasyon.json", tmp / "sinyal_karnesi.db"
     hakem.KLASOR = tmp
@@ -25,6 +25,7 @@ def kur() -> Path:
     tunel.KLASOR = tmp
     pazarlama.KLASOR = tmp
     kesif.KLASOR = tmp
+    kombo.KLASOR = tmp
     yari_sinama.VERI = tmp
     import model
     model.IY_CARPAN = 1.0             # testler temel (ayarsız) modelle çalışır

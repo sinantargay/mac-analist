@@ -20,7 +20,7 @@ import uyelik
 from api_football import APIFootball
 
 PORT = int(os.getenv("PORT", "8765"))          # barındırma servisleri portu PORT ile verir
-SURUM = "2026.12.18-2"
+SURUM = "2026.12.20-1"
 KLASOR = Path(__file__).parent
 HTML = KLASOR / "arayuz.html"
 STATIK = {  # yol -> (dosya, içerik türü)
@@ -420,6 +420,16 @@ class H(BaseHTTPRequestHandler):
             elif u.path == "/api/yonetim/kesif":           # 🧪 sürpriz avcısı (deneme defteri ve karnesi)
                 import kesif
                 self._json({**kesif.karne(), "acik": kesif.acik_mi()})
+            elif u.path == "/api/yonetim/kombo":           # 🧪 KG Var + 2.5 Üst kombo kuponu (deneme, denetçili)
+                import kombo
+                basladi = None
+                if q.get("tara") == "1":
+                    if not config.API_FOOTBALL_KEY:
+                        self._json({"hata": "API-Football anahtarı yok."}, 400)
+                        return
+                    basladi = kombo.arkaplanda(api())
+                self._json({"son": kombo.son(), "karne": kombo.karne(), "calisiyor": kombo.calisiyor(),
+                            "acik": kombo.acik_mi(), "basladi": basladi})
             elif u.path == "/api/durum":
                 if self._korumali() and not self._yonetici():   # anahtar ipuçları ve iç adres yalnız yöneticiye
                     self._json({"surum": SURUM, "cok_kullanici": True})
@@ -819,6 +829,8 @@ if __name__ == "__main__":
     if config.API_FOOTBALL_KEY:
         import kesif                    # 🧪 az bilinen liglerde yüksek oranlı değer avcısı (deneme modu)
         threading.Thread(target=kesif.dongu, args=(api,), daemon=True).start()
+        import kombo                    # 🧪 KG Var + 2.5 Üst kombo kuponu: sonuçları işler; KOMBO=1 ise günlük tarar
+        threading.Thread(target=kombo.dongu, args=(api,), daemon=True).start()
     import yari_sinama                  # ⏱️ günde bir: İY/2Y gol payı sınaması; kanıtlanırsa modele uygulanır
     threading.Thread(target=yari_sinama.dongu, daemon=True).start()
     threading.Thread(target=pazarlama.dongu, daemon=True).start()      # 📣 pazarlama ajanları (saatte bir)

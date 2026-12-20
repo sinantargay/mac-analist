@@ -68,6 +68,17 @@
   <div class="kart" id="kesifKarar" style="margin-top:8px"></div>
   <div class="kap" style="margin-top:8px"><table id="kesifTablo"><thead><tr><th>Maç</th><th>Lig</th><th>Seçim</th><th>Oran</th><th>Olasılık</th><th>Sonuç</th></tr></thead><tbody></tbody></table></div>
 
+  <h2 id="komboBolum">🧪 KG Var + 2.5 Üst kombo kuponu (deneme modu)
+    <button class="ana" id="komboTara" style="margin-left:10px;font-size:13px">🔎 Şimdi tara</button><span class="mesaj" id="komboMesaj"></span></h2>
+  <div class="mut" style="margin-bottom:8px">3 maç, toplam oran en az 3.00, her ayak "Maç sonu karşılıklı gol + 2.5 üst". Az bilinen ligler önce taranır;
+    takımların son 10 maçlık gücü (puan, gol farkı, KG ve 2.5 Üst sıklığı) ve kontrol listesi denetçiden geçer, tutarsız ayak elenir.
+    <b>Gösterilen olasılık gerçek tahmindir</b>: 3.00 oranlı bir kupon gerçekte yaklaşık %30–40 tutar, %85 tutması mümkün değildir. Garanti yoktur.
+    Kanıt eşiği (≥100 sonuçlanmış kupon, ROI güven alt sınırı &gt; 0) geçilmeden üyelere öneri olarak gösterilmez.</div>
+  <div class="kart" id="komboKupon">Yükleniyor…</div>
+  <div class="izgara" id="komboKarne" style="margin-top:8px"></div>
+  <div class="kart mut" id="komboKarar" style="margin-top:8px"></div>
+  <div class="kap" style="margin-top:8px"><table id="komboTablo"><thead><tr><th>Tarih</th><th>Maçlar</th><th>Toplam oran</th><th>Olasılık</th><th>Sonuç</th></tr></thead><tbody></tbody></table></div>
+
   <h2>⏱️ İlk yarı / ikinci yarı sınaması</h2>
   <div class="mut" style="margin-bottom:8px">Bitmiş maçlarda gollerin ne kadarı ilk yarıda atılıyor? Model bunu sabit bir payla tahmin eder.
     Gerçek pay ileriye dönük sınamada daha iyi sonuç verdiği KANITLANIRSA model kendini ona göre ayarlar; kanıt yoksa dokunmaz. Günde bir yenilenir.</div>
@@ -127,6 +138,57 @@ async function kesifYukle(){
     });
   }catch(e){}
 }
+async function komboYukle(tara){
+  try{
+    const d = await (await fetch("/api/yonetim/kombo" + (tara ? "?tara=1" : ""))).json();
+    if (d.hata){ $("#komboMesaj").textContent = d.hata; return; }
+    const yz = v => v == null ? "–" : (v * 100).toFixed(1) + "%";
+    $("#komboMesaj").textContent = d.calisiyor ? "Taranıyor… (birkaç dakika sürer)" : (d.acik ? "Günlük otomatik tarama açık" : "Otomatik tarama kapalı (KOMBO=1 ile açılır); elle taranabilir");
+    const kk = $("#komboKupon"); kk.innerHTML = "";
+    const s = d.son;
+    if (!s){ kk.textContent = "Henüz tarama yapılmadı. \"Şimdi tara\" düğmesine basın."; }
+    else {
+      const k = s.kupon || {};
+      kk.appendChild(el("div", `Son tarama: ${s.zaman} · ${s.taranan} maç tarandı · ${s.aday} aday`, "mut"));
+      if (k.ayaklar && k.ayaklar.length){
+        kk.appendChild(el("h3", `Toplam oran ${k.toplam_oran} · gerçek tutma olasılığı ${yz(k.olasilik)} (${k.yaklasik}) · beklenen getiri ${yz(k.beklenen_getiri)} · önerilen tutar kasanın %${k.kasa_yuzde}'i`));
+        const t = document.createElement("table");
+        t.innerHTML = "<thead><tr><th>Maç</th><th>Lig</th><th>Oran</th><th>Olasılık (model / piyasa)</th><th>Beklenen gol</th><th>Güç: ev · dep</th><th>Son maçlarda kombo</th></tr></thead>";
+        const tb = document.createElement("tbody");
+        k.ayaklar.forEach(c => {
+          const tr = document.createElement("tr"), g = c.guc || {}, ge = g.ev || {}, gd = g.dep || {}, bg = c.beklenen_gol || {};
+          [c.mac + (c.az_bilinen ? " 🌍" : ""), c.lig, c.oran, `${yz(c.olasilik)} (${yz(c.p_model)} / ${yz(c.p_piyasa)})`,
+           `${bg.ev ?? "–"} – ${bg.dep ?? "–"}`, `${ge.guc ?? "–"} (${ge.seri || ""}) · ${gd.guc ?? "–"} (${gd.seri || ""})`,
+           `${yz(ge.kombo)} · ${yz(gd.kombo)}`].forEach(v => tr.appendChild(el("td", String(v))));
+          tb.appendChild(tr);
+        });
+        t.appendChild(tb); kk.appendChild(t);
+      }
+      kk.appendChild(el("p", "Karar: " + (k.karar || "–")));
+      const dz = (k.denetim || {}).duzeltmeler || [];
+      if (dz.length){ const ul = document.createElement("ul"); dz.slice(0, 12).forEach(x => ul.appendChild(el("li", x))); kk.appendChild(el("div", "🔎 Denetçinin düzeltmeleri:", "mut")); kk.appendChild(ul); }
+      else if (k.ayaklar && k.ayaklar.length) kk.appendChild(el("div", "🔎 Denetçi: tutarsızlık bulunmadı.", "mut"));
+      kk.appendChild(el("div", s.not || "", "mut"));
+    }
+    const r = d.karne || {}, kr = $("#komboKarne"); kr.innerHTML = "";
+    [["Sonuçlanan kupon", r.kupon_n || 0], ["Bekleyen", r.bekleyen || 0],
+     ["Kupon isabeti / beklenen", r.kupon_n ? yz(r.kupon_isabet) + " / " + yz(r.kupon_beklenen) : "–"],
+     ["Ayak isabeti / beklenen", r.ayak_n ? yz(r.ayak_isabet) + " / " + yz(r.ayak_beklenen) : "–"],
+     ["ROI (alt sınır)", r.kupon_n ? yz(r.roi) + " (" + yz(r.roi_alt) + ")" : "–"]]
+      .forEach(([a, v]) => { const c = el("div", null, "kart"); c.appendChild(el("div", a, "mut")); c.appendChild(el("b", String(v))); kr.appendChild(c); });
+    $("#komboKarar").textContent = r.karar || "";
+    const tb = $("#komboTablo tbody"); tb.innerHTML = "";
+    (r.son || []).forEach(x => {
+      const tr = document.createElement("tr");
+      const so = x.sonuc === "kazandi" ? "✅" : x.sonuc === "kaybetti" ? "❌" : "⏳";
+      [x.tarih, x.ayaklar.map(a => a.mac + (a.skor ? " (" + a.skor + ")" : "")).join(" · "), x.toplam_oran, yz(x.olasilik), so]
+        .forEach(v => tr.appendChild(el("td", String(v))));
+      tb.appendChild(tr);
+    });
+    if (d.calisiyor) setTimeout(() => komboYukle(false), 20000);
+  }catch(e){}
+}
+document.addEventListener("click", e => { if (e.target && e.target.id === "komboTara") komboYukle(true); });
 async function yariYukle(){
   try{
     const d = await (await fetch("/api/yonetim/yari")).json();
@@ -142,7 +204,7 @@ async function yariYukle(){
   }catch(e){}
 }
 async function yukle(){
-  rakipYukle(); kesifYukle(); yariYukle();
+  rakipYukle(); kesifYukle(); komboYukle(false); yariYukle();
   const d = await (await fetch("/api/yonetim/ozet")).json();
   if (d.hata){ document.querySelector("main").textContent = d.hata; return; }
   const r = d.rapor;
