@@ -400,6 +400,7 @@ def coz(api) -> int:
 
 
 def sonuclari_isle(detay: dict) -> int:
+    import kayit
     n = 0
     with KILIT:
         tum = defter()
@@ -411,7 +412,7 @@ def sonuclari_isle(detay: dict) -> int:
                 if a["sonuc"] is not None or not fx:
                     continue
                 st = fx["fixture"]["status"]["short"]
-                if st in ("PST", "CANC", "ABD", "AWD", "WO"):
+                if st in ("PST", "CANC", "ABD", "AWD", "WO") or kayit.ertelendi_mi(fx, a.get("saat")):
                     a["sonuc"] = "iptal"
                     n += 1
                 elif st in ("FT", "AET", "PEN"):

@@ -22,6 +22,25 @@ MODEL_SURUM = "v2"      # v1: ilk model · v2: kalibrasyon + piyasa harmanlamas�
 
 BITTI = {"FT", "AET", "PEN"}
 IPTAL = {"PST", "CANC", "ABD", "AWD", "WO"}
+ERTELEME_SN = 48 * 3600
+
+
+def ertelendi_mi(fx: dict, ilk_saat) -> bool:
+    """Yeni tarih verilen maç: API durumu "PST" değil yeniden "NS"/"TBD" olur, bu yüzden IPTAL yakalamaz.
+    Yeni başlama kayıttaki ilk saatten 48 saatten fazla sonraysa bahisçi kuralındaki gibi iptal sayılır
+    (yoksa kayıt aylarca bekler ve sonuçlandırma sırasını tıkar). ilk_saat: ISO metin ya da Unix zamanı."""
+    if not fx or (fx.get("fixture", {}).get("status", {}).get("short") or "") not in ("NS", "TBD"):
+        return False
+    try:
+        if isinstance(ilk_saat, (int, float)):
+            ilk = float(ilk_saat)
+        else:
+            from datetime import datetime
+            ilk = datetime.fromisoformat(str(ilk_saat)).timestamp()
+    except (TypeError, ValueError):
+        return False
+    yeni = fx["fixture"].get("timestamp") or 0
+    return bool(ilk and yeni) and yeni - ilk > ERTELEME_SN
 
 
 def _baglanti():

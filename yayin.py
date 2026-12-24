@@ -92,11 +92,13 @@ def coz(api, en_fazla: int = 40) -> int:
     with _KILIT:
         bekleyen = [k for k in _oku()["kayitlar"] if k["durum"] == "bekliyor" and k.get("saat")]
     sinir = time.time() - 2 * 3600
-    fidler = []
+    import kayit
+    fidler, ilk_saat = [], {}
     for k in bekleyen:
         try:
             if datetime.fromisoformat(k["saat"]).timestamp() < sinir and k["fid"] not in fidler:
                 fidler.append(k["fid"])
+                ilk_saat[k["fid"]] = k["saat"]
         except ValueError:
             pass
     sonuc = {}
@@ -108,6 +110,8 @@ def coz(api, en_fazla: int = 40) -> int:
         if (fx["fixture"]["status"]["short"] or "") in ("FT", "AET", "PEN"):
             sonuc[fid] = fx
         elif fx["fixture"]["status"]["short"] in ("CANC", "ABD", "AWD", "WO", "PST"):
+            sonuc[fid] = "iptal"
+        elif kayit.ertelendi_mi(fx, ilk_saat[fid]):       # 48 saatten uzun ertelendi: iade
             sonuc[fid] = "iptal"
     n = 0
     with _KILIT:

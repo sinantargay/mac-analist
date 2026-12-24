@@ -20,7 +20,7 @@ import uyelik
 from api_football import APIFootball
 
 PORT = int(os.getenv("PORT", "8765"))          # barındırma servisleri portu PORT ile verir
-SURUM = "2026.12.20-1"
+SURUM = "2026.12.24-1"
 KLASOR = Path(__file__).parent
 HTML = KLASOR / "arayuz.html"
 STATIK = {  # yol -> (dosya, içerik türü)
@@ -192,11 +192,22 @@ class H(BaseHTTPRequestHandler):
     def _yerel_mi(self) -> bool:
         return self.client_address[0] in ("127.0.0.1", "::1")
 
-    def _govde(self) -> dict:
+    def _govde_oku(self):
+        """Gövdeyi isteğin başında bir kez okur. Okunmadan reddedilen istekte Windows bağlantıyı
+        sıfırlar ve istemci yanıtı alamaz (WinError 10053); bu yüzden kapıdan önce okunur."""
         n = int(self.headers.get("Content-Length", 0) or 0)
         if self._korumali() and n > GOVDE_SINIRI:
+            self._ham_govde = False                    # çok büyük: okunmaz, bağlantı kapanır
+            self.close_connection = True
+            return
+        self._ham_govde = self.rfile.read(n) if n > 0 else b""
+
+    def _govde(self) -> dict:
+        if "_ham_govde" not in self.__dict__:
+            self._govde_oku()
+        if self._ham_govde is False:
             raise ValueError("İstek çok büyük.")
-        return json.loads(self.rfile.read(n) or b"{}")
+        return json.loads(self._ham_govde or b"{}")
 
     # ---------------------------------------------------------- üyelik (çok kullanıcılı mod)
     UZAK_BASLIKLAR = ("CF-Connecting-IP", "Cf-Ray", "X-Forwarded-For", "Forwarded")
@@ -577,9 +588,11 @@ class H(BaseHTTPRequestHandler):
     def do_POST(self):
         global _api, _ajan
         self.__dict__.pop("_k_onbellek", None)
+        self.__dict__.pop("_ham_govde", None)
         u = urlparse(self.path)
         yol = u.path
         try:
+            self._govde_oku()
             if self._kapi("POST", yol, {k: v[0] for k, v in parse_qs(u.query).items()}):
                 return
             if self._uye_post(yol):

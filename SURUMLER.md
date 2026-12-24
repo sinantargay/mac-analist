@@ -1,5 +1,11 @@
 # Sürüm Notları
 
+## 2026.12.24-1
+- 🩺 **Öz-denetim düzeltmeleri (24.12 günlük denetimin iki bulgusu):**
+- 🔌 **Reddedilen istekte bağlantı kopması:** Kapı (giriş/abonelik/yönetici) bir POST'u reddettiğinde istek gövdesi okunmadan yanıt veriliyordu. Windows böyle bir bağlantıyı sıfırlıyor, karşı taraf 401/403 yerine "bağlantı koptu" (WinError 10053) alabiliyordu. Gövde artık kapıdan önce bir kez okunur. Öz-denetimde ara sıra düşen `test_uyelik` testinin sebebi buydu; büyük gövdeli reddedilen istekleri 15 kez deneyen yeni test eklendi (düzeltme olmadan düşer).
+- 📅 **Ertelenen maçlar:** Yeni tarih verilen maç API'de "PST" yerine yeniden "NS" görünür; bu yüzden iptal sayılmıyor, kayıt aylarca "bekliyor" kalıyor ve sonuçlandırma sırasını (en fazla 40 maç) tıkıyordu (ör. 13.12 Twente - Sparta, 6 Şubat 2027'ye alındı). Maç ilk saatinden 48 saatten uzun ertelendiyse bahisçi kuralındaki gibi iade/iptal sayılır: tahmin defteri, sürpriz avcısı ve kombo defteri. Sinyal karnesi maçın ilk saatini saklamadığı için değiştirilmedi (bekleyen sinyallerin hepsi güncel). Yeni test: test_yayin.test_ertelenen_mac_iade.
+- Model olasılıkları ve sinyal eşikleri DEĞİŞTİRİLMEDİ.
+
 ## 2026.12.20-1
 - 🧪 **KG Var + 2.5 Üst kombo kuponu (deneme modu, kombo.py):** 3 maçlık, toplam oranı en az 3.00 olan "Maç sonu karşılıklı gol + 2.5 üst" kuponu. Az bilinen ligler önce taranır. Kombo olasılığı skor matrisinden doğrudan hesaplanır, bahisçinin kombo oranı ayrıca okunur; maç önü harmanı günlük taramayla aynıdır (piyasa %80).
 - 💪 **Takım güç profili:** Her takımın son 10 maçı (puan/maç, gol farkı, attığı/yediği, KG ve 2.5 Üst sıklığı). Kadro piyasa değeri ("yatırım gücü") veri kaynağımızda yok; güç sonuçlardan çıkar.

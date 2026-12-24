@@ -443,6 +443,14 @@ class TestSunucuUyelik(_UyeTabani):
         self.assertIn("api_football", durum)
         self.assertEqual(self._iste("/api/uye/giris", {"eposta": "a@b.co", "sifre": "x"})[0], 400)
 
+    def test_reddedilen_post_govdesi_okunur(self):
+        """Kapı POST'u reddetse de gövde okunmalı; yoksa Windows bağlantıyı sıfırlar (WinError 10053)
+        ve istemci 401 yerine bağlantı hatası alır. 2026-12-24 öz-denetiminde kararsız test olarak yakalandı."""
+        os.environ["COK_KULLANICI"] = "0"
+        govde = {"api_football": "x" * 300_000}
+        for _ in range(15):
+            self.assertEqual(self._iste("/api/ayarlar", govde, uzak=True)[0], 401)
+
     def test_tunelden_gelen_her_zaman_korunur(self):
         os.environ["COK_KULLANICI"] = "0"                    # bilgisayardaki varsayılan kurulum
         kod, bas, _ = self._iste("/", uzak=True)

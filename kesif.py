@@ -154,6 +154,8 @@ def coz(api) -> int:
         return 0
     bitti = {int(fid): fx for fid, fx in detay.items() if fx and fx["fixture"]["status"]["short"] in ("FT", "AET", "PEN")}
     iptal = {int(fid) for fid, fx in detay.items() if fx and fx["fixture"]["status"]["short"] in ("PST", "CANC", "ABD", "AWD", "WO")}
+    iptal |= {k["fid"] for k in bekleyen                     # 48 saatten uzun ertelenen maç
+              if K.ertelendi_mi(detay.get(k["fid"]) or detay.get(str(k["fid"])), k.get("saat"))}
     if not bitti and not iptal:
         return 0
     n = 0
