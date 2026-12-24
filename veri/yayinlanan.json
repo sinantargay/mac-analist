@@ -8605,8 +8605,9 @@
    "oran": null,
    "p": 0.718,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797161819.1196313
+   "durum": "iade",
+   "zaman": 1797161819.1196313,
+   "cozum": 1798108409.7624915
   },
   {
    "anahtar": "1552257|ist_korner|",
@@ -8625,8 +8626,9 @@
    "oran": null,
    "p": 0.807,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797161819.2264783
+   "durum": "iade",
+   "zaman": 1797161819.2264783,
+   "cozum": 1798108409.7625024
   },
   {
    "anahtar": "1552257|ist_kart|",
@@ -8645,8 +8647,9 @@
    "oran": null,
    "p": 0.743,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797161819.332674
+   "durum": "iade",
+   "zaman": 1797161819.332674,
+   "cozum": 1798108409.7625058
   },
   {
    "anahtar": "1552252|ist_gol|",
@@ -9111,8 +9114,10 @@
    "oran": 1.22,
    "p": 0.759,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171190.6052485
+   "durum": "kaybetti",
+   "zaman": 1797171190.6052485,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1798108409.7625654
   },
   {
    "anahtar": "1601659|ist_korner|",
@@ -9131,8 +9136,10 @@
    "oran": 1.16,
    "p": 0.815,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171190.7067258
+   "durum": "kazandi",
+   "zaman": 1797171190.7067258,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1798108409.7647777
   },
   {
    "anahtar": "1601659|ist_kart|",
@@ -9151,8 +9158,10 @@
    "oran": null,
    "p": 0.733,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171190.7998602
+   "durum": "kaybetti",
+   "zaman": 1797171190.7998602,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1798108409.7647939
   },
   {
    "anahtar": "1556730|ist_gol|",
@@ -9169,8 +9178,9 @@
    "oran": null,
    "p": 0.708,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171193.7052538
+   "durum": "iade",
+   "zaman": 1797171193.7052538,
+   "cozum": 1798108409.7647996
   },
   {
    "anahtar": "1556730|ist_korner|",
@@ -9189,8 +9199,9 @@
    "oran": null,
    "p": 0.806,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171193.8003662
+   "durum": "iade",
+   "zaman": 1797171193.8003662,
+   "cozum": 1798108409.7648032
   },
   {
    "anahtar": "1556730|ist_kart|",
@@ -9209,8 +9220,9 @@
    "oran": null,
    "p": 0.759,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171193.907048
+   "durum": "iade",
+   "zaman": 1797171193.907048,
+   "cozum": 1798108409.7648077
   },
   {
    "anahtar": "1556733|ist_gol|",
@@ -9227,8 +9239,10 @@
    "oran": 1.44,
    "p": 0.651,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171196.3433816
+   "durum": "kazandi",
+   "zaman": 1797171196.3433816,
+   "skor": "İY 2-0 · MS 3-0",
+   "cozum": 1798108409.7648337
   },
   {
    "anahtar": "1556733|ist_korner|",
@@ -9247,8 +9261,10 @@
    "oran": 1.14,
    "p": 0.805,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171196.4507565
+   "durum": "kazandi",
+   "zaman": 1797171196.4507565,
+   "skor": "İY 2-0 · MS 3-0",
+   "cozum": 1798108409.7648425
   },
   {
    "anahtar": "1556733|ist_kart|",
@@ -9267,8 +9283,10 @@
    "oran": null,
    "p": 0.735,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171196.5405483
+   "durum": "kazandi",
+   "zaman": 1797171196.5405483,
+   "skor": "İY 2-0 · MS 3-0",
+   "cozum": 1798108409.7648506
   },
   {
    "anahtar": "1593381|ist_gol|",
@@ -9285,8 +9303,10 @@
    "oran": 1.25,
    "p": 0.755,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171199.1518598
+   "durum": "kazandi",
+   "zaman": 1797171199.1518598,
+   "skor": "İY 1-1 · MS 1-2",
+   "cozum": 1798108409.764857
   },
   {
    "anahtar": "1593381|ist_korner|",
@@ -9305,8 +9325,10 @@
    "oran": 1.18,
    "p": 0.81,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797171199.2456114
+   "durum": "kaybetti",
+   "zaman": 1797171199.2456114,
+   "skor": "İY 1-1 · MS 1-2",
+   "cozum": 1798108409.7648642
   },
   {
    "anahtar": "1555443|en_saglam|",
@@ -9323,8 +9345,10 @@
    "oran": 1.1,
    "p": 0.887,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797174388.5315852
+   "durum": "kazandi",
+   "zaman": 1797174388.5315852,
+   "skor": "İY 0-0 · MS 2-1",
+   "cozum": 1798108409.7648685
   },
   {
    "anahtar": "1494832|en_saglam|",
@@ -9341,8 +9365,10 @@
    "oran": 1.1,
    "p": 0.887,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797174388.6353621
+   "durum": "kazandi",
+   "zaman": 1797174388.6353621,
+   "skor": "İY 3-0 · MS 5-1",
+   "cozum": 1798108409.764874
   },
   {
    "anahtar": "1561986|en_saglam|",
@@ -9359,8 +9385,10 @@
    "oran": 1.12,
    "p": 0.862,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797174388.7401485
+   "durum": "kazandi",
+   "zaman": 1797174388.7401485,
+   "skor": "İY 0-0 · MS 4-1",
+   "cozum": 1798108409.7648785
   },
   {
    "anahtar": "1593380|en_saglam|",
@@ -9377,8 +9405,10 @@
    "oran": 1.1,
    "p": 0.878,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797174388.8423593
+   "durum": "kazandi",
+   "zaman": 1797174388.8423593,
+   "skor": "İY 2-0 · MS 4-0",
+   "cozum": 1798108409.7648828
   },
   {
    "anahtar": "1557509|yorumcu_iyms|",
@@ -9445,8 +9475,10 @@
    "oran": 2.1,
    "p": 0.394,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797175095.686463
+   "durum": "kaybetti",
+   "zaman": 1797175095.686463,
+   "skor": "İY 0-0 · MS 4-1",
+   "cozum": 1798108409.771519
   },
   {
    "anahtar": "1561986|yorumcu_cift|",
@@ -9473,8 +9505,10 @@
    "oran": 1.43,
    "p": 0.585,
    "not": "",
-   "durum": "bekliyor",
-   "zaman": 1797175095.8010323
+   "durum": "kazandi",
+   "zaman": 1797175095.8010323,
+   "skor": "İY 0-0 · MS 4-1",
+   "cozum": 1798108409.771559
   },
   {
    "anahtar": "1561986|ist_gol|",
@@ -9491,8 +9525,10 @@
    "oran": 1.47,
    "p": 0.632,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797175096.0236356
+   "durum": "kazandi",
+   "zaman": 1797175096.0236356,
+   "skor": "İY 0-0 · MS 4-1",
+   "cozum": 1798108409.7715647
   },
   {
    "anahtar": "1561986|ist_korner|",
@@ -9511,8 +9547,10 @@
    "oran": 1.21,
    "p": 0.759,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797175096.1235428
+   "durum": "kazandi",
+   "zaman": 1797175096.1235428,
+   "skor": "İY 0-0 · MS 4-1",
+   "cozum": 1798108409.7715776
   },
   {
    "anahtar": "1561986|ist_kart|",
@@ -9531,8 +9569,10 @@
    "oran": null,
    "p": 0.721,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797175096.228492
+   "durum": "kazandi",
+   "zaman": 1797175096.228492,
+   "skor": "İY 0-0 · MS 4-1",
+   "cozum": 1798108409.7715874
   },
   {
    "anahtar": "1575248|ist_kart|",
@@ -9641,8 +9681,10 @@
    "oran": 1.36,
    "p": 0.631,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176215.750807
+   "durum": "kazandi",
+   "zaman": 1797176215.750807,
+   "skor": "İY 2-0 · MS 4-0",
+   "cozum": 1798108409.771594
   },
   {
    "anahtar": "1593380|ist_korner|",
@@ -9661,8 +9703,10 @@
    "oran": 1.22,
    "p": 0.795,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176215.8306317
+   "durum": "kazandi",
+   "zaman": 1797176215.8306317,
+   "skor": "İY 2-0 · MS 4-0",
+   "cozum": 1798108409.7716007
   },
   {
    "anahtar": "1593380|ist_kart|",
@@ -9681,8 +9725,10 @@
    "oran": 1.32,
    "p": 0.748,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176215.900891
+   "durum": "kazandi",
+   "zaman": 1797176215.900891,
+   "skor": "İY 2-0 · MS 4-0",
+   "cozum": 1798108409.7716086
   },
   {
    "anahtar": "1593386|ist_gol|",
@@ -9699,8 +9745,10 @@
    "oran": 1.29,
    "p": 0.776,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176218.9679577
+   "durum": "kazandi",
+   "zaman": 1797176218.9679577,
+   "skor": "İY 1-1 · MS 1-2",
+   "cozum": 1798108409.7716136
   },
   {
    "anahtar": "1593386|ist_korner|",
@@ -9719,8 +9767,10 @@
    "oran": 1.2,
    "p": 0.796,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176219.0495296
+   "durum": "kaybetti",
+   "zaman": 1797176219.0495296,
+   "skor": "İY 1-1 · MS 1-2",
+   "cozum": 1798108409.7716196
   },
   {
    "anahtar": "1593386|ist_kart|",
@@ -9739,8 +9789,10 @@
    "oran": 1.2,
    "p": 0.726,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176219.149713
+   "durum": "kazandi",
+   "zaman": 1797176219.149713,
+   "skor": "İY 1-1 · MS 1-2",
+   "cozum": 1798108409.7716272
   },
   {
    "anahtar": "1570060|ist_gol|",
@@ -9757,8 +9809,10 @@
    "oran": 1.14,
    "p": 0.801,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176227.3192096
+   "durum": "kazandi",
+   "zaman": 1797176227.3192096,
+   "skor": "İY 1-1 · MS 1-4",
+   "cozum": 1798108409.771631
   },
   {
    "anahtar": "1570060|ist_korner|",
@@ -9777,8 +9831,10 @@
    "oran": 1.36,
    "p": 0.762,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176227.349182
+   "durum": "kazandi",
+   "zaman": 1797176227.349182,
+   "skor": "İY 1-1 · MS 1-4",
+   "cozum": 1798108409.7716374
   },
   {
    "anahtar": "1570066|ist_gol|",
@@ -9795,8 +9851,10 @@
    "oran": 1.22,
    "p": 0.737,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176230.1576166
+   "durum": "kazandi",
+   "zaman": 1797176230.1576166,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1798108409.771642
   },
   {
    "anahtar": "1570066|ist_korner|",
@@ -9815,8 +9873,10 @@
    "oran": 1.25,
    "p": 0.813,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176230.2221777
+   "durum": "kazandi",
+   "zaman": 1797176230.2221777,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1798108409.771648
   },
   {
    "anahtar": "1570066|ist_kart|",
@@ -9835,8 +9895,10 @@
    "oran": null,
    "p": 0.717,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176230.2656868
+   "durum": "kazandi",
+   "zaman": 1797176230.2656868,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1798108409.7716558
   },
   {
    "anahtar": "1570068|ist_gol|",
@@ -9853,8 +9915,10 @@
    "oran": 1.33,
    "p": 0.752,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176235.453709
+   "durum": "kazandi",
+   "zaman": 1797176235.453709,
+   "skor": "İY 2-0 · MS 2-1",
+   "cozum": 1798108409.7716599
   },
   {
    "anahtar": "1570068|ist_korner|",
@@ -9873,8 +9937,10 @@
    "oran": 1.27,
    "p": 0.787,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176235.5186584
+   "durum": "kazandi",
+   "zaman": 1797176235.5186584,
+   "skor": "İY 2-0 · MS 2-1",
+   "cozum": 1798108409.7716663
   },
   {
    "anahtar": "1570068|ist_kart|",
@@ -9893,8 +9959,10 @@
    "oran": null,
    "p": 0.771,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176235.5607948
+   "durum": "kazandi",
+   "zaman": 1797176235.5607948,
+   "skor": "İY 2-0 · MS 2-1",
+   "cozum": 1798108409.7716737
   },
   {
    "anahtar": "1494828|ist_korner|",
@@ -9913,8 +9981,10 @@
    "oran": 1.08,
    "p": 0.81,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176240.3684928
+   "durum": "kazandi",
+   "zaman": 1797176240.3684928,
+   "skor": "İY 0-0 · MS 1-0",
+   "cozum": 1798108409.7716796
   },
   {
    "anahtar": "1494828|ist_kart|",
@@ -9933,8 +10003,10 @@
    "oran": null,
    "p": 0.737,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176240.411073
+   "durum": "kazandi",
+   "zaman": 1797176240.411073,
+   "skor": "İY 0-0 · MS 1-0",
+   "cozum": 1798108409.7716875
   },
   {
    "anahtar": "1494829|ist_gol|",
@@ -9951,8 +10023,10 @@
    "oran": 1.18,
    "p": 0.776,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176242.6508038
+   "durum": "kaybetti",
+   "zaman": 1797176242.6508038,
+   "skor": "İY 0-2 · MS 0-2",
+   "cozum": 1798108409.7716916
   },
   {
    "anahtar": "1494829|ist_korner|",
@@ -9971,8 +10045,10 @@
    "oran": 1.23,
    "p": 0.766,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176242.695482
+   "durum": "kazandi",
+   "zaman": 1797176242.695482,
+   "skor": "İY 0-2 · MS 0-2",
+   "cozum": 1798108409.771697
   },
   {
    "anahtar": "1494829|ist_kart|",
@@ -9991,8 +10067,10 @@
    "oran": null,
    "p": 0.716,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797176242.7656214
+   "durum": "kazandi",
+   "zaman": 1797176242.7656214,
+   "skor": "İY 0-2 · MS 0-2",
+   "cozum": 1798108409.7717044
   },
   {
    "anahtar": "1584509|ist_gol|",
@@ -10009,8 +10087,10 @@
    "oran": 1.2,
    "p": 0.784,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769348.9844813
+   "durum": "kazandi",
+   "zaman": 1797769348.9844813,
+   "skor": "İY 1-0 · MS 1-1",
+   "cozum": 1798108409.7717087
   },
   {
    "anahtar": "1584509|ist_korner|",
@@ -10029,8 +10109,10 @@
    "oran": 1.22,
    "p": 0.769,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769349.2239268
+   "durum": "kazandi",
+   "zaman": 1797769349.2239268,
+   "skor": "İY 1-0 · MS 1-1",
+   "cozum": 1798108409.7717144
   },
   {
    "anahtar": "1584509|ist_kart|",
@@ -10049,8 +10131,10 @@
    "oran": null,
    "p": 0.757,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769349.4370549
+   "durum": "kazandi",
+   "zaman": 1797769349.4370549,
+   "skor": "İY 1-0 · MS 1-1",
+   "cozum": 1798108409.7717214
   },
   {
    "anahtar": "1584504|ist_gol|",
@@ -10067,8 +10151,10 @@
    "oran": 1.37,
    "p": 0.68,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797771436.610475
+   "durum": "kazandi",
+   "zaman": 1797771436.610475,
+   "skor": "İY 1-0 · MS 3-0",
+   "cozum": 1798108409.7717254
   },
   {
    "anahtar": "1584504|ist_korner|",
@@ -10087,8 +10173,10 @@
    "oran": 1.21,
    "p": 0.764,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769353.0250077
+   "durum": "kazandi",
+   "zaman": 1797769353.0250077,
+   "skor": "İY 1-0 · MS 3-0",
+   "cozum": 1798108409.7717316
   },
   {
    "anahtar": "1584504|ist_kart|",
@@ -10107,8 +10195,10 @@
    "oran": null,
    "p": 0.746,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769353.1860065
+   "durum": "kazandi",
+   "zaman": 1797769353.1860065,
+   "skor": "İY 1-0 · MS 3-0",
+   "cozum": 1798108409.7717397
   },
   {
    "anahtar": "1557520|ist_gol|",
@@ -10125,8 +10215,10 @@
    "oran": 1.17,
    "p": 0.791,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769356.8249204
+   "durum": "kazandi",
+   "zaman": 1797769356.8249204,
+   "skor": "İY 1-0 · MS 4-0",
+   "cozum": 1798108409.7717445
   },
   {
    "anahtar": "1557520|ist_korner|",
@@ -10145,8 +10237,10 @@
    "oran": 1.22,
    "p": 0.806,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769356.9781892
+   "durum": "kaybetti",
+   "zaman": 1797769356.9781892,
+   "skor": "İY 1-0 · MS 4-0",
+   "cozum": 1798108409.7717519
   },
   {
    "anahtar": "1557520|ist_kart|",
@@ -10165,8 +10259,10 @@
    "oran": null,
    "p": 0.803,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769357.1992362
+   "durum": "kazandi",
+   "zaman": 1797769357.1992362,
+   "skor": "İY 1-0 · MS 4-0",
+   "cozum": 1798108409.77176
   },
   {
    "anahtar": "1557525|ist_gol|",
@@ -10183,8 +10279,10 @@
    "oran": 1.25,
    "p": 0.725,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769361.5948987
+   "durum": "kazandi",
+   "zaman": 1797769361.5948987,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1798108409.771764
   },
   {
    "anahtar": "1557525|ist_korner|",
@@ -10203,8 +10301,10 @@
    "oran": 1.17,
    "p": 0.802,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769361.7600343
+   "durum": "kazandi",
+   "zaman": 1797769361.7600343,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1798108409.7717698
   },
   {
    "anahtar": "1557525|ist_kart|",
@@ -10223,8 +10323,10 @@
    "oran": null,
    "p": 0.818,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769361.9281638
+   "durum": "kazandi",
+   "zaman": 1797769361.9281638,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1798108409.771777
   },
   {
    "anahtar": "1557526|ist_gol|",
@@ -10241,8 +10343,10 @@
    "oran": 1.33,
    "p": 0.757,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769366.4669156
+   "durum": "kazandi",
+   "zaman": 1797769366.4669156,
+   "skor": "İY 0-2 · MS 2-2",
+   "cozum": 1798108409.7717814
   },
   {
    "anahtar": "1557526|ist_korner|",
@@ -10261,8 +10365,10 @@
    "oran": 1.26,
    "p": 0.75,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769366.7101514
+   "durum": "kazandi",
+   "zaman": 1797769366.7101514,
+   "skor": "İY 0-2 · MS 2-2",
+   "cozum": 1798108409.7718093
   },
   {
    "anahtar": "1557526|ist_kart|",
@@ -10281,8 +10387,10 @@
    "oran": null,
    "p": 0.752,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769366.931645
+   "durum": "kazandi",
+   "zaman": 1797769366.931645,
+   "skor": "İY 0-2 · MS 2-2",
+   "cozum": 1798108409.771818
   },
   {
    "anahtar": "1557517|ist_gol|",
@@ -10299,8 +10407,10 @@
    "oran": 1.44,
    "p": 0.666,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769372.039942
+   "durum": "kazandi",
+   "zaman": 1797769372.039942,
+   "skor": "İY 2-1 · MS 3-2",
+   "cozum": 1798108409.7718241
   },
   {
    "anahtar": "1557517|ist_korner|",
@@ -10319,8 +10429,10 @@
    "oran": 1.16,
    "p": 0.78,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769372.2045038
+   "durum": "kazandi",
+   "zaman": 1797769372.2045038,
+   "skor": "İY 2-1 · MS 3-2",
+   "cozum": 1798108409.7718313
   },
   {
    "anahtar": "1557517|ist_kart|",
@@ -10339,8 +10451,10 @@
    "oran": null,
    "p": 0.799,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769372.39587
+   "durum": "kazandi",
+   "zaman": 1797769372.39587,
+   "skor": "İY 2-1 · MS 3-2",
+   "cozum": 1798108409.7718394
   },
   {
    "anahtar": "1570500|ist_gol|",
@@ -10357,8 +10471,10 @@
    "oran": 1.2,
    "p": 0.801,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769377.3395722
+   "durum": "kazandi",
+   "zaman": 1797769377.3395722,
+   "skor": "İY 1-1 · MS 3-2",
+   "cozum": 1798108409.7718437
   },
   {
    "anahtar": "1570500|ist_korner|",
@@ -10377,8 +10493,10 @@
    "oran": 1.14,
    "p": 0.786,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769377.5310857
+   "durum": "kazandi",
+   "zaman": 1797769377.5310857,
+   "skor": "İY 1-1 · MS 3-2",
+   "cozum": 1798108409.7718496
   },
   {
    "anahtar": "1570500|ist_kart|",
@@ -10397,8 +10515,10 @@
    "oran": 1.42,
    "p": 0.705,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769377.7309659
+   "durum": "kazandi",
+   "zaman": 1797769377.7309659,
+   "skor": "İY 1-1 · MS 3-2",
+   "cozum": 1798108409.7718568
   },
   {
    "anahtar": "1570496|ist_gol|",
@@ -10415,8 +10535,10 @@
    "oran": 1.38,
    "p": 0.741,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769381.7427263
+   "durum": "kazandi",
+   "zaman": 1797769381.7427263,
+   "skor": "İY 0-1 · MS 0-2",
+   "cozum": 1798108409.7718616
   },
   {
    "anahtar": "1570496|ist_korner|",
@@ -10435,8 +10557,10 @@
    "oran": 1.15,
    "p": 0.807,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769381.9270697
+   "durum": "kaybetti",
+   "zaman": 1797769381.9270697,
+   "skor": "İY 0-1 · MS 0-2",
+   "cozum": 1798108409.7718682
   },
   {
    "anahtar": "1570496|ist_kart|",
@@ -10455,8 +10579,10 @@
    "oran": null,
    "p": 0.777,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769382.0794423
+   "durum": "kazandi",
+   "zaman": 1797769382.0794423,
+   "skor": "İY 0-1 · MS 0-2",
+   "cozum": 1798108409.771876
   },
   {
    "anahtar": "1570493|ist_gol|",
@@ -10473,8 +10599,10 @@
    "oran": 1.28,
    "p": 0.779,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769385.7191055
+   "durum": "kazandi",
+   "zaman": 1797769385.7191055,
+   "skor": "İY 0-0 · MS 2-0",
+   "cozum": 1798108409.7718804
   },
   {
    "anahtar": "1570493|ist_korner|",
@@ -10493,8 +10621,10 @@
    "oran": 1.14,
    "p": 0.81,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769385.8696024
+   "durum": "kazandi",
+   "zaman": 1797769385.8696024,
+   "skor": "İY 0-0 · MS 2-0",
+   "cozum": 1798108409.7718866
   },
   {
    "anahtar": "1570493|ist_kart|",
@@ -10513,8 +10643,10 @@
    "oran": null,
    "p": 0.751,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769386.042919
+   "durum": "kazandi",
+   "zaman": 1797769386.042919,
+   "skor": "İY 0-0 · MS 2-0",
+   "cozum": 1798108409.7718937
   },
   {
    "anahtar": "1570498|ist_gol|",
@@ -10531,8 +10663,10 @@
    "oran": 1.28,
    "p": 0.735,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769391.4626913
+   "durum": "kazandi",
+   "zaman": 1797769391.4626913,
+   "skor": "İY 0-0 · MS 1-0",
+   "cozum": 1798108409.7718983
   },
   {
    "anahtar": "1570498|ist_korner|",
@@ -10551,8 +10685,10 @@
    "oran": 1.23,
    "p": 0.745,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769391.5921967
+   "durum": "kazandi",
+   "zaman": 1797769391.5921967,
+   "skor": "İY 0-0 · MS 1-0",
+   "cozum": 1798108409.7719045
   },
   {
    "anahtar": "1570498|ist_kart|",
@@ -10571,8 +10707,10 @@
    "oran": 1.35,
    "p": 0.747,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769391.7423007
+   "durum": "kaybetti",
+   "zaman": 1797769391.7423007,
+   "skor": "İY 0-0 · MS 1-0",
+   "cozum": 1798108409.7719128
   },
   {
    "anahtar": "1570497|ist_gol|",
@@ -10589,8 +10727,10 @@
    "oran": 1.33,
    "p": 0.703,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769395.030311
+   "durum": "kazandi",
+   "zaman": 1797769395.030311,
+   "skor": "İY 0-1 · MS 0-3",
+   "cozum": 1798108409.771917
   },
   {
    "anahtar": "1570497|ist_korner|",
@@ -10609,8 +10749,10 @@
    "oran": 1.27,
    "p": 0.745,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769395.2616994
+   "durum": "kazandi",
+   "zaman": 1797769395.2616994,
+   "skor": "İY 0-1 · MS 0-3",
+   "cozum": 1798108409.7719238
   },
   {
    "anahtar": "1570497|ist_kart|",
@@ -10629,8 +10771,10 @@
    "oran": null,
    "p": 0.794,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769395.4487193
+   "durum": "kazandi",
+   "zaman": 1797769395.4487193,
+   "skor": "İY 0-1 · MS 0-3",
+   "cozum": 1798108409.7719314
   },
   {
    "anahtar": "1550245|ist_gol|",
@@ -10647,8 +10791,10 @@
    "oran": 1.36,
    "p": 0.748,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769399.9000938
+   "durum": "kaybetti",
+   "zaman": 1797769399.9000938,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1798108409.7719352
   },
   {
    "anahtar": "1550245|ist_korner|",
@@ -10667,8 +10813,10 @@
    "oran": 1.13,
    "p": 0.806,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769400.0533862
+   "durum": "kazandi",
+   "zaman": 1797769400.0533862,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1798108409.7719414
   },
   {
    "anahtar": "1550245|ist_kart|",
@@ -10687,8 +10835,10 @@
    "oran": 1.33,
    "p": 0.771,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769400.1667755
+   "durum": "kaybetti",
+   "zaman": 1797769400.1667755,
+   "skor": "İY 1-0 · MS 1-0",
+   "cozum": 1798108409.7719493
   },
   {
    "anahtar": "1550246|ist_gol|",
@@ -10705,8 +10855,10 @@
    "oran": 1.25,
    "p": 0.75,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769404.6905482
+   "durum": "kazandi",
+   "zaman": 1797769404.6905482,
+   "skor": "İY 1-1 · MS 1-2",
+   "cozum": 1798108409.7719538
   },
   {
    "anahtar": "1550246|ist_korner|",
@@ -10725,8 +10877,10 @@
    "oran": 1.21,
    "p": 0.768,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769404.789629
+   "durum": "kazandi",
+   "zaman": 1797769404.789629,
+   "skor": "İY 1-1 · MS 1-2",
+   "cozum": 1798108409.7719607
   },
   {
    "anahtar": "1550246|ist_kart|",
@@ -10745,8 +10899,10 @@
    "oran": null,
    "p": 0.793,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769404.910388
+   "durum": "kaybetti",
+   "zaman": 1797769404.910388,
+   "skor": "İY 1-1 · MS 1-2",
+   "cozum": 1798108409.7719686
   },
   {
    "anahtar": "1550242|ist_korner|",
@@ -10765,8 +10921,10 @@
    "oran": 1.13,
    "p": 0.818,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769407.8636742
+   "durum": "kazandi",
+   "zaman": 1797769407.8636742,
+   "skor": "İY 0-0 · MS 0-2",
+   "cozum": 1798108409.7719762
   },
   {
    "anahtar": "1550242|ist_kart|",
@@ -10785,8 +10943,10 @@
    "oran": 1.33,
    "p": 0.72,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769407.96779
+   "durum": "kazandi",
+   "zaman": 1797769407.96779,
+   "skor": "İY 0-0 · MS 0-2",
+   "cozum": 1798108409.7719839
   },
   {
    "anahtar": "1550239|ist_gol|",
@@ -10803,8 +10963,10 @@
    "oran": 1.43,
    "p": 0.648,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769412.7635005
+   "durum": "kazandi",
+   "zaman": 1797769412.7635005,
+   "skor": "İY 1-2 · MS 2-2",
+   "cozum": 1798108409.771988
   },
   {
    "anahtar": "1550239|ist_korner|",
@@ -10823,8 +10985,10 @@
    "oran": 1.18,
    "p": 0.802,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769412.8979228
+   "durum": "kazandi",
+   "zaman": 1797769412.8979228,
+   "skor": "İY 1-2 · MS 2-2",
+   "cozum": 1798108409.7719963
   },
   {
    "anahtar": "1575260|ist_gol|",
@@ -10841,8 +11005,10 @@
    "oran": 1.17,
    "p": 0.809,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769417.7798846
+   "durum": "kazandi",
+   "zaman": 1797769417.7798846,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1798108409.7720003
   },
   {
    "anahtar": "1575260|ist_korner|",
@@ -10861,8 +11027,10 @@
    "oran": 1.12,
    "p": 0.804,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769417.9612782
+   "durum": "kaybetti",
+   "zaman": 1797769417.9612782,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1798108409.7720072
   },
   {
    "anahtar": "1575260|ist_kart|",
@@ -10881,8 +11049,10 @@
    "oran": null,
    "p": 0.793,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797771464.6555688
+   "durum": "kazandi",
+   "zaman": 1797771464.6555688,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1798108409.7720156
   },
   {
    "anahtar": "1575262|ist_gol|",
@@ -10899,8 +11069,10 @@
    "oran": 1.12,
    "p": 0.817,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769421.8579288
+   "durum": "kazandi",
+   "zaman": 1797769421.8579288,
+   "skor": "İY 0-3 · MS 1-5",
+   "cozum": 1798108409.7720196
   },
   {
    "anahtar": "1575262|ist_korner|",
@@ -10919,8 +11091,10 @@
    "oran": 1.18,
    "p": 0.77,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769421.9580274
+   "durum": "kazandi",
+   "zaman": 1797769421.9580274,
+   "skor": "İY 0-3 · MS 1-5",
+   "cozum": 1798108409.772026
   },
   {
    "anahtar": "1575262|ist_kart|",
@@ -10939,8 +11113,10 @@
    "oran": null,
    "p": 0.808,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769422.0667534
+   "durum": "kazandi",
+   "zaman": 1797769422.0667534,
+   "skor": "İY 0-3 · MS 1-5",
+   "cozum": 1798108409.7720335
   },
   {
    "anahtar": "1575263|ist_gol|",
@@ -10957,8 +11133,10 @@
    "oran": 1.19,
    "p": 0.791,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769425.9658046
+   "durum": "kazandi",
+   "zaman": 1797769425.9658046,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1798108409.7720382
   },
   {
    "anahtar": "1575263|ist_korner|",
@@ -10977,8 +11155,10 @@
    "oran": 1.15,
    "p": 0.802,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769426.0507088
+   "durum": "kaybetti",
+   "zaman": 1797769426.0507088,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1798108409.7720478
   },
   {
    "anahtar": "1575263|ist_kart|",
@@ -10997,8 +11177,10 @@
    "oran": 1.34,
    "p": 0.759,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769426.1640441
+   "durum": "kazandi",
+   "zaman": 1797769426.1640441,
+   "skor": "İY 1-0 · MS 2-1",
+   "cozum": 1798108409.77206
   },
   {
    "anahtar": "1575577|ist_gol|",
@@ -11015,8 +11197,10 @@
    "oran": 1.18,
    "p": 0.753,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769432.226493
+   "durum": "kazandi",
+   "zaman": 1797769432.226493,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1798108409.7720659
   },
   {
    "anahtar": "1575577|ist_korner|",
@@ -11035,8 +11219,10 @@
    "oran": 1.21,
    "p": 0.803,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769432.3745701
+   "durum": "kazandi",
+   "zaman": 1797769432.3745701,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1798108409.7720745
   },
   {
    "anahtar": "1575577|ist_kart|",
@@ -11055,8 +11241,10 @@
    "oran": null,
    "p": 0.806,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769432.5090568
+   "durum": "kazandi",
+   "zaman": 1797769432.5090568,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1798108409.7720845
   },
   {
    "anahtar": "1575575|ist_gol|",
@@ -11073,8 +11261,10 @@
    "oran": 1.35,
    "p": 0.74,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769437.3205504
+   "durum": "kazandi",
+   "zaman": 1797769437.3205504,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1798108409.7720904
   },
   {
    "anahtar": "1575575|ist_korner|",
@@ -11093,8 +11283,10 @@
    "oran": 1.2,
    "p": 0.808,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769437.4812684
+   "durum": "kazandi",
+   "zaman": 1797769437.4812684,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1798108409.7721002
   },
   {
    "anahtar": "1575575|ist_kart|",
@@ -11113,8 +11305,10 @@
    "oran": null,
    "p": 0.793,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769437.635494
+   "durum": "kazandi",
+   "zaman": 1797769437.635494,
+   "skor": "İY 0-1 · MS 1-1",
+   "cozum": 1798108409.7721152
   },
   {
    "anahtar": "1575579|ist_gol|",
@@ -11131,8 +11325,10 @@
    "oran": 1.25,
    "p": 0.798,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769441.8564024
+   "durum": "kazandi",
+   "zaman": 1797769441.8564024,
+   "skor": "İY 0-0 · MS 1-1",
+   "cozum": 1798108409.772122
   },
   {
    "anahtar": "1575579|ist_korner|",
@@ -11151,8 +11347,10 @@
    "oran": 1.12,
    "p": 0.794,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769442.1260438
+   "durum": "kaybetti",
+   "zaman": 1797769442.1260438,
+   "skor": "İY 0-0 · MS 1-1",
+   "cozum": 1798108409.7721322
   },
   {
    "anahtar": "1552261|ist_gol|",
@@ -11169,8 +11367,10 @@
    "oran": 1.4,
    "p": 0.736,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769446.7674084
+   "durum": "kazandi",
+   "zaman": 1797769446.7674084,
+   "skor": "İY 0-0 · MS 1-2",
+   "cozum": 1798108409.7721589
   },
   {
    "anahtar": "1552261|ist_korner|",
@@ -11189,8 +11389,10 @@
    "oran": 1.35,
    "p": 0.743,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769446.9421089
+   "durum": "kaybetti",
+   "zaman": 1797769446.9421089,
+   "skor": "İY 0-0 · MS 1-2",
+   "cozum": 1798108409.7721722
   },
   {
    "anahtar": "1552263|ist_gol|",
@@ -11207,8 +11409,10 @@
    "oran": 1.38,
    "p": 0.643,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769451.0953608
+   "durum": "kazandi",
+   "zaman": 1797769451.0953608,
+   "skor": "İY 1-0 · MS 1-4",
+   "cozum": 1798108409.7721772
   },
   {
    "anahtar": "1552263|ist_korner|",
@@ -11227,8 +11431,10 @@
    "oran": 1.2,
    "p": 0.795,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769451.2804747
+   "durum": "kazandi",
+   "zaman": 1797769451.2804747,
+   "skor": "İY 1-0 · MS 1-4",
+   "cozum": 1798108409.772184
   },
   {
    "anahtar": "1552263|ist_kart|",
@@ -11247,8 +11453,10 @@
    "oran": null,
    "p": 0.801,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769451.4712877
+   "durum": "kazandi",
+   "zaman": 1797769451.4712877,
+   "skor": "İY 1-0 · MS 1-4",
+   "cozum": 1798108409.7721915
   },
   {
    "anahtar": "1552264|ist_gol|",
@@ -11265,8 +11473,10 @@
    "oran": 1.33,
    "p": 0.698,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797771491.5857189
+   "durum": "kaybetti",
+   "zaman": 1797771491.5857189,
+   "skor": "İY 0-0 · MS 0-0",
+   "cozum": 1798108409.7721958
   },
   {
    "anahtar": "1552264|ist_korner|",
@@ -11285,8 +11495,10 @@
    "oran": 1.13,
    "p": 0.763,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769455.639981
+   "durum": "kazandi",
+   "zaman": 1797769455.639981,
+   "skor": "İY 0-0 · MS 0-0",
+   "cozum": 1798108409.7722025
   },
   {
    "anahtar": "1552264|ist_kart|",
@@ -11305,8 +11517,10 @@
    "oran": null,
    "p": 0.77,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769455.8160934
+   "durum": "kazandi",
+   "zaman": 1797769455.8160934,
+   "skor": "İY 0-0 · MS 0-0",
+   "cozum": 1798108409.7722101
   },
   {
    "anahtar": "1552266|ist_gol|",
@@ -11323,8 +11537,10 @@
    "oran": 1.17,
    "p": 0.704,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769459.6672623
+   "durum": "kaybetti",
+   "zaman": 1797769459.6672623,
+   "skor": "İY 0-0 · MS 1-0",
+   "cozum": 1798108409.7722142
   },
   {
    "anahtar": "1552266|ist_korner|",
@@ -11343,8 +11559,10 @@
    "oran": 1.16,
    "p": 0.769,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797771494.0741796
+   "durum": "kazandi",
+   "zaman": 1797771494.0741796,
+   "skor": "İY 0-0 · MS 1-0",
+   "cozum": 1798108409.7722206
   },
   {
    "anahtar": "1552266|ist_kart|",
@@ -11363,8 +11581,10 @@
    "oran": null,
    "p": 0.727,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769459.9904091
+   "durum": "kazandi",
+   "zaman": 1797769459.9904091,
+   "skor": "İY 0-0 · MS 1-0",
+   "cozum": 1798108409.772228
   },
   {
    "anahtar": "1585872|ist_gol|",
@@ -11381,8 +11601,10 @@
    "oran": 1.3,
    "p": 0.725,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769464.2771406
+   "durum": "kazandi",
+   "zaman": 1797769464.2771406,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1798108410.5739868
   },
   {
    "anahtar": "1585872|ist_korner|",
@@ -11401,8 +11623,10 @@
    "oran": 1.17,
    "p": 0.785,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769464.450126
+   "durum": "kazandi",
+   "zaman": 1797769464.450126,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1798108410.5740268
   },
   {
    "anahtar": "1585872|ist_kart|",
@@ -11421,8 +11645,10 @@
    "oran": null,
    "p": 0.765,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769464.6321967
+   "durum": "kaybetti",
+   "zaman": 1797769464.6321967,
+   "skor": "İY 1-0 · MS 2-0",
+   "cozum": 1798108410.5740557
   },
   {
    "anahtar": "1585878|ist_gol|",
@@ -11439,8 +11665,10 @@
    "oran": 1.22,
    "p": 0.773,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769468.5725126
+   "durum": "kazandi",
+   "zaman": 1797769468.5725126,
+   "skor": "İY 0-1 · MS 1-3",
+   "cozum": 1798108410.5740833
   },
   {
    "anahtar": "1585878|ist_korner|",
@@ -11459,8 +11687,10 @@
    "oran": 1.15,
    "p": 0.811,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769468.7444885
+   "durum": "kazandi",
+   "zaman": 1797769468.7444885,
+   "skor": "İY 0-1 · MS 1-3",
+   "cozum": 1798108410.5741003
   },
   {
    "anahtar": "1585878|ist_kart|",
@@ -11479,8 +11709,10 @@
    "oran": null,
    "p": 0.797,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769468.8765464
+   "durum": "kazandi",
+   "zaman": 1797769468.8765464,
+   "skor": "İY 0-1 · MS 1-3",
+   "cozum": 1798108410.5741196
   },
   {
    "anahtar": "1558713|ist_gol|",
@@ -11497,8 +11729,10 @@
    "oran": 1.2,
    "p": 0.777,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769472.4678059
+   "durum": "kazandi",
+   "zaman": 1797769472.4678059,
+   "skor": "İY 0-1 · MS 0-2",
+   "cozum": 1798108410.5741384
   },
   {
    "anahtar": "1558713|ist_korner|",
@@ -11517,8 +11751,10 @@
    "oran": 1.2,
    "p": 0.765,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769472.6112168
+   "durum": "kazandi",
+   "zaman": 1797769472.6112168,
+   "skor": "İY 0-1 · MS 0-2",
+   "cozum": 1798108410.5741556
   },
   {
    "anahtar": "1558713|ist_kart|",
@@ -11537,8 +11773,10 @@
    "oran": null,
    "p": 0.795,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769472.763191
+   "durum": "kazandi",
+   "zaman": 1797769472.763191,
+   "skor": "İY 0-1 · MS 0-2",
+   "cozum": 1798108410.574174
   },
   {
    "anahtar": "1653659|ist_gol|",
@@ -11555,8 +11793,10 @@
    "oran": 1.2,
    "p": 0.765,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769475.8577461
+   "durum": "kazandi",
+   "zaman": 1797769475.8577461,
+   "skor": "İY 2-1 · MS 2-2",
+   "cozum": 1798108410.5742104
   },
   {
    "anahtar": "1653659|ist_korner|",
@@ -11575,8 +11815,10 @@
    "oran": 1.15,
    "p": 0.806,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769475.9813433
+   "durum": "kazandi",
+   "zaman": 1797769475.9813433,
+   "skor": "İY 2-1 · MS 2-2",
+   "cozum": 1798108410.574225
   },
   {
    "anahtar": "1653659|ist_kart|",
@@ -11595,8 +11837,10 @@
    "oran": null,
    "p": 0.764,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769476.134187
+   "durum": "kaybetti",
+   "zaman": 1797769476.134187,
+   "skor": "İY 2-1 · MS 2-2",
+   "cozum": 1798108410.5742419
   },
   {
    "anahtar": "1653665|ist_gol|",
@@ -11613,8 +11857,10 @@
    "oran": 1.11,
    "p": 0.779,
    "not": "piyasa+istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769479.6984522
+   "durum": "kazandi",
+   "zaman": 1797769479.6984522,
+   "skor": "İY 1-0 · MS 2-3",
+   "cozum": 1798108410.5742514
   },
   {
    "anahtar": "1653665|ist_korner|",
@@ -11633,8 +11879,10 @@
    "oran": null,
    "p": 0.801,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769479.864797
+   "durum": "kazandi",
+   "zaman": 1797769479.864797,
+   "skor": "İY 1-0 · MS 2-3",
+   "cozum": 1798108410.574265
   },
   {
    "anahtar": "1653665|ist_kart|",
@@ -11653,8 +11901,10 @@
    "oran": null,
    "p": 0.801,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797769480.0501537
+   "durum": "kazandi",
+   "zaman": 1797769480.0501537,
+   "skor": "İY 1-0 · MS 2-3",
+   "cozum": 1798108410.5742807
   },
   {
    "anahtar": "1653671|ist_gol|",
@@ -11671,8 +11921,10 @@
    "oran": null,
    "p": 0.674,
    "not": "yalnız istatistik",
-   "durum": "bekliyor",
-   "zaman": 1797771505.7078483
+   "durum": "kazandi",
+   "zaman": 1797771505.7078483,
+   "skor": "İY 0-4 · MS 0-6",
+   "cozum": 1798108410.5742893
   },
   {
    "anahtar": "1653671|ist_kart|",
@@ -11691,8 +11943,202 @@
    "oran": null,
    "p": 0.801,
    "not": "yalnız istatistik",
+   "durum": "kazandi",
+   "zaman": 1797771505.9265587,
+   "skor": "İY 0-4 · MS 0-6",
+   "cozum": 1798108410.5743082
+  },
+  {
+   "anahtar": "1654407|ist_gol|",
+   "fid": 1654407,
+   "mac": "Keçiörengücü - Kocaelispor",
+   "saat": "2026-12-24T15:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.18,
+   "p": 0.766,
+   "not": "piyasa+istatistik",
    "durum": "bekliyor",
-   "zaman": 1797771505.9265587
+   "zaman": 1798108334.371467
+  },
+  {
+   "anahtar": "1654407|ist_korner|",
+   "fid": 1654407,
+   "mac": "Keçiörengücü - Kocaelispor",
+   "saat": "2026-12-24T15:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.08,
+   "p": 0.795,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1798108334.893763
+  },
+  {
+   "anahtar": "1654407|ist_kart|",
+   "fid": 1654407,
+   "mac": "Keçiörengücü - Kocaelispor",
+   "saat": "2026-12-24T15:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 6.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 6.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.803,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1798108335.429483
+  },
+  {
+   "anahtar": "1654404|ist_gol|",
+   "fid": 1654404,
+   "mac": "Göztepe - Çorum FK",
+   "saat": "2026-12-24T17:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 1.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 1.5
+   },
+   "oran": 1.15,
+   "p": 0.809,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1798108339.0474722
+  },
+  {
+   "anahtar": "1654404|ist_korner|",
+   "fid": 1654404,
+   "mac": "Göztepe - Çorum FK",
+   "saat": "2026-12-24T17:00:00+03:00",
+   "kaynak": "ist_korner",
+   "baslik": "Korner 11.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "korner",
+    "taraf": "toplam",
+    "cizgi": 11.5,
+    "secim": "Alt"
+   },
+   "oran": 1.2,
+   "p": 0.79,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1798108517.4423366
+  },
+  {
+   "anahtar": "1654404|ist_kart|",
+   "fid": 1654404,
+   "mac": "Göztepe - Çorum FK",
+   "saat": "2026-12-24T17:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 5.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 5.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.819,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1798108517.545297
+  },
+  {
+   "anahtar": "1654410|ist_gol|",
+   "fid": 1654410,
+   "mac": "Trabzonspor - Sebat Gençlikspor",
+   "saat": "2026-12-24T19:00:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.12,
+   "p": 0.725,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1798108519.8872225
+  },
+  {
+   "anahtar": "1654410|ist_kart|",
+   "fid": 1654410,
+   "mac": "Trabzonspor - Sebat Gençlikspor",
+   "saat": "2026-12-24T19:00:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 2.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 2.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.679,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1798108519.9971106
+  },
+  {
+   "anahtar": "1654399|ist_gol|",
+   "fid": 1654399,
+   "mac": "Beşiktaş - Eskişehirspor",
+   "saat": "2026-12-24T20:30:00+03:00",
+   "kaynak": "ist_gol",
+   "baslik": "Gol 2.5 Üst",
+   "kural": {
+    "pazar": "Alt/Üst",
+    "secim": "Üst",
+    "cizgi": 2.5
+   },
+   "oran": 1.12,
+   "p": 0.782,
+   "not": "piyasa+istatistik",
+   "durum": "bekliyor",
+   "zaman": 1798108521.6527452
+  },
+  {
+   "anahtar": "1654399|ist_kart|",
+   "fid": 1654399,
+   "mac": "Beşiktaş - Eskişehirspor",
+   "saat": "2026-12-24T20:30:00+03:00",
+   "kaynak": "ist_kart",
+   "baslik": "Kart 3.5 Alt",
+   "kural": {
+    "tip": "istat",
+    "olcu": "kart",
+    "taraf": "toplam",
+    "cizgi": 3.5,
+    "secim": "Alt"
+   },
+   "oran": null,
+   "p": 0.727,
+   "not": "yalnız istatistik",
+   "durum": "bekliyor",
+   "zaman": 1798108521.7452097
   }
  ]
 }
