@@ -1,32 +1,32 @@
 {
- "mac": 2116,
- "gol": 6547,
- "gercek_iy_payi": 0.4332,
+ "mac": 2139,
+ "gol": 6628,
+ "gercek_iy_payi": 0.4345,
  "model_iy_payi": 0.4093,
  "genel_pay": {
-  "n": 1999,
-  "gol_basina_logolab_farki": 0.00064,
-  "alt": -0.00075,
-  "ust": 0.00203,
+  "n": 2022,
+  "gol_basina_logolab_farki": 0.00073,
+  "alt": -0.00068,
+  "ust": 0.00214,
   "karar": "iyileşme kanıtlanmadı"
  },
  "lig_payi": {
-  "n": 1999,
-  "gol_basina_logolab_farki": -0.00119,
-  "alt": -0.0032,
-  "ust": 0.00081,
+  "n": 2022,
+  "gol_basina_logolab_farki": -0.00117,
+  "alt": -0.00318,
+  "ust": 0.00085,
   "karar": "iyileşme kanıtlanmadı"
  },
  "takim_payi": {
-  "n": 1999,
-  "gol_basina_logolab_farki": -0.00195,
-  "alt": -0.00438,
-  "ust": 0.00048,
+  "n": 2022,
+  "gol_basina_logolab_farki": -0.00202,
+  "alt": -0.00447,
+  "ust": 0.00042,
   "karar": "iyileşme kanıtlanmadı"
  },
  "not": "Fark > 0 → aday, sabit paydan daha iyi tahmin ediyor. Aralığın alt ucu sıfırın üstünde değilse kanıt yok.",
  "kanitlandi": false,
  "iy_carpani": 1.0,
- "zaman": "2026-12-20 16:00",
+ "zaman": "2026-12-24 13:45",
  "uygulanan_iy_payi": 0.4093
 }

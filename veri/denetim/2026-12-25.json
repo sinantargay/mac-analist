@@ -1,0 +1,38 @@
+{
+ "tarih": "2026-12-25",
+ "zaman": "2026-12-25T14:09:52",
+ "neden": "elle",
+ "surum": "2026.12.24-2",
+ "sure_sn": 25,
+ "hata": 0,
+ "uyari": 1,
+ "adimlar": [
+  {
+   "ad": "Kod ve testler",
+   "sonuc": "56 dosya derlendi · 163 test geçti · canlı analiz tamam: 10 sinyal, 7 oran grubu · maç önü analiz tamam: 24 oran grubu, yarı pazarları oranlı · maç öncesi yorum tamam: 4 bölüm, karar=pas · sürüm 2026.12.24-2 · HTML dosyaları dengeli · testler gerçek karne ve deftere yazmadı",
+   "sorun": 0
+  },
+  {
+   "ad": "Bugünün maçları",
+   "sonuc": "12 maç gerçek veriyle analiz edildi",
+   "sorun": 0
+  },
+  {
+   "ad": "Günün en sağlam seçimleri",
+   "sonuc": "0 seçim",
+   "sorun": 0
+  },
+  {
+   "ad": "Tahmin defteri",
+   "sonuc": "565 kayıt",
+   "sorun": 1
+  }
+ ],
+ "bulgular": [
+  {
+   "seviye": "uyari",
+   "alan": "Defter",
+   "mesaj": "2 kayıt maçtan 8 saat sonra hâlâ sonuçlanmadı (ör. Keçiörengücü - Kocaelispor)"
+  }
+ ]
+}
