@@ -1,5 +1,13 @@
 # Sürüm Notları
 
+## 2026.12.25-1
+- 🎯 **Spor Toto baştan elden geçti.** Bulunan hatalar: (1) kapanıştan sonra biten maçların sonucu "önerilen kupon"a geriye dönük yazılıyordu, öneri olduğundan iyi görünüyordu; (2) banko yalnız %60 eşiğiydi, gerekçe ve kontrol yoktu; (3) kupon oynanmayan haftalar geçmişte gizleniyordu; (4) ekrandaki "matematiksel olarak en iyi" sözü ikramiyenin büyüklüğünü hesaba katmıyordu.
+- 🔬 **Gerekçeli maç analizi (toto_analiz.py):** Her maç banko, şartlı favori, sürpriz adayı ya da dengeli sınıfına sabit kurallarla girer. Banko için olasılık en az %60 olmalı ve büroların görüşü, gol modeli, eksikler, form, saha performansı kontrollerinin hepsi temiz çıkmalı; bilgi eksik ya da eskiyse banko denmez. Eşiklerin gerekçesi: 16.679 maçlık ileriye dönük sınamada %60-65 favoriler %58, %70-75 favoriler %70 kazandı (oran değil Elo ile).
+- 📚 **Olasılık kaynağı:** Tek büro yerine en az 3 büronun marjsız medyanı (%90) + gol modeli (%10). Oran hiç yoksa sınıf verilmez. Geçici API arızasında son iyi olasılık korunur.
+- 🎟️ **Kupon önerileri (toto_kupon.py):** Tek sistem, aynı tutarla 4 parçalı kupon ve küçük sürpriz kuponu. Öneri 12+ ihtimali yüksek olana verilir. Her birinde 12+/13+/14+ ihtimali ve kuponun parasını çıkarma ihtimali yazar. İkramiye modeli 2026/27'nin 23 haftalık ödemesine uyduruldu; halk tercihi tahmindir.
+- 🔒 **Kapanışta donma:** Seçimler, gerekçeler ve üç kupon kapanışta diske yazılıp donar; geçmiş haftalar tablosu yöntemleri yan yana karşılaştırır. Yılbaşı haftasında kapanış olasılığının yanlış okunması da düzeltildi.
+- Öz-denetime "Spor Toto" adımı ve test_toto_analiz.py (23 test) eklendi. **Sınama sonucu dürüstçe:** 32 haftalık benzetimde hiçbir yöntem kâr ettirmedi; kuponun parasını çıkarma ihtimali yaklaşık %5. Canlı analiz modeli ve sinyal eşikleri DEĞİŞTİRİLMEDİ.
+
 ## 2026.12.24-2
 - 🩺 **Canlı maç yorumu sayılarla çelişiyordu (24.12 günlük denetimin ek kontrolü):**
 - 🔄 **Karşı senaryo "maç dengeli" diyordu:** Saha istatistiği (şut, topa sahip olma, xG) gelmeyen maçlarda baskın taraf hesaplanamıyor, metin yine de "maç dengeli" yazıyordu; 2-0 öndeki, kazanma ihtimali %92 olan takım için bile (ör. Gaziantep FK - Balıkesirspor). Artık istatistik yoksa "baskı ölçülemiyor" yazar; skor eşit değilse önde olan takım, kazanma ihtimali ve geride kalan gol atarsa bu ihtimalin nasıl değişeceği ayrıca söylenir.

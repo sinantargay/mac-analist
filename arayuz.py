@@ -20,7 +20,7 @@ import uyelik
 from api_football import APIFootball
 
 PORT = int(os.getenv("PORT", "8765"))          # barındırma servisleri portu PORT ile verir
-SURUM = "2026.12.24-2"
+SURUM = "2026.12.25-1"
 KLASOR = Path(__file__).parent
 HTML = KLASOR / "arayuz.html"
 STATIK = {  # yol -> (dosya, içerik türü)
@@ -515,7 +515,7 @@ class H(BaseHTTPRequestHandler):
                 import toto_program as TP
                 if q.get("yenileme") != "0":
                     toto_arkaplan_yenile()
-                d = TP.yukle()
+                d = TP.yukle_dondur()
                 h = TP.hesapla(d, float(q["butce"]) if q.get("butce") else None,
                                float(q["fiyat"]) if q.get("fiyat") else None)
                 if q.get("butce") or q.get("fiyat"):
@@ -711,7 +711,10 @@ class H(BaseHTTPRequestHandler):
             if yol == "/api/toto/oyna":
                 import toto_program as TP
                 g = self._govde()
-                TP.oyna(g.get("secimler") or [], g.get("tutar"), int(g.get("kolon") or 0))
+                try:
+                    TP.oyna(g.get("secimler") or [], g.get("tutar"), int(g.get("kolon") or 0), g.get("kuponlar"))
+                except (ValueError, TypeError) as e:
+                    return self._json({"ok": False, "mesaj": str(e)})
                 return self._json({"ok": True, "mesaj": "Kuponunuz kaydedildi; maçlar oynandıkça kaç doğru gittiği takip edilecek."})
             if yol == "/api/toto/guncelle":
                 toto_arkaplan_yenile(zorla=True)

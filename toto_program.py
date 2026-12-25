@@ -21,6 +21,8 @@ from pathlib import Path
 
 import config
 import toto
+import toto_analiz as TA
+import toto_kupon as TK
 
 VERI = Path(__file__).parent / "veri" / "toto.json"
 KILIT = threading.Lock()
@@ -210,7 +212,7 @@ def _oranlardan(oranlar: dict) -> dict | None:
 def mac_olasiligi(api, m: dict) -> None:
     """Maçın 1/0/2 olasılığını günceller. Biten maç kesinleşir, canlı maç canlı modelle hesaplanır."""
     m.pop("uyari", None)
-    model_p, kaynak, durum, skor = None, None, None, None
+    model_p, kaynak, durum, skor, hata = None, None, None, None, False
     if m.get("fid") and api is not None:
         try:
             fx = api.mac(m["fid"])
@@ -237,8 +239,18 @@ def mac_olasiligi(api, m: dict) -> None:
                 if satir.get("pazar") == "1X2":
                     o = {s_["etiket"]: s_.get("piyasa") for s_ in satir["secenekler"]}
                     piyasa = _oranlardan(o)
+            m.pop("burolar", None)
+            if durum not in CANLI:                          # tek büro yerine bütün büroların ortak görüşü
+                try:
+                    kon = TA.konsensus(api.get("odds", ttl=900, fixture=m["fid"]))
+                except Exception:
+                    kon = None
+                if kon:
+                    piyasa, m["burolar"] = kon["p"], {"zaman": time.time(), "n": kon["n"], "aralik": kon["aralik"]}
+                if time.time() - (m.get("veri") or {}).get("zaman", 0) > 3 * 3600:
+                    m["veri"] = TA.veri_topla(api, fx)
             if piyasa and durum not in CANLI:
-                # Maç önü: piyasa (bahis şirketlerinin oranı) en isabetli kaynak; model %20 katkı yapar.
+                # Maç önü: piyasa (bahis şirketlerinin oranı) en isabetli kaynak; model %10 katkı yapar.
                 w = PIYASA_AGIRLIK_TOTO + (0.1 if a.get("veri_zayif") else 0)
                 model_p = {k: w * piyasa[k] + (1 - w) * ham[k] for k in "102"}
                 kaynak = f"piyasa %{round(w * 100)} + model %{round((1 - w) * 100)}"
@@ -252,9 +264,14 @@ def mac_olasiligi(api, m: dict) -> None:
             if piyasa:
                 # maç başladıktan sonra gelen canlı oran maç önü piyasa bilgisinin üstüne yazılmaz
                 m["canli_piyasa_p" if durum in CANLI else "piyasa_p"] = {k: round(v, 3) for k, v in piyasa.items()}
+            elif durum not in CANLI:
+                m.pop("piyasa_p", None)                     # oran kalktıysa eskisi güncelmiş gibi durmasın
         except Exception as e:
+            hata = True
             m["uyari"] = f"Veri alınamadı: {e}"[:160]
     elle = _oranlardan(m.get("oranlar") or {})
+    if hata and not model_p and not elle and m.get("tarihce") and m.get("p") and not m.get("sonuc"):
+        return                                              # geçici arıza: son iyi olasılık korunur, uydurma değer yazılmaz
     if model_p and elle and durum not in CANLI:
         p = {k: 0.5 * model_p[k] + 0.5 * elle[k] for k in "102"}
         kaynak = (kaynak or "model") + " + girilen oran"
@@ -272,7 +289,7 @@ def mac_olasiligi(api, m: dict) -> None:
     tarihce = m.setdefault("tarihce", [])
     an = datetime.now().strftime("%d.%m %H:%M")
     if not tarihce or tarihce[-1]["p"] != m["p"]:
-        tarihce.append({"zaman": an, "p": m["p"]})
+        tarihce.append({"zaman": an, "ts": time.time(), "p": m["p"], **({"canli": True} if durum in CANLI else {}), **({"oranli": True} if "piyasa" in (kaynak or "") else {})})
         del tarihce[:-30]
 
 
@@ -296,9 +313,18 @@ def _kapanis_p(d: dict, m: dict) -> dict | None:
     yil = datetime.fromtimestamp(kt).year if kt else datetime.now().year
     son = None
     for t in m.get("tarihce") or []:
-        try:
-            z = datetime.strptime(f"{yil}.{t['zaman']}", "%Y.%d.%m %H:%M").timestamp()
-        except ValueError:
+        z = t.get("ts")
+        if not z:                                           # eski kayıtlarda yıl yok: kapanışa en yakın yıl
+            adaylar = []
+            for y in (yil - 1, yil, yil + 1):
+                try:
+                    adaylar.append(datetime.strptime(f"{y}.{t['zaman']}", "%Y.%d.%m %H:%M").timestamp())
+                except ValueError:
+                    pass
+            if not adaylar:
+                continue
+            z = min(adaylar, key=lambda x: abs(x - (kt or time.time())))
+        if kt is None and t.get("canli"):
             continue
         if kt is None or z <= kt:
             son = t["p"]
@@ -308,17 +334,73 @@ def _kapanis_p(d: dict, m: dict) -> dict | None:
 def kapanis_dondur(d: dict) -> bool:
     """Kapanış saati geçince olasılıkları ve robotun önerisini dondurur (hafta denetimi buna göre yapılır)."""
     kt = _kapanis_ts(d)
-    if not kt or time.time() < kt or d.get("kapanis_donduruldu") or not d.get("maclar"):
+    if d.get("kapanis_donduruldu") or not d.get("maclar"):
+        return False
+    # kapanış saati bilinmiyorsa ilk sonuç geldiğinde donar: sonuç öneriye sızmasın
+    if time.time() < kt if kt else not any(m.get("sonuc") for m in d["maclar"]):
         return False
     for m in d["maclar"]:
         m["kapanis_p"] = _kapanis_p(d, m) or dict(VARSAYILAN_P)
     ayar = d.get("ayar") or {"kolon_fiyat": 10.0, "butce": 960.0}
     maclar = [{"id": m["sira"], "ev": m["ev"], "dep": m["dep"], "p": m["kapanis_p"]} for m in d["maclar"]]
     mk = max(1, int(ayar["butce"] // max(ayar["kolon_fiyat"], 0.01)))
-    opt = toto.optimize(maclar, mk, None)
-    d["kapanis_oneri"] = {"secimler": opt["secimler"], "kolon": opt["kolon"], "beklenen_dogru": opt["beklenen_dogru"]}
+    zorunlu = _zorunlu(d, mk)                               # ekranda ne önerildiyse o donar
+    opt = toto.optimize(maclar, mk, zorunlu or None)
+    # gerekçeler kapanıştan önceki son hesaptan; canlı maç verisi geriye dönük karışmaz
+    an = d.get("son_analiz") or TA.hafta_analizi(d, kt)
+    for s in opt["secimler"]:
+        a = an["maclar"].get(s["id"]) or an["maclar"].get(str(s["id"]))
+        s["neden"] = TA.secim_nedeni(a, s["sonuclar"], s["kapsama"], s["id"] in zorunlu)
+    d["kapanis_oneri"] = {"secimler": opt["secimler"], "kolon": opt["kolon"], "beklenen_dogru": opt["beklenen_dogru"], "analiz": an}
+    if len(maclar) == 15:                                   # üç yöntem de donar: haftalar geçtikçe karşılaştırılır
+        try:
+            d["kapanis_oneri"]["paketler"] = TK.paketler([m["p"] for m in maclar], mk, ayar["kolon_fiyat"],
+                                                         _tek_dizi(opt["secimler"]), _sifirdan(zorunlu))
+        except ValueError:
+            pass
     d["kapanis_donduruldu"] = time.time()
     return True
+
+
+def _zorunlu(d: dict, max_kolon: int) -> dict:
+    """Kullanıcının sabitledikleri. Bütçeye sığmıyorsa çok sonuçlu sabitlemeler bırakılır."""
+    z = {m["sira"]: m["zorunlu"] for m in d["maclar"] if m.get("zorunlu")}
+    k = 1
+    for v in z.values():
+        k *= len(v)
+    return z if k <= max_kolon else {i: v for i, v in z.items() if len(v) == 1}
+
+
+def _sifirdan(zorunlu: dict) -> dict | None:
+    return {k - 1: "".join(x for x in "102" if x in v) for k, v in zorunlu.items()} or None
+
+
+def yukle_dondur() -> dict:
+    """Programı okur; kapanış geçtiyse donmuş öneriyi hemen diske yazar (sonraki bütçe değişikliği etkilemez)."""
+    d = yukle()
+    if not d.get("kapanis_donduruldu") and kapanis_dondur(d) and KILIT.acquire(timeout=2):
+        try:
+            x = yukle()
+            if kapanis_dondur(x):
+                kaydet(x)
+            d = x
+        finally:
+            KILIT.release()
+    return d
+
+
+def _tek_dizi(secimler: list[dict]) -> list[str]:
+    return ["".join(k for k in "102" if k in s["sonuclar"]) for s in secimler]
+
+
+def _oynanan_secim(oyn: dict | None, gercek: dict) -> list[dict]:
+    """Oynanan kuponun seçimleri. Birden çok kupon oynandıysa şu ana kadar en çok tutan kupon."""
+    if not oyn:
+        return []
+    if not oyn.get("kuponlar"):
+        return oyn.get("secimler") or []
+    i, _ = TK.en_iyi_kupon(oyn["kuponlar"], {int(k): v for k, v in gercek.items()})
+    return [{"id": j, "ev": "", "dep": "", "sonuclar": list(s)} for j, s in enumerate(oyn["kuponlar"][i], 1)]
 
 
 def hafta_denetimi(d: dict) -> dict | None:
@@ -326,7 +408,9 @@ def hafta_denetimi(d: dict) -> dict | None:
     if not d.get("maclar"):
         return None
     satir, biten = [], 0
-    oyn = {s["id"]: s["sonuclar"] for s in (d.get("oynanan") or {}).get("secimler") or []}
+    gercek = {m["sira"]: m["sonuc"] for m in d["maclar"] if m.get("sonuc")}
+    cok = bool((d.get("oynanan") or {}).get("kuponlar"))
+    oyn = {s["id"]: s["sonuclar"] for s in _oynanan_secim(d.get("oynanan"), gercek)}
     onr = {s["id"]: s["sonuclar"] for s in (d.get("kapanis_oneri") or {}).get("secimler") or []}
     top = {"fav_tutan": 0, "fav_bek": 0.0, "oyn_tutan": 0, "oyn_bek": 0.0, "oyn_var": 0.0, "onr_tutan": 0, "onr_bek": 0.0,
            "ber": 0, "ber_bek": 0.0, "surpriz": 0}
@@ -349,10 +433,13 @@ def hafta_denetimi(d: dict) -> dict | None:
                 top["onr_bek"] += sum(p[k] for k in r["oneri"]); top["onr_tutan"] += g in r["oneri"]
         satir.append(r)
     out = {"biten": biten, "n": len(d["maclar"]), "satirlar": satir, **{k: round(v, 2) if isinstance(v, float) else v for k, v in top.items()}}
-    if top["oyn_var"] > 0:
+    pk = (d.get("kapanis_oneri") or {}).get("paketler") or {}
+    if pk and gercek:
+        out["paketler"] = {ad: TK.en_iyi_kupon(x["kuponlar"], gercek)[1] for ad, x in pk.items()}
+    if top["oyn_var"] > 0 and not cok:                      # en iyi kupon sonradan seçildiği için z anlamsız olur
         out["oyn_z"] = round((top["oyn_tutan"] - top["oyn_bek"]) / top["oyn_var"] ** 0.5, 2)
     kalan = len(d["maclar"]) - biten
-    if d.get("oynanan"):
+    if d.get("oynanan"):                                   # çok kuponda her kuponun kalan maçları aynıdır
         out["oyn_en_fazla"] = top["oyn_tutan"] + kalan
     yorum = []
     if biten:
@@ -380,11 +467,16 @@ def kupon_tazelik(d: dict) -> dict | None:
     if not o or d.get("kapanis_donduruldu"):
         return None
     deg = []
-    for s in o.get("secimler") or []:
+    # çok kuponda her maç için kuponların ortalama kapsaması izlenir
+    if o.get("kuponlar"):
+        kay = [{"id": i, "kapsama": k, "hepsi": [c[i - 1] for c in o["kuponlar"]]} for i, k in enumerate(o.get("kapsama") or [], 1)]
+    else:
+        kay = [{**s, "hepsi": [s["sonuclar"]]} for s in o.get("secimler") or []]
+    for s in kay:
         m = next((x for x in d["maclar"] if x["sira"] == s["id"]), None)
         if not m or not m.get("p") or m.get("sonuc"):
             continue
-        simdi = sum(m["p"][k] for k in s["sonuclar"])
+        simdi = sum(m["p"][k] for c in s["hepsi"] for k in c) / len(s["hepsi"])
         if s.get("kapsama") is not None and simdi - s["kapsama"] <= -0.08:
             deg.append({"sira": s["id"], "mac": f"{m['ev']} - {m['dep']}", "once": round(s["kapsama"], 3), "simdi": round(simdi, 3)})
     return {"maclar": deg, "zaman": o.get("zaman")} if deg else None
@@ -397,6 +489,8 @@ def olasiliklari_guncelle(api, d: dict) -> None:
             continue
         mac_olasiligi(api, m)
     d["guncelleme"] = time.time()
+    if not d.get("kapanis_donduruldu"):
+        d["son_analiz"] = TA.hafta_analizi(d)
 
 
 # ---------------------------------------------------------------- hesap
@@ -415,19 +509,29 @@ def hesapla(d: dict, butce: float | None = None, kolon_fiyat: float | None = Non
     n = len(d["maclar"])
     maclar = _toto_maclari(d)
     max_kolon = max(1, int(ayar["butce"] // max(ayar["kolon_fiyat"], 0.01)))
-    zorunlu = {m["sira"]: m["zorunlu"] for m in d["maclar"] if m.get("zorunlu")}
-    for m in d["maclar"]:                                   # biten maçta sonuç kesin: tek yeter
-        if m.get("sonuc"):
-            zorunlu[m["sira"]] = [m["sonuc"]]
-    zorunlu_kolon = 1
-    for v in zorunlu.values():
-        zorunlu_kolon *= len(v)
-    if zorunlu_kolon > max_kolon:
-        for k in [k for k, v in zorunlu.items() if len(v) > 1]:
-            zorunlu.pop(k)
-    opt = toto.optimize(maclar, max_kolon, zorunlu or None)
+    zorunlu = _zorunlu(d, max_kolon)
+    kapanis_dondur(d)
+    donuk = (d.get("kapanis_oneri") or {}).get("secimler") if d.get("kapanis_donduruldu") else None
+    if donuk:       # kapanıştan sonra öneri değişmez; biten maçın sonucu öneriye geriye dönük yazılmaz
+        pm = {m["id"]: toto._normalize(m["p"]) for m in maclar}
+        opt = toto._ozet([{**s, "kapsama": sum(pm[s["id"]][k] for k in s["sonuclar"])} for s in donuk])
+        paketler = d["kapanis_oneri"].get("paketler") or {}
+    else:
+        opt = toto.optimize(maclar, max_kolon, zorunlu or None)
+        try:
+            paketler = TK.paketler([m["p"] for m in maclar], max_kolon, ayar["kolon_fiyat"], _tek_dizi(opt["secimler"]),
+                                   _sifirdan(zorunlu)) if n == 15 else {}
+        except ValueError:
+            paketler = {}
+    analiz = (d["kapanis_oneri"].get("analiz") if donuk else None) or TA.hafta_analizi(d, _kapanis_ts(d) if donuk else None)
+    if donuk:                                               # bütçe tablosu ve senaryolar da kapanış anına göre
+        tablo_mac = [{**m, "p": x.get("kapanis_p") or m["p"]} for m, x in zip(maclar, d["maclar"])]
+    else:
+        tablo_mac = maclar
+        for s in opt["secimler"]:
+            s["neden"] = TA.secim_nedeni(analiz["maclar"].get(s["id"]), s["sonuclar"], s["kapsama"], s["id"] in zorunlu)
     kademe = {str(k): opt["p_en_az"].get(k, opt["p_en_az"].get(str(k), 0)) for k in range(max(0, n - 3), n + 1)}
-    tablo = toto.butce_tablosu(maclar, tuple(sorted({1, 2, 4, 8, 16, 32, 48, 64, 96, 128, 192, 256, 384, 512, 768,
+    tablo = toto.butce_tablosu(tablo_mac, tuple(sorted({1, 2, 4, 8, 16, 32, 48, 64, 96, 128, 192, 256, 384, 512, 768,
                                                       1024, 1536, 2048, 3072, 4096, 6144, 8192, max_kolon})))
     for s in tablo:
         s["tutar"] = round(s["kolon"] * ayar["kolon_fiyat"], 2)
@@ -437,10 +541,11 @@ def hesapla(d: dict, butce: float | None = None, kolon_fiyat: float | None = Non
     canli_takip = None
     if oynanan and biten:
         gercek = {m["sira"]: m["sonuc"] for m in biten}
-        dg = toto.degerlendir(oynanan["secimler"], gercek)
+        secimler = _oynanan_secim(oynanan, gercek)
+        dg = toto.degerlendir(secimler, gercek)
         kalan = [m for m in _toto_maclari(d) if m["id"] not in gercek]
         kalan_p = []
-        sec = {s["id"]: s["sonuclar"] for s in oynanan["secimler"]}
+        sec = {s["id"]: s["sonuclar"] for s in secimler}
         for m in kalan:
             kalan_p.append(sum(m["p"][x] for x in sec.get(m["id"], [])))
         dag = toto._poisson_binom(kalan_p)
@@ -448,14 +553,17 @@ def hesapla(d: dict, butce: float | None = None, kolon_fiyat: float | None = Non
         canli_takip = {"biten": len(biten), "tutan": tutan, "yatan": dg.get("yatan_maclar", []),
                        "p_kademe": {str(k): round(sum(dag[j] for j in range(len(dag)) if tutan + j >= k), 5)
                                     for k in KADEMELER if k <= n}}
+        if oynanan.get("kuponlar"):                         # çok kupon: herhangi birinin kademeye girmesi yeter
+            canli_takip["p_kademe"] = {str(k): v for k, v in TK.olc_onbellekli(oynanan["kuponlar"], [m["p"] for m in maclar]).items()}
     return {
         "n": n, "ayar": ayar, "max_kolon": max_kolon, "secimler": opt["secimler"], "kolon": opt["kolon"],
         "tutar": round(opt["kolon"] * ayar["kolon_fiyat"], 2), "p_tam": opt["p_tam"], "kademe": kademe,
         "beklenen_dogru": opt["beklenen_dogru"], "dagilim": opt["dagilim"], "butce_tablosu": tablo,
-        "senaryolar": toto.en_olasi_senaryolar(maclar, k=15), "banko_riskli": toto.banko_ve_riskli(maclar),
+        "senaryolar": toto.en_olasi_senaryolar(tablo_mac, k=15), "banko_riskli": toto.banko_ve_riskli(tablo_mac),
         "kolonlar": kolonlar[:3000], "kolon_toplam": toto.kolon_sayisi(opt["secimler"]),
         "tek_kolon_p": _tek_kolon(maclar), "canli_takip": canli_takip,
         "denetim": hafta_denetimi(d), "kapanis_gecti": bool(d.get("kapanis_donduruldu")) or ((_kapanis_ts(d) or 9e18) < time.time()),
+        "donuk": bool(donuk), "analiz": analiz, "paketler": paketler,
         "kapanis_oneri": d.get("kapanis_oneri"), "tazelik": kupon_tazelik(d),
     }
 
@@ -481,7 +589,7 @@ def program_yukle(api, maclar: list[dict], hafta: str | None = None, kapanis: st
             m["sira"] = i
         d.update({"hafta": hafta or f"{date.today().isoformat()} haftası", "kapanis": kapanis, "maclar": maclar,
                   "oynanan": None, "yuklenme": time.time(), "resmi_id": resmi_id, "guncelleme": 0,
-                  "kapanis_donduruldu": None, "kapanis_oneri": None})
+                  "kapanis_donduruldu": None, "kapanis_oneri": None, "son_analiz": None})
         if api is not None:
             try:
                 eslestir(api, d["maclar"])
@@ -521,7 +629,7 @@ def _arsiv(d: dict) -> dict:
         gercek = {m["sira"]: m["sonuc"] for m in d["maclar"] if m.get("sonuc")}
         a["oynanan"] = {"kolon": d["oynanan"].get("kolon"), "tutar": d["oynanan"].get("tutar")}
         if gercek:
-            a["sonuc"] = toto.degerlendir(d["oynanan"]["secimler"], gercek)
+            a["sonuc"] = toto.degerlendir(_oynanan_secim(d["oynanan"], gercek), gercek)
     return a
 
 
@@ -546,16 +654,26 @@ def mac_duzenle(api, sira: int, alanlar: dict) -> dict:
             else:
                 m.pop("sonuc", None)
                 m["kaynak"] = None
+                m["p"] = ((m.get("tarihce") or [{}])[-1]).get("p")   # elle sonuç silindi: 1.0 olasılık kalmasın
+                mac_olasiligi(api, m)
         if "oranlar" in alanlar or "fid" in alanlar:
             mac_olasiligi(api, m)
         kaydet(d)
         return d
 
 
-def oyna(secimler: list[dict], tutar: float | None, kolon: int) -> dict:
+def oyna(secimler: list[dict], tutar: float | None, kolon: int, kuponlar: list[list[str]] | None = None) -> dict:
     with KILIT:
         d = yukle()
-        d["oynanan"] = {"secimler": secimler, "kolon": kolon, "tutar": tutar,
+        if kuponlar:
+            n = len(d["maclar"])
+            if len(kuponlar) > 50 or any(len(k) != n or any(not s or set(s) - set("102") or len(set(s)) != len(s) for s in k) for k in kuponlar):
+                raise ValueError("Kupon bu haftanın maçlarıyla uyuşmuyor.")
+            kolon = sum(TK.kolon(k) for k in kuponlar)
+        d["oynanan"] = {**({"kuponlar": kuponlar, "kapsama": [round(sum((m.get("p") or VARSAYILAN_P)[k] for c in kuponlar for k in c[i])
+                                                                            / len(kuponlar), 4) for i, m in enumerate(d["maclar"])]}
+                           if kuponlar else {}),
+                        "secimler": secimler, "kolon": kolon, "tutar": tutar,
                         "zaman": datetime.now().strftime("%d.%m.%Y %H:%M")}
         kaydet(d)
         return d
@@ -590,7 +708,7 @@ def arsiv_tamamla(api, d: dict) -> int:
             g["denetim"] = {k: v for k, v in dn.items() if k != "satirlar"}
             if g.get("oynanan_tam"):
                 gercek = {x["sira"]: x["sonuc"] for x in g["detay"] if x.get("sonuc")}
-                g["sonuc"] = toto.degerlendir(g["oynanan_tam"]["secimler"], gercek)
+                g["sonuc"] = toto.degerlendir(_oynanan_secim(g["oynanan_tam"], gercek), gercek)
         except Exception:
             pass
     return n
@@ -610,7 +728,8 @@ def guncelle(api, zorla: bool = False, en_eski_sn: int = 900) -> dict:
 
 
 def karne(d: dict) -> list[dict]:
-    return [g for g in d.get("gecmis", []) if g.get("sonuc")]
+    """Sonuçlanan bütün haftalar; kupon oynanmamış haftalarda da robotun önerisi görünür."""
+    return [g for g in d.get("gecmis", []) if g.get("sonuc") or (g.get("denetim") or {}).get("biten")]
 
 
 # ---------------------------------------------------------------- resmi Spor Toto verisi (sportoto.gov.tr)

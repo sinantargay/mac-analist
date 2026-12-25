@@ -192,6 +192,32 @@ def kombo_tutarliligi(son: dict | None) -> list[dict]:
 
 
 # ───────────────────────── 4. tahmin defteri ─────────────────────────
+def toto_tutarliligi(d: dict) -> list[dict]:
+    """🎯 Spor Toto: olasılıklar, sınıflar ve kuponlar kendi içinde tutarlı mı?"""
+    if not d.get("maclar"):
+        return []
+    import toto_kupon as TK
+    import toto_program as TP
+    out = []
+    h = TP.hesapla(d)
+    for m in d["maclar"]:
+        ad = f"{m['ev']} - {m['dep']}"
+        if abs(sum((m.get("p") or {}).values()) - 1) > 0.01:
+            out.append(_b("hata", "Spor Toto", f"{ad}: olasılıklar 1'e tamamlanmıyor", ad))
+        if not m.get("sonuc") and "varsayılan" in (m.get("kaynak") or ""):
+            out.append(_b("uyari", "Spor Toto", f"{ad}: oran yok, ortalama değer kullanılıyor", ad))
+    for a in h["analiz"]["maclar"].values():
+        if a["sinif"] == "banko" and (a["p_fav"] < 0.6 or any(k["temiz"] is not True for k in a["kontroller"])):
+            out.append(_b("hata", "Spor Toto", f"{a['sira']}. maç banko şartlarını sağlamadan banko sayılmış"))
+    for ad, x in (h.get("paketler") or {}).items():
+        if sum(TK.kolon(k) for k in x["kuponlar"]) != x["kolon"] or (not h["donuk"] and x["kolon"] > h["max_kolon"]):
+            out.append(_b("hata", "Spor Toto", f"{ad} kuponunun kolon sayısı bütçeyle uyuşmuyor"))
+        q = [x["p_en_az"][k] for k in sorted(x["p_en_az"], key=int)]
+        if q != sorted(q, reverse=True):
+            out.append(_b("hata", "Spor Toto", f"{ad} kuponunun ihtimal tablosu tutarsız"))
+    return out
+
+
 def defter_kontrolu(kayitlar: list[dict], simdi: float | None = None) -> list[dict]:
     simdi = simdi or time.time()
     out = []
@@ -308,6 +334,15 @@ def calistir(api, neden: str = "gunluk") -> dict:
                                 "sorun": len(b)})
         except Exception as e:
             bulgular.append(_b("uyari", "Kombo", f"kontrol edilemedi: {str(e)[:150]}"))
+        try:
+            import copy
+            import toto_program as TP
+            td = copy.deepcopy(TP.yukle())
+            b = toto_tutarliligi(td)
+            bulgular += b
+            adimlar.append({"ad": "Spor Toto", "sonuc": f"{len(td.get('maclar') or [])} maç ve kuponlar denetlendi", "sorun": len(b)})
+        except Exception as e:
+            bulgular.append(_b("uyari", "Spor Toto", f"kontrol edilemedi: {str(e)[:150]}"))
         try:
             import yayin
             ks = yayin._oku()["kayitlar"]

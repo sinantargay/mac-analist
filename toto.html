@@ -93,9 +93,9 @@
   </div>
 
   <div class="bilgi">
-    <b>Dürüst not:</b> 15'te 15 (ve 13'te 13) kimse tarafından garanti edilemez. Robot, bütçenize göre hangi maçın tek, çift ya da üçlü oynanacağını
-    <b>matematiksel olarak en iyi</b> şekilde seçer: tüm maçları tutturma ihtimalini en yükseğe çıkarır ve 14, 13, 12 doğru ihtimallerini gösterir.
-    İkramiye kademeleri: <b>15 · 14 · 13 · 12 doğru</b>. Ertelenen maçın sonucu noter huzurunda çekilişle belirlenir.
+    <b>Önce bunu bilin:</b> Spor Toto'da garanti maç ya da garanti kupon yoktur. İkramiye 12 doğrudan başlar ama
+    <b>12 bilmek kâr demek değildir</b>: favorilerin kazandığı haftalarda ikramiye çok kişiye bölünür. 2026/27 sezonunda 12 bilen kolon,
+    haftasına göre 23 TL ile 7.532 TL arasında aldı. Uzun vadede kuponlar toplamda para kaybettirir; yalnız kaybetmeyi göze aldığınız tutarla oynayın (18+).
   </div>
 
   <!-- PROGRAM YÜKLEME -->
@@ -266,6 +266,56 @@ function sureMetni(iso) {
   return `${tarih} · ${s >= 24 ? Math.floor(s / 24) + " gün " + (s % 24) + " sa" : s + " sa " + dk + " dk"} kaldı`;
 }
 
+const SINIF = {banko: ["🧱 Banko", "k"], sartli: ["⚠️ Şartlı favori", "cift"], surpriz: ["🎲 Sürpriz adayı", "x"], dengeli: ["⚖️ Dengeli", "i"], veri_yok: ["Veri yok", "i"]};
+
+function analizKarti(d, h) {
+  const A = h.analiz; if (!A) return "";
+  const ad = Object.fromEntries(d.maclar.map(m => [m.sira, m]));
+  const mac = sira => { const a = A.maclar[sira], m = ad[sira], fav = a.fav === "1" ? m.ev : a.fav === "2" ? m.dep : "Beraberlik";
+    const sur = a.surpriz_sonuc === "0" ? "beraberlik" : a.surpriz_sonuc === "1" ? m.ev : m.dep;
+    return `<details style="border-bottom:1px solid var(--grid);padding:6px 0"><summary style="font-size:13px;color:var(--text-primary)">
+      ${sira}. <b>${esc(m.ev)}</b> – <b>${esc(m.dep)}</b>
+      ${a.fav ? `<span class="chip ${SINIF[a.sinif][1]}" style="white-space:normal">${a.sinif === "surpriz" ? `favori ${esc(fav)} ${yuzde(a.p_fav, 0)} · sürpriz: ${esc(sur)} ${yuzde(a.p_surpriz, 0)}` : `${a.guclu ? "güçlü · " : ""}${a.fav} · ${yuzde(a.p_fav, 0)}`}</span>` : ""}</summary>
+      <ul style="margin:6px 0 6px 18px;padding:0">${a.neden.map(n => `<li>${esc(n)}</li>`).join("")}</ul>
+      ${a.kontroller.length ? `<div class="kucuk">${a.kontroller.map(k => `<div>${k.temiz === true ? "✅" : k.temiz === false ? "❌" : "❔"} <b>${esc(k.ad)}:</b> ${esc(k.metin)}</div>`).join("")}</div>` : ""}</details>`; };
+  const grup = k => `<div style="margin-top:12px"><div style="font-weight:700">${SINIF[k][0]} (${A[k].length})</div><div class="kucuk">${esc(A.kurallar[k])}</div>
+    ${A[k].length ? A[k].map(mac).join("") : `<div class="kucuk" style="padding:4px 0">Bu hafta bu gruba giren maç yok.</div>`}</div>`;
+  return `<div class="kart" id="bankoKart"><h2>🔬 Haftanın analizi: banko ve sürpriz maçlar</h2>
+    <p class="aciklama">Maça dokununca gerekçesi açılır. Olasılık, büroların ortak görüşüyle modelimizin karışımıdır. ✅❌ kontroller olasılığı değiştirmez; takılan ya da bilgisi eksik (❔) kontrol bankoyu "şartlı"ya düşürür.
+      Bu hafta ${d.maclar.length} maçtan yaklaşık <b>${String(A.beklenen_surpriz).replace(".", ",")}</b> tanesinde favorinin kazanamaması beklenir.
+      ${A.bankolar_birlikte ? `Bankoların hepsinin birden tutma ihtimali <b>${yuzde(A.bankolar_birlikte, 0)}</b>.` : ""}</p>
+    ${["banko", "sartli", "surpriz", "dengeli"].map(grup).join("")}${A.veri_yok.length ? grup("veri_yok") : ""}</div>`;
+}
+
+const PAKET = {parcali: ["4 parçalı kupon", "Aynı bütçe dört kupona bölünür; her biri ötekilerin kaçırdığı senaryoları kapsar."],
+  tek: ["Tek sistem kuponu", "Bütün bütçe tek kuponda. Doldurması en kolay seçenek; ayrıntısı aşağıdaki tabloda."],
+  surpriz: ["🎲 Sürpriz kuponu (isteğe bağlı, ayrı para)", "İkramiyenin az kişiye bölüneceği haftaları hedefler. Tutma ihtimali çok daha düşüktür, tutarsa ikramiye daha yüksek olur. Ana bütçenin dörtte biriyle sınırlıdır."]};
+
+function paketKarti(d, h) {
+  const P = h.paketler || {}; if (!P.tek) return "";
+  const n = d.maclar.length;
+  return `<div class="kart" id="paketKart"><h2>🎯 Kupon önerileri</h2>
+    <p class="aciklama">"Parasını çıkarma" = kuponun ikramiyesinin en az ödediğiniz tutar kadar olması. Halkın tercihleri tahmin edilerek hesaplanır, kesin değildir.</p>
+    ${P.parcali ? `<p class="aciklama">Bu hafta 12+ doğru ihtimali: 4 parçalı ${yuzde(P.parcali.p_en_az[n - 3])} (${tl(P.parcali.tutar)}), tek sistem ${yuzde(P.tek.p_en_az[n - 3])} (${tl(P.tek.tutar)}). Fark küçüktür; öneri 12+ ihtimali yüksek olana verilir.</p>` : ""}
+    ${h.kapanis_gecti ? "" : `<p class="aciklama">⏱️ Oranlar kapanışa kadar değişir. Kuponu kapanıştan kısa süre önce, "Olasılıkları tazele"ye bastıktan sonra doldurun.</p>`}
+    ${(P.tek.onerilen ? ["tek", "parcali", "surpriz"] : ["parcali", "tek", "surpriz"]).filter(k => P[k]).map(k => { const x = P[k]; return `<div style="border-top:1px solid var(--line);padding:12px 0">
+      <div class="satir"><b style="flex:1">${x.onerilen ? "⭐ Önerilen: " : ""}${PAKET[k][0]}</b><span class="kucuk">${x.kolon} kolon · ${tl(x.tutar)}</span>${h.kapanis_gecti ? "" : `<button onclick="paketOyna('${k}')">✅ Bunu oynadım</button>`}</div>
+      <p class="aciklama" style="margin:4px 0 8px">${PAKET[k][1]}</p>
+      <div class="satir"><span class="chip i">12+ doğru: ${yuzde(x.p_en_az[n - 3])}</span><span class="chip i">13+: ${yuzde(x.p_en_az[n - 2])}</span><span class="chip i">14+: ${yuzde(x.p_en_az[n - 1])}</span>
+        <span class="chip ${x.p_bedel >= 0.5 ? "k" : "x"}">parasını çıkarma: ${yuzde(x.p_bedel)} (yaklaşık ${birKac(x.p_bedel)})</span></div>
+      ${k === "tek" ? "" : `<div style="overflow-x:auto;margin-top:8px"><table><thead><tr><th>Maç</th>${x.kuponlar.map((_, i) => `<th style="text-align:center">${x.kuponlar.length > 1 ? "Kupon " + (i + 1) : "Seçim"}</th>`).join("")}</tr></thead><tbody>
+        ${d.maclar.map((m, i) => `<tr><td>${m.sira}. ${esc(m.ev)} – ${esc(m.dep)}</td>${x.kuponlar.map(c => `<td style="text-align:center;font-weight:700${m.sonuc ? ";color:" + (c[i].includes(m.sonuc) ? "var(--good)" : "var(--bad)") : ""}">${[...c[i]].join("-")}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`}
+      ${x.favoriye_karsi.length ? `<div class="kucuk" style="margin-top:6px">En az bir kuponda favoriye karşı oynanan maçlar: ${x.favoriye_karsi.join(", ")}</div>` : ""}</div>`; }).join("")}</div>`;
+}
+
+async function paketOyna(k) {
+  const x = VERI.hesap.paketler[k];
+  if (!confirm(`${x.kolon} kolonluk (${tl(x.tutar)}) bu kuponu oynadığınız kupon olarak kaydedeyim mi?`)) return;
+  const r = await (await fetch("/api/toto/oyna", {method: "POST", headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({kuponlar: x.kuponlar, tutar: x.tutar, kolon: x.kolon})})).json();
+  bildir(r.mesaj); yukle("?yenileme=0");
+}
+
 function ciz() {
   const d = VERI.durum, h = VERI.hesap;
   const guncel = d.guncelleme ? new Date(d.guncelleme * 1000).toLocaleTimeString("tr-TR", {hour: "2-digit", minute: "2-digit"}) : "–";
@@ -280,7 +330,7 @@ function ciz() {
   $("#altBaslik").textContent = `${d.hafta || "Bu hafta"} · ${n} maç` + (d.kapanis ? ` · kapanış ${sureMetni(d.kapanis)}` : "") +
     (d.resmi_id ? " · kaynak: sportoto.gov.tr" : "");
   const secMap = Object.fromEntries(h.secimler.map(s => [s.id, s]));
-  const oyn = d.oynanan ? Object.fromEntries(d.oynanan.secimler.map(s => [s.id, s.sonuclar])) : null;
+  const oyn = d.oynanan ? Object.fromEntries(((h.denetim || {}).satirlar || []).filter(r => r.oynanan).map(r => [r.sira, r.oynanan])) : null;
   const k = h.kademe;
 
   let html = `
@@ -330,8 +380,10 @@ function ciz() {
     html += `<div class="kart"><h2>📡 Oynadığınız kupon kaydedildi</h2><p class="aciklama">${d.oynanan.zaman} · ${d.oynanan.kolon} kolon. Maçlar bittikçe kaç doğru gittiği burada görünecek.</p></div>`;
   }
 
-  html += `<div class="kart" id="kuponKart"><div class="satir"><h2 style="flex:1">🧮 Önerilen kupon</h2>
+  html += analizKarti(d, h) + paketKarti(d, h);
+  html += `<div class="kart" id="kuponKart"><div class="satir"><h2 style="flex:1">🧮 Tek sistem kuponu: maç maç gerekçe</h2>
       <button onclick="kolonIndir()">⬇ Kolonları indir (.txt)</button><button class="ana" onclick="oyna()">✅ Bu kuponu oynadım</button></div>
+    ${h.donuk ? `<p class="aciklama"><b>Kupon kapandı.</b> Aşağıdaki seçimler kapanış anında donduruldu; sonuçlara göre değişmez.</p>` : ""}
     <p class="aciklama">Mavi kutular robotun seçtiği sonuçlar. Bir sonucu <b>sabitlemek</b> için kutusuna tıklayın (siyah çerçeve); robot kalanları buna göre yeniden dağıtır.
       Yüzdeler model + piyasa oranlarıyla hesaplanır; hafta boyunca ve maç oynanırken güncellenir.</p>
     <table><thead><tr><th>#</th><th>Maç</th><th>1 · 0 · 2</th><th>Seçim</th><th class="s gizle-m">Tutma</th><th class="gizle-m">Durum</th></tr></thead><tbody>`;
@@ -361,6 +413,7 @@ function ciz() {
       <td><div class="mac">${m.logo_ev ? `<img src="${esc(m.logo_ev)}" alt="">` : ""}<b>${esc(m.ev)}</b> – ${m.logo_dep ? `<img src="${esc(m.logo_dep)}" alt="">` : ""}<b>${esc(m.dep)}</b>
         <span class="lig">${esc(m.lig || "")}${m.kaynak ? " · " + esc(m.kaynak) : ""}${m.api_ev && m.fid ? ` · eşleşme: ${esc(m.api_ev)} – ${esc(m.api_dep)}` : ""}</span></div>
         ${m.piyasa_p && m.model_p && !m.sonuc ? `<div class="kucuk">piyasa ${["1","0","2"].map(x => Math.round(m.piyasa_p[x]*100)).join("/")} · model ${["1","0","2"].map(x => Math.round(m.model_p[x]*100)).join("/")}</div>` : ""}
+        ${s.neden ? `<div class="kucuk"><b>Neden ${esc(s.tur)}?</b> ${esc(s.neden)}</div>` : ""}
         ${m.uyari ? `<div class="uyari">⚠ ${esc(m.uyari)}</div>` : ""}
         <details ${oranAcik ? "open" : ""} ontoggle="this.open?ACIK_ORAN.add(${m.sira}):ACIK_ORAN.delete(${m.sira})"><summary>İddaa/Toto oranı gir</summary>
           <div class="oranlar satir" style="gap:4px;margin-top:4px">${["1", "0", "2"].map(x => `<label class="kucuk">${x} <input id="o_${m.sira}_${x}" value="${m.oranlar && m.oranlar[x] ? m.oranlar[x] : ""}" inputmode="decimal"></label>`).join("")}
@@ -372,7 +425,7 @@ function ciz() {
   html += `</tbody></table></div>`;
 
   // Bütçe tablosu
-  html += `<div class="izgara"><div class="kart"><h2>💰 Bütçe – olasılık tablosu</h2>
+  html += `<div><div class="kart"><h2>💰 Bütçe – olasılık tablosu</h2>
     <p class="aciklama">Her bütçe için en iyi tek/çift/üçlü dağılımı. Satıra tıklayınca o bütçeyle hesaplar.</p>
     <table><thead><tr><th class="s">Tutar</th><th class="s">Kolon</th><th>Ç/Ü</th><th class="s">${n}/${n}</th><th class="s">≥${n - 1}</th><th class="s">≥${n - 2}</th></tr></thead><tbody>
     ${h.butce_tablosu.filter((r, i, a) => i === 0 || r.kolon !== a[i - 1].kolon).map(r => `<tr class="${r.kolon === h.kolon ? "secili" : ""}" style="cursor:pointer" onclick="butceSec(${r.tutar})">
@@ -380,16 +433,7 @@ function ciz() {
       <td class="s"><b>${yuzde(r.p_tam, 2)}</b></td><td class="s">${yuzde(r.p_en_az_n_1)}</td><td class="s">${yuzde(r.p_en_az_n_2)}</td></tr>`).join("")}
     </tbody></table></div>`;
 
-  // Banko / riskli
-  const bitenSet = new Set(d.maclar.filter(m => m.sonuc).map(m => m.sira));
-  const br = {banko: h.banko_riskli.banko.filter(b => !bitenSet.has(b.id)), riskli: h.banko_riskli.riskli.filter(b => !bitenSet.has(b.id))};
-  html += `<div class="kart" id="bankoKart"><h2>🧱 Banko ve riskli maçlar</h2>
-    <p class="aciklama">Banko: en olası sonucu %60 ve üzeri. Riskli: hiçbir sonuç %45'e ulaşmıyor (üçlüye aday).</p>
-    <div class="kucuk" style="margin-bottom:4px">BANKO ADAYLARI</div>
-    ${br.banko.length ? br.banko.map(b => `<div class="satir" style="justify-content:space-between;border-bottom:1px solid var(--grid);padding:4px 0"><span>${b.id}. ${esc(b.ev)} – ${esc(b.dep)}</span><span class="chip k">${b.en_olasi} · ${yuzde(b.p_en_olasi, 0)}</span></div>`).join("") : `<div class="kucuk">Bu hafta net banko yok.</div>`}
-    <div class="kucuk" style="margin:12px 0 4px">RİSKLİ (SÜRPRİZE AÇIK)</div>
-    ${br.riskli.length ? br.riskli.map(b => `<div class="satir" style="justify-content:space-between;border-bottom:1px solid var(--grid);padding:4px 0"><span>${b.id}. ${esc(b.ev)} – ${esc(b.dep)}</span><span class="chip x">en olası ${b.en_olasi} · ${yuzde(b.p_en_olasi, 0)}</span></div>`).join("") : `<div class="kucuk">Riskli maç yok.</div>`}
-  </div></div>`;
+  html += `</div>`;
 
   // Senaryolar
   html += `<div class="kart"><h2>🔮 En olası senaryolar</h2>
@@ -400,9 +444,13 @@ function ciz() {
 
   // Karne
   if (VERI.karne && VERI.karne.length) {
-    html += `<div class="kart" id="gecmisKart"><h2>📒 Geçmiş haftalar</h2><table><thead><tr><th>Hafta</th><th class="s">Kolon</th><th class="s">Tutan maç</th><th class="s">Beklenen</th><th class="s gizle-m">Beraberlik</th><th>Not</th></tr></thead><tbody>
-      ${VERI.karne.slice().reverse().map(g => `<tr><td>${esc(g.hafta)}</td><td class="s">${g.oynanan ? g.oynanan.kolon : "–"}</td><td class="s">${g.sonuc.tutan_mac}/${g.sonuc.toplam_mac}</td>
-        <td class="s">${g.denetim ? "~" + (g.denetim.oyn_bek || 0).toFixed(1) : "–"}</td><td class="s gizle-m">${g.denetim ? g.denetim.ber + " (~" + g.denetim.ber_bek.toFixed(1) + ")" : "–"}</td><td class="kucuk">${esc(g.sonuc.mesaj || "")}</td></tr>`).join("")}
+    const sayi = x => x == null ? "–" : x;
+    html += `<div class="kart" id="gecmisKart"><h2>📒 Geçmiş haftalar</h2>
+      <p class="aciklama">Sayılar o hafta en iyi kuponun kaç doğru yaptığıdır. Robotun önerisi kapanışta donar, sonradan değiştirilmez.</p>
+      <table><thead><tr><th>Hafta</th><th class="s">Oynanan</th><th class="s">Tek sistem</th><th class="s">4 parçalı</th><th class="s">Sürpriz</th><th class="s gizle-m">Favoriler</th><th class="s gizle-m">Beraberlik</th></tr></thead><tbody>
+      ${VERI.karne.slice().reverse().map(g => { const n = g.denetim || {}, p = n.paketler || {}; return `<tr><td>${esc(g.hafta)}</td>
+        <td class="s">${g.sonuc ? g.sonuc.tutan_mac + "/" + g.sonuc.toplam_mac : "oynanmadı"}</td><td class="s">${sayi(n.onr_tutan)}</td><td class="s">${sayi(p.parcali)}</td><td class="s">${sayi(p.surpriz)}</td>
+        <td class="s gizle-m">${sayi(n.fav_tutan)}</td><td class="s gizle-m">${sayi(n.ber)}</td></tr>`; }).join("")}
       </tbody></table></div>`;
   } else {
     html += `<div class="kart" id="gecmisKart"><h2>📒 Geçmiş haftalar</h2><p class="aciklama">Henüz arşivlenmiş hafta yok. Yeni haftanın programı yüklenince bu hafta (kapanıştaki olasılıklar, oynadığınız kupon, robotun önerisi ve sonuçlar) buraya eklenir; sonucu sonradan belli olan maçlar kendiliğinden işlenir.</p></div>`;
