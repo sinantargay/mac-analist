@@ -1231,12 +1231,12 @@ function zamanCizelgesi(a){
   const dk = a.canli ? a.canli.dakika : (["FT","AET","PEN"].includes(a.durum) ? 90 : 0);
   const x = d => Math.min(100, Math.max(0, d / 90 * 100));
   const [ev, dep] = a.mac.split(" - ");
-  const isaret = o => o.tip === "iptal" ? "❌" : "⚽";
+  const isaret = o => o.tip === "iptal" ? "❌" : o.tip === "suphe" ? "❔" : "⚽";
   return `<div class="zc">
       ${[0, 15, 30, 45, 60, 75, 90].map(t => `<span class="ytick" style="left:${x(t)}%">${t}</span>`).join("")}
       <div class="hat"></div><div class="devre" style="left:50%"></div>
       <div class="ilerle" style="width:${x(dk || 0)}%"></div>
-      ${olaylar.map(o => `<span class="${o.taraf === "ev" ? "ev" : "dp"}" style="left:${x(o.dk + (o.ek || 0) * 0)}%" title="${o.dk}' ${esc(o.oyuncu || "")}">${isaret(o)}</span>`).join("")}
+      ${olaylar.map(o => `<span class="${o.taraf === "ev" ? "ev" : "dp"}" style="left:${x(o.dk + (o.ek || 0) * 0)}%" title="${o.dk}' ${esc(o.oyuncu || "")}${o.tip === "suphe" ? " · " + esc(o.detay) : ""}">${isaret(o)}</span>`).join("")}
     </div><div class="zcAd"><span>▲ ${esc(ev)}</span><span>▼ ${esc(dep)}</span></div>`;
 }
 
@@ -1631,7 +1631,7 @@ function iptalSesi(){
 }
 
 // ---------------- sürüm kontrolü
-const ARAYUZ_SURUM = "2026.12.24-1";
+const ARAYUZ_SURUM = "2026.12.24-2";
 async function surumKontrol(){
   try{
     const d = await al("/api/durum");

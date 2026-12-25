@@ -122,7 +122,8 @@ def gol_yorumu(a: dict) -> list[str]:
         ev, dep = a["mac"].split(" - ", 1)
         out.append(f"Gol atma olasılığı{' (kalan sürede)' if c else ''}: {ev} {yz(z['ev_gol_atar'])} · {dep} {yz(z['dep_gol_atar'])}.")
         if z.get("ilk_yari_gol"):
-            out.append(f"İlk yarıda gol: {yz(z['ilk_yari_gol']['gol'])} ({seviye(z['ilk_yari_gol']['gol'])}).")
+            iy_ne = "Devreye kadar yeni gol" if c and sum(map(int, str(c.get("skor", "0-0")).split("-"))) > 0 else "İlk yarıda gol"
+            out.append(f"{iy_ne}: {yz(z['ilk_yari_gol']['gol'])} ({seviye(z['ilk_yari_gol']['gol'])}).")
         if c:
             out.append(f"Önümüzdeki 10 dk'da gol: {yz(z['sonraki_10']['gol'])} · 15 dk'da: {yz(z['sonraki_15']['gol'])}.")
         if z.get("en_olasi_aralik"):

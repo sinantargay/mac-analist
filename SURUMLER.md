@@ -1,5 +1,12 @@
 # Sürüm Notları
 
+## 2026.12.24-2
+- 🩺 **Canlı maç yorumu sayılarla çelişiyordu (24.12 günlük denetimin ek kontrolü):**
+- 🔄 **Karşı senaryo "maç dengeli" diyordu:** Saha istatistiği (şut, topa sahip olma, xG) gelmeyen maçlarda baskın taraf hesaplanamıyor, metin yine de "maç dengeli" yazıyordu; 2-0 öndeki, kazanma ihtimali %92 olan takım için bile (ör. Gaziantep FK - Balıkesirspor). Artık istatistik yoksa "baskı ölçülemiyor" yazar; skor eşit değilse önde olan takım, kazanma ihtimali ve geride kalan gol atarsa bu ihtimalin nasıl değişeceği ayrıca söylenir.
+- ⏱️ **"İlk yarıda gol olur" %33:** İlk yarıda gol olmuşken sinyal aslında "devreye kadar bir gol daha" demekti ama başlık eskisi gibi kalıyordu. Başlık artık "İlk yarıda yeni gol (devre sonuna kadar)", İddaa karşılığı (İY x.5 Üst) yazılır. Sohbet asistanındaki aynı satır da düzeltildi.
+- ❔ **Hayalet gol:** API bazen iptal edilen golü VAR kaydı olmadan olay listesinde bırakıyor (ör. 0-0 maçta 9. dk golü). Skora yansımayan goller artık "gol" gösterilmez (zaman çizelgesinde ❔, son olaylarda "skora yansımadı"), gol/iptal uyarısı vermez. Aynı kalıp sinyal sonuçlandırmada da vardı: "15 dakikada gol" ve golcü sinyalleri skora yansımayan golle "kazandı" sayılabiliyordu; artık sayılmaz. Seri penaltı golleri de maç golü sayılmaz.
+- Yeni testler: test_olay_uzlastir.py (11 test, düzeltme olmadan 8'i düşer). Model olasılıkları ve sinyal eşikleri DEĞİŞTİRİLMEDİ; mevcut karne/defter kayıtlarına dokunulmadı.
+
 ## 2026.12.24-1
 - 🩺 **Öz-denetim düzeltmeleri (24.12 günlük denetimin iki bulgusu):**
 - 🔌 **Reddedilen istekte bağlantı kopması:** Kapı (giriş/abonelik/yönetici) bir POST'u reddettiğinde istek gövdesi okunmadan yanıt veriliyordu. Windows böyle bir bağlantıyı sıfırlıyor, karşı taraf 401/403 yerine "bağlantı koptu" (WinError 10053) alabiliyordu. Gövde artık kapıdan önce bir kez okunur. Öz-denetimde ara sıra düşen `test_uyelik` testinin sebebi buydu; büyük gövdeli reddedilen istekleri 15 kez deneyen yeni test eklendi (düzeltme olmadan düşer).

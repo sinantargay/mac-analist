@@ -117,9 +117,18 @@ def karsi_senaryo(a: dict) -> dict | None:
         if h == d and c.get("dakika", 0) >= 60 and p_diger >= 0.2:
             uyarilar.append("Skor eşitken son dakikalara girilirken baskılı takım öne açılır; arkada boşluk artar.")
     else:
-        satirlar.append("🔄 Karşı senaryo: maç dengeli, belirgin baskın taraf yok.")
+        if g:
+            satirlar.append("🔄 Karşı senaryo: sahada belirgin baskın taraf yok (oyun dengeli).")
+        else:       # istatistik gelmedi: "dengeli" demek yanlış olur, baskı ölçülemiyor
+            satirlar.append("🔄 Karşı senaryo: saha istatistiği (şut, topa sahip olma, xG) gelmedi; baskı ölçülemiyor.")
+        if h != d:  # skor üstünlüğü ayrıca söylenir; yoksa 2-0 öndeki takım için "dengeli" okunur
+            onde = "ev" if h > d else "dep"
+            geride = "dep" if onde == "ev" else "ev"
+            kont = dep_gol if geride == "dep" else ev_gol
+            satirlar.append(f"Skorda {ad[onde]} önde ({h}-{d}); kazanma ihtimali {_yzd(kim_kazanir(simdi, onde))}. "
+                            f"{ad[geride]} şimdi gol atarsa {_yzd(kim_kazanir(simdi, onde))} → {_yzd(kim_kazanir(kont, onde))}.")
         satirlar.append(f"Sonraki gol: {ev_ad} {_yzd(sg.get('ev', 0))}, {dep_ad} {_yzd(sg.get('dep', 0))}, "
-                        f"gol yok {_yzd(sg.get('yok', 0))}. İki yön de açık; tek taraflı bahis risklidir.")
+                        f"gol yok {_yzd(sg.get('yok', 0))}. Sonraki gol için iki yön de açık; tek taraflı bahis risklidir.")
     satirlar += uyarilar
     yuvarla = lambda x: {k: round(v, 3) for k, v in x.items()}
     return {

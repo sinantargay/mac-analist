@@ -410,6 +410,25 @@ def _karsilastir(deger, secim: str, cizgi: float) -> str:
     return "kazandi" if (ust if secim == "Üst" else not ust) else "kaybetti"
 
 
+
+def _skora_yansiyan(fx: dict, olaylar: list) -> list:
+    """Skora yansımayan gol olaylarını çıkarır (analyzer.skorla_uzlastir ile aynı kural): API bazen iptal
+    edilen golü VAR kaydı olmadan bırakır; bu gol sinyali yanlışlıkla 'kazandı' yapmamalı."""
+    try:
+        import analyzer
+        suphe = {(o["dk"], o["ek"], o["taraf"], o["oyuncu"]) for o in analyzer.olay_listesi(fx) if o["tip"] == "suphe"}
+    except Exception:
+        return olaylar
+    if not suphe:
+        return olaylar
+    ev_id = fx["teams"]["home"]["id"]
+
+    def anahtar(e):
+        t = e.get("time") or {}
+        return (int(t.get("elapsed") or 0), int(t.get("extra") or 0),
+                "ev" if (e.get("team") or {}).get("id") == ev_id else "dep", (e.get("player") or {}).get("name"))
+    return [e for e in olaylar if not (e.get("type") == "Goal" and anahtar(e) in suphe)]
+
 def sonuc_hesapla(kural: dict, fx: dict) -> str:
     skor = (fx.get("score") or {}).get("fulltime") or fx.get("goals") or {}
     ge, gd = skor.get("home"), skor.get("away")
@@ -418,6 +437,8 @@ def sonuc_hesapla(kural: dict, fx: dict) -> str:
     ev_id = fx["teams"]["home"]["id"]
     olaylar = fx.get("events") or []
     tip = kural.get("tip")
+    if tip in ("gol_aralik", "golcu"):
+        olaylar = _skora_yansiyan(fx, olaylar)
 
     if tip == "iy_gol":
         iy = (fx.get("score") or {}).get("halftime") or {}

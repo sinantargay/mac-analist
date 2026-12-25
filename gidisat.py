@@ -70,8 +70,10 @@ def ozet(fid: int, son_dk: int = 10) -> dict | None:
     return d
 
 
-def son_olaylar(fx: dict, dakika: int, pencere: int = 15) -> list[str]:
+def son_olaylar(fx: dict, dakika: int, pencere: int = 15, olay_listesi: list | None = None) -> list[str]:
     ev_id = fx["teams"]["home"]["id"]
+    # analyzer.skorla_uzlastir'ın skora yansımadı dediği goller burada da "GOL" yazılmaz
+    suphe = {(o["dk"], o["ek"], o["taraf"], o["oyuncu"]) for o in (olay_listesi or []) if o.get("tip") == "suphe"}
     adlar = {fx["teams"]["home"]["id"]: fx["teams"]["home"]["name"], fx["teams"]["away"]["id"]: fx["teams"]["away"]["name"]}
     out = []
     for e in fx.get("events") or []:
@@ -82,7 +84,11 @@ def son_olaylar(fx: dict, dakika: int, pencere: int = 15) -> list[str]:
         tip, det = e.get("type"), e.get("detail") or ""
         oy = (e.get("player") or {}).get("name") or ""
         takim = adlar.get((e.get("team") or {}).get("id"), "")
-        if tip == "Goal" and "Missed" not in det:
+        taraf = "ev" if (e.get("team") or {}).get("id") == ev_id else "dep"
+        if tip == "Goal" and "Missed" not in det and \
+                (int(t.get("elapsed") or 0), int(t.get("extra") or 0), taraf, (e.get("player") or {}).get("name")) in suphe:
+            out.append(f"{dk}' ❔ {takim} golü skora yansımadı (iptal edilmiş olabilir)")
+        elif tip == "Goal" and "Missed" not in det:
             out.append(f"{dk}' ⚽ GOL {takim}" + (f" ({oy})" if oy else "") + (" [penaltı]" if "Penalty" in det else "")
                        + (" [kendi kalesine]" if "Own" in det else ""))
         elif tip == "Goal":

@@ -662,7 +662,7 @@ def mac_analizi(api, fixture_id: int, oranlari_dahil_et: bool = True,
             import gidisat
             gidisat.kaydet(fixture_id, sonuc)
             sonuc["gidisat"] = gidisat.ozet(fixture_id)
-            sonuc["son_olaylar"] = gidisat.son_olaylar(fx, sonuc["canli"]["dakika"])
+            sonuc["son_olaylar"] = gidisat.son_olaylar(fx, sonuc["canli"]["dakika"], sonuc.get("olay_listesi"))
         except Exception:
             pass
         try:
@@ -679,6 +679,9 @@ def olay_listesi(fx: dict) -> list[dict]:
     ev_id = fx["teams"]["home"]["id"]
     out = []
     for e in fx.get("events") or []:
+        if "shootout" in str(e.get("comments") or "").lower():
+            continue                                        # seri penaltılar skora sayılmaz
+
         tip, det = e.get("type") or "", e.get("detail") or ""
         t = e.get("time") or {}
         dk = int(t.get("elapsed") or 0)
@@ -693,7 +696,32 @@ def olay_listesi(fx: dict) -> list[dict]:
                         "dk": dk, "ek": ek,
                         "detay": "Ofsayt" if "offside" in det.lower() else "Faul" if "foul" in det.lower() else
                                  "El ile oynama" if "hand" in det.lower() else "VAR incelemesi"})
-    return out
+    return skorla_uzlastir(out, fx.get("goals") or {})
+
+
+def skorla_uzlastir(olaylar: list[dict], goller: dict) -> list[dict]:
+    """Skora yansımayan gol olaylarını 'gol' göstermez. API bazen iptal edilen golü VAR kaydı olmadan
+    olay listesinde bırakır (ör. 0-0 maçta 9. dk golü). Fazla kalan en son goller tip='suphe' olur;
+    arayüz bunlar için gol/iptal uyarısı vermez. Olay skordan önce gelirse, skor güncellenince gol olur."""
+    try:
+        skor = {"ev": int(goller.get("home")), "dep": int(goller.get("away"))}
+    except (TypeError, ValueError):
+        return olaylar
+    goller_ = [o for o in olaylar if o["tip"] == "gol"]
+    kk = any(o["detay"] == "Kendi kalesine" for o in goller_)     # kendi kalesi: taraf belirsiz, toplamla bak
+    gruplar = [goller_] if kk else [[o for o in goller_ if o["taraf"] == t] for t in ("ev", "dep")]
+    hedefler = [skor["ev"] + skor["dep"]] if kk else [skor["ev"], skor["dep"]]
+    for grup, hedef in zip(gruplar, hedefler):
+        fazla = len(grup) - hedef
+        if fazla <= 0:
+            continue
+        # önce oyuncusu belli olmayanlar, sonra en son atılanlar şüpheli sayılır
+        aday = sorted(grup, key=lambda o: (o["oyuncu"] is not None, -(o["dk"] * 100 + o["ek"])))
+        for o in aday[:fazla]:
+            o["tip"] = "suphe"
+            o["k"] = "s" + o["k"][1:]
+            o["detay"] = "Skora yansımadı (iptal edilmiş olabilir)"
+    return olaylar
 
 
 def _isaret(a: int, b: int) -> str:
@@ -904,8 +932,10 @@ def sinyaller(a: dict, durum: str) -> list[dict]:
             iy = z["ilk_yari_gol"]
             fav_m = ET.atarsa_metni(ev, dep, iy["ev"], iy["dep"])
             l_iy = -math.log(max(1 - iy["gol"], 1e-9))
-            ekle("iy_gol", "İlk yarıda gol olur" + (" (devre sonuna kadar)" if c else ""), iy["gol"], 0.65, 0.40,
-                 fav_m, None, lambda t: 1 - math.exp(-l_iy * _kalan_pay(dk, t, bitis=45)))
+            iy_yeni = bool(c) and ge + gd > 0        # ilk yarıda gol zaten oldu: sinyal "bir gol daha" demektir
+            ekle("iy_gol", ("İlk yarıda yeni gol (devre sonuna kadar)" if iy_yeni else
+                            "İlk yarıda gol olur" + (" (devre sonuna kadar)" if c else "")), iy["gol"], 0.65, 0.40,
+                 (f"İddaa karşılığı: İY {ge + gd + 0.5} Üst · " if iy_yeni else "") + fav_m, None, lambda t: 1 - math.exp(-l_iy * _kalan_pay(dk, t, bitis=45)))
             out[-1]["kural"] = {"tip": "iy_gol", "skor_toplam": ge + gd}
         if c:
             s15 = z["sonraki_15"]
