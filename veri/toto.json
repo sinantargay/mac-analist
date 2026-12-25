@@ -2,27 +2,27 @@
  "maclar": [
   {
    "sira": 1,
-   "ev": "Amed Sportif Faaliyetler",
-   "dep": "Göztepe",
-   "tarih": "2026-12-18",
-   "saat": "20:00",
-   "logo_ev": "https://media.api-sports.io/football/teams/3579.png",
-   "logo_dep": "https://media.api-sports.io/football/teams/994.png",
-   "fid": 1584502,
-   "api_ev": "Amed",
-   "api_dep": "Göztepe",
-   "baslama": "2026-12-18T20:00:00+03:00",
-   "lig": "Süper Lig",
-   "eslesme_puan": 1.05,
+   "ev": "Aston Villa",
+   "dep": "Leeds United",
+   "tarih": "2026-12-26",
+   "saat": "15:30",
+   "logo_ev": "https://media.api-sports.io/football/teams/66.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/63.png",
+   "fid": 1557527,
+   "api_ev": "Aston Villa",
+   "api_dep": "Leeds",
+   "baslama": "2026-12-26T15:30:00+03:00",
+   "lig": "Premier League",
+   "eslesme_puan": 0.97,
    "p": {
-    "1": 0.4488,
-    "0": 0.2575,
-    "2": 0.2937
+    "1": 0.4375,
+    "0": 0.2745,
+    "2": 0.2879
    },
    "kaynak": "piyasa %90 + model %10",
    "tarihce": [
     {
-     "zaman": "12.12 21:28",
+     "zaman": "25.12 14:14",
      "p": {
       "1": 0.45,
       "0": 0.27,
@@ -30,11 +30,11 @@
      }
     },
     {
-     "zaman": "12.12 21:28",
+     "zaman": "25.12 14:14",
      "p": {
-      "1": 0.4488,
-      "0": 0.2575,
-      "2": 0.2937
+      "1": 0.4375,
+      "0": 0.2745,
+      "2": 0.2879
      }
     }
    ],
@@ -42,581 +42,39 @@
    "dakika": null,
    "skor": null,
    "model_p": {
-    "1": 0.463,
-    "0": 0.246,
-    "2": 0.291
+    "1": 0.381,
+    "0": 0.296,
+    "2": 0.324
    },
    "piyasa_p": {
-    "1": 0.447,
-    "0": 0.259,
-    "2": 0.294
+    "1": 0.444,
+    "0": 0.272,
+    "2": 0.284
    }
   },
   {
    "sira": 2,
-   "ev": "Kasımpaşa",
-   "dep": "Fenerbahçe",
-   "tarih": "2026-12-18",
-   "saat": "20:00",
-   "logo_ev": "https://media.api-sports.io/football/teams/1004.png",
-   "logo_dep": "https://media.api-sports.io/football/teams/611.png",
-   "fid": 1584507,
-   "api_ev": "Kasımpaşa",
-   "api_dep": "Fenerbahçe",
-   "baslama": "2026-12-18T20:00:00+03:00",
-   "lig": "Süper Lig",
-   "eslesme_puan": 1.05,
-   "p": {
-    "1": 0.1934,
-    "0": 0.2156,
-    "2": 0.591
-   },
-   "kaynak": "piyasa %90 + model %10",
-   "tarihce": [
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.45,
-      "0": 0.27,
-      "2": 0.28
-     }
-    },
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.1934,
-      "0": 0.2156,
-      "2": 0.591
-     }
-    }
-   ],
-   "durum": "NS",
-   "dakika": null,
-   "skor": null,
-   "model_p": {
-    "1": 0.353,
-    "0": 0.271,
-    "2": 0.376
-   },
-   "piyasa_p": {
-    "1": 0.176,
-    "0": 0.209,
-    "2": 0.615
-   }
-  },
-  {
-   "sira": 3,
-   "ev": "Tümosan Konyaspor",
-   "dep": "ikas Eyüpspor",
-   "tarih": "2026-12-19",
-   "saat": "13:30",
-   "logo_ev": "https://media.api-sports.io/football/teams/607.png",
-   "logo_dep": "https://media.api-sports.io/football/teams/3588.png",
-   "fid": 1584508,
-   "api_ev": "Konyaspor",
-   "api_dep": "Eyüpspor",
-   "baslama": "2026-12-19T13:30:00+03:00",
-   "lig": "Süper Lig",
-   "eslesme_puan": 1.05,
-   "p": {
-    "1": 0.652,
-    "0": 0.2106,
-    "2": 0.1374
-   },
-   "kaynak": "piyasa %90 + model %10",
-   "tarihce": [
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.45,
-      "0": 0.27,
-      "2": 0.28
-     }
-    },
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.652,
-      "0": 0.2106,
-      "2": 0.1374
-     }
-    }
-   ],
-   "durum": "NS",
-   "dakika": null,
-   "skor": null,
-   "model_p": {
-    "1": 0.585,
-    "0": 0.246,
-    "2": 0.169
-   },
-   "piyasa_p": {
-    "1": 0.659,
-    "0": 0.207,
-    "2": 0.134
-   }
-  },
-  {
-   "sira": 4,
-   "ev": "Rams Başakşehir",
-   "dep": "Erzurumspor FK",
-   "tarih": "2026-12-19",
-   "saat": "16:00",
-   "logo_ev": "https://media.api-sports.io/football/teams/564.png",
-   "logo_dep": "https://media.api-sports.io/football/teams/1009.png",
-   "fid": 1584503,
-   "api_ev": "Başakşehir",
-   "api_dep": "Erzurumspor FK",
-   "baslama": "2026-12-19T16:00:00+03:00",
-   "lig": "Süper Lig",
-   "eslesme_puan": 1.05,
-   "p": {
-    "1": 0.5552,
-    "0": 0.2365,
-    "2": 0.2082
-   },
-   "kaynak": "piyasa %90 + model %10",
-   "tarihce": [
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.45,
-      "0": 0.27,
-      "2": 0.28
-     }
-    },
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.5552,
-      "0": 0.2365,
-      "2": 0.2082
-     }
-    }
-   ],
-   "durum": "NS",
-   "dakika": null,
-   "skor": null,
-   "model_p": {
-    "1": 0.596,
-    "0": 0.222,
-    "2": 0.182
-   },
-   "piyasa_p": {
-    "1": 0.551,
-    "0": 0.238,
-    "2": 0.211
-   }
-  },
-  {
-   "sira": 5,
-   "ev": "Galatasaray",
-   "dep": "Corendon Alanyaspor",
-   "tarih": "2026-12-19",
-   "saat": "19:00",
-   "logo_ev": "https://media.api-sports.io/football/teams/645.png",
-   "logo_dep": "https://media.api-sports.io/football/teams/996.png",
-   "fid": 1584505,
-   "api_ev": "Galatasaray",
-   "api_dep": "Alanyaspor",
-   "baslama": "2026-12-19T19:00:00+03:00",
-   "lig": "Süper Lig",
-   "eslesme_puan": 1.05,
-   "p": {
-    "1": 0.7764,
-    "0": 0.1377,
-    "2": 0.0859
-   },
-   "kaynak": "piyasa %90 + model %10",
-   "tarihce": [
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.45,
-      "0": 0.27,
-      "2": 0.28
-     }
-    },
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.7761,
-      "0": 0.1378,
-      "2": 0.0861
-     }
-    },
-    {
-     "zaman": "13.12 15:27",
-     "p": {
-      "1": 0.7764,
-      "0": 0.1377,
-      "2": 0.0859
-     }
-    }
-   ],
-   "durum": "NS",
-   "dakika": null,
-   "skor": null,
-   "model_p": {
-    "1": 0.551,
-    "0": 0.232,
-    "2": 0.216
-   },
-   "piyasa_p": {
-    "1": 0.801,
-    "0": 0.127,
-    "2": 0.071
-   }
-  },
-  {
-   "sira": 6,
-   "ev": "Natura Dünyası Gençlerbirliği",
-   "dep": "Arca Çorum FK",
-   "tarih": "2026-12-20",
-   "saat": "13:30",
-   "logo_ev": "https://media.api-sports.io/football/teams/997.png",
-   "logo_dep": "https://media.api-sports.io/football/teams/6343.png",
-   "fid": 1584506,
-   "api_ev": "Gençlerbirliği S.K.",
-   "api_dep": "Çorum FK",
-   "baslama": "2026-12-20T13:30:00+03:00",
-   "lig": "Süper Lig",
-   "eslesme_puan": 0.73,
-   "p": {
-    "1": 0.3317,
-    "0": 0.2799,
-    "2": 0.3884
-   },
-   "kaynak": "piyasa %90 + model %10",
-   "tarihce": [
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.45,
-      "0": 0.27,
-      "2": 0.28
-     }
-    },
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.3317,
-      "0": 0.2799,
-      "2": 0.3884
-     }
-    }
-   ],
-   "durum": "NS",
-   "dakika": null,
-   "skor": null,
-   "model_p": {
-    "1": 0.463,
-    "0": 0.246,
-    "2": 0.291
-   },
-   "piyasa_p": {
-    "1": 0.317,
-    "0": 0.284,
-    "2": 0.399
-   }
-  },
-  {
-   "sira": 7,
-   "ev": "Samsunspor",
-   "dep": "Gaziantep FK",
-   "tarih": "2026-12-20",
-   "saat": "16:00",
-   "logo_ev": "https://media.api-sports.io/football/teams/3603.png",
-   "logo_dep": "https://media.api-sports.io/football/teams/3573.png",
-   "fid": 1584509,
-   "api_ev": "Samsunspor",
-   "api_dep": "Gaziantep FK",
-   "baslama": "2026-12-20T16:00:00+03:00",
-   "lig": "Süper Lig",
-   "eslesme_puan": 1.05,
-   "p": {
-    "1": 0.4277,
-    "0": 0.2537,
-    "2": 0.3186
-   },
-   "kaynak": "piyasa %90 + model %10",
-   "tarihce": [
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.45,
-      "0": 0.27,
-      "2": 0.28
-     }
-    },
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.4584,
-      "0": 0.2619,
-      "2": 0.2797
-     }
-    },
-    {
-     "zaman": "13.12 15:27",
-     "p": {
-      "1": 0.4277,
-      "0": 0.2537,
-      "2": 0.3186
-     }
-    }
-   ],
-   "durum": "NS",
-   "dakika": null,
-   "skor": null,
-   "model_p": {
-    "1": 0.364,
-    "0": 0.265,
-    "2": 0.371
-   },
-   "piyasa_p": {
-    "1": 0.435,
-    "0": 0.252,
-    "2": 0.313
-   }
-  },
-  {
-   "sira": 8,
-   "ev": "Beşiktaş",
-   "dep": "Çaykur Rizespor",
-   "tarih": "2026-12-20",
-   "saat": "19:00",
-   "logo_ev": "https://media.api-sports.io/football/teams/549.png",
-   "logo_dep": "https://media.api-sports.io/football/teams/1007.png",
-   "fid": 1584504,
-   "api_ev": "Beşiktaş",
-   "api_dep": "Rizespor",
-   "baslama": "2026-12-20T19:00:00+03:00",
-   "lig": "Süper Lig",
-   "eslesme_puan": 1.05,
-   "p": {
-    "1": 0.525,
-    "0": 0.246,
-    "2": 0.229
-   },
-   "kaynak": "yalnız model (oran yok)",
-   "tarihce": [
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.45,
-      "0": 0.27,
-      "2": 0.28
-     }
-    },
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.525,
-      "0": 0.246,
-      "2": 0.229
-     }
-    }
-   ],
-   "durum": "NS",
-   "dakika": null,
-   "skor": null,
-   "model_p": {
-    "1": 0.525,
-    "0": 0.246,
-    "2": 0.229
-   }
-  },
-  {
-   "sira": 9,
-   "ev": "Trabzonspor",
-   "dep": "Kocaelispor",
-   "tarih": "2026-12-21",
-   "saat": "20:00",
-   "logo_ev": "https://media.api-sports.io/football/teams/998.png",
-   "logo_dep": "https://media.api-sports.io/football/teams/7411.png",
-   "fid": 1584510,
-   "api_ev": "Trabzonspor",
-   "api_dep": "Kocaelispor",
-   "baslama": "2026-12-21T20:00:00+03:00",
-   "lig": "Süper Lig",
-   "eslesme_puan": 1.05,
-   "p": {
-    "1": 0.5854,
-    "0": 0.2488,
-    "2": 0.1658
-   },
-   "kaynak": "yalnız model (oran yok)",
-   "tarihce": [
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.45,
-      "0": 0.27,
-      "2": 0.28
-     }
-    },
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.5854,
-      "0": 0.2488,
-      "2": 0.1658
-     }
-    }
-   ],
-   "durum": "NS",
-   "dakika": null,
-   "skor": null,
-   "model_p": {
-    "1": 0.586,
-    "0": 0.249,
-    "2": 0.166
-   }
-  },
-  {
-   "sira": 10,
-   "ev": "B. Leverkusen",
-   "dep": "Eintracht Frankfurt",
-   "tarih": "2026-12-19",
-   "saat": "17:30",
-   "logo_ev": "https://media.api-sports.io/football/teams/168.png",
-   "logo_dep": "https://media.api-sports.io/football/teams/169.png",
-   "fid": 1575259,
-   "api_ev": "Bayer Leverkusen",
-   "api_dep": "Eintracht Frankfurt",
-   "baslama": "2026-12-19T17:30:00+03:00",
-   "lig": "Bundesliga",
-   "eslesme_puan": 1.05,
-   "p": {
-    "1": 0.6332,
-    "0": 0.1876,
-    "2": 0.1792
-   },
-   "kaynak": "piyasa %90 + model %10",
-   "tarihce": [
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.45,
-      "0": 0.27,
-      "2": 0.28
-     }
-    },
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.6339,
-      "0": 0.1873,
-      "2": 0.1788
-     }
-    },
-    {
-     "zaman": "13.12 15:27",
-     "p": {
-      "1": 0.6332,
-      "0": 0.1876,
-      "2": 0.1792
-     }
-    }
-   ],
-   "durum": "NS",
-   "dakika": null,
-   "skor": null,
-   "model_p": {
-    "1": 0.579,
-    "0": 0.214,
-    "2": 0.207
-   },
-   "piyasa_p": {
-    "1": 0.639,
-    "0": 0.185,
-    "2": 0.176
-   }
-  },
-  {
-   "sira": 11,
-   "ev": "Leipzig",
-   "dep": "B. Dortmund",
-   "tarih": "2026-12-19",
-   "saat": "20:30",
-   "logo_ev": "https://media.api-sports.io/football/teams/173.png",
-   "logo_dep": "https://media.api-sports.io/football/teams/165.png",
-   "fid": 1575258,
-   "api_ev": "RB Leipzig",
-   "api_dep": "Borussia Dortmund",
-   "baslama": "2026-12-19T20:30:00+03:00",
-   "lig": "Bundesliga",
-   "eslesme_puan": 0.97,
-   "p": {
-    "1": 0.4413,
-    "0": 0.2379,
-    "2": 0.3208
-   },
-   "kaynak": "piyasa %90 + model %10",
-   "tarihce": [
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.45,
-      "0": 0.27,
-      "2": 0.28
-     }
-    },
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.4622,
-      "0": 0.2358,
-      "2": 0.3021
-     }
-    },
-    {
-     "zaman": "13.12 15:27",
-     "p": {
-      "1": 0.4413,
-      "0": 0.2379,
-      "2": 0.3208
-     }
-    }
-   ],
-   "durum": "NS",
-   "dakika": null,
-   "skor": null,
-   "model_p": {
-    "1": 0.593,
-    "0": 0.223,
-    "2": 0.184
-   },
-   "piyasa_p": {
-    "1": 0.424,
-    "0": 0.24,
-    "2": 0.336
-   }
-  },
-  {
-   "sira": 12,
-   "ev": "Liverpool",
-   "dep": "Tottenham",
-   "tarih": "2026-12-19",
-   "saat": "20:30",
-   "logo_ev": "https://media.api-sports.io/football/teams/40.png",
-   "logo_dep": "https://media.api-sports.io/football/teams/47.png",
-   "fid": 1557523,
-   "api_ev": "Liverpool",
-   "api_dep": "Tottenham",
-   "baslama": "2026-12-19T20:30:00+03:00",
+   "ev": "Everton",
+   "dep": "Sunderland",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/45.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/746.png",
+   "fid": 1557530,
+   "api_ev": "Everton",
+   "api_dep": "Sunderland",
+   "baslama": "2026-12-26T18:00:00+03:00",
    "lig": "Premier League",
    "eslesme_puan": 1.05,
    "p": {
-    "1": 0.5246,
-    "0": 0.2418,
-    "2": 0.2336
+    "1": 0.5094,
+    "0": 0.2731,
+    "2": 0.2175
    },
    "kaynak": "piyasa %90 + model %10",
    "tarihce": [
     {
-     "zaman": "12.12 21:28",
+     "zaman": "25.12 14:14",
      "p": {
       "1": 0.45,
       "0": 0.27,
@@ -624,131 +82,11 @@
      }
     },
     {
-     "zaman": "12.12 21:28",
+     "zaman": "25.12 14:14",
      "p": {
-      "1": 0.5248,
-      "0": 0.2413,
-      "2": 0.2339
-     }
-    },
-    {
-     "zaman": "13.12 15:27",
-     "p": {
-      "1": 0.5246,
-      "0": 0.2418,
-      "2": 0.2336
-     }
-    }
-   ],
-   "durum": "NS",
-   "dakika": null,
-   "skor": null,
-   "model_p": {
-    "1": 0.4,
-    "0": 0.317,
-    "2": 0.283
-   },
-   "piyasa_p": {
-    "1": 0.538,
-    "0": 0.233,
-    "2": 0.228
-   }
-  },
-  {
-   "sira": 13,
-   "ev": "Arsenal",
-   "dep": "Manchester United",
-   "tarih": "2026-12-20",
-   "saat": "19:30",
-   "logo_ev": "https://media.api-sports.io/football/teams/42.png",
-   "logo_dep": "https://media.api-sports.io/football/teams/33.png",
-   "fid": 1557517,
-   "api_ev": "Arsenal",
-   "api_dep": "Manchester United",
-   "baslama": "2026-12-20T19:30:00+03:00",
-   "lig": "Premier League",
-   "eslesme_puan": 1.05,
-   "p": {
-    "1": 0.6397,
-    "0": 0.2081,
-    "2": 0.1522
-   },
-   "kaynak": "piyasa %90 + model %10",
-   "tarihce": [
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.45,
-      "0": 0.27,
-      "2": 0.28
-     }
-    },
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.6397,
-      "0": 0.2081,
-      "2": 0.1522
-     }
-    }
-   ],
-   "durum": "NS",
-   "dakika": null,
-   "skor": null,
-   "model_p": {
-    "1": 0.602,
-    "0": 0.241,
-    "2": 0.158
-   },
-   "piyasa_p": {
-    "1": 0.644,
-    "0": 0.204,
-    "2": 0.152
-   }
-  },
-  {
-   "sira": 14,
-   "ev": "AC Milan",
-   "dep": "Como 1907",
-   "tarih": "2026-12-19",
-   "saat": "20:00",
-   "logo_ev": "https://media.api-sports.io/football/teams/489.png",
-   "logo_dep": "https://media.api-sports.io/football/teams/895.png",
-   "fid": 1550237,
-   "api_ev": "AC Milan",
-   "api_dep": "Como",
-   "baslama": "2026-12-19T20:00:00+03:00",
-   "lig": "Serie A",
-   "eslesme_puan": 1.05,
-   "p": {
-    "1": 0.3789,
-    "0": 0.268,
-    "2": 0.3531
-   },
-   "kaynak": "piyasa %90 + model %10",
-   "tarihce": [
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.45,
-      "0": 0.27,
-      "2": 0.28
-     }
-    },
-    {
-     "zaman": "12.12 21:28",
-     "p": {
-      "1": 0.3785,
-      "0": 0.2677,
-      "2": 0.3539
-     }
-    },
-    {
-     "zaman": "13.12 15:27",
-     "p": {
-      "1": 0.3789,
-      "0": 0.268,
-      "2": 0.3531
+      "1": 0.5094,
+      "0": 0.2731,
+      "2": 0.2175
      }
     }
    ],
@@ -757,38 +95,38 @@
    "skor": null,
    "model_p": {
     "1": 0.502,
-    "0": 0.242,
-    "2": 0.256
+    "0": 0.262,
+    "2": 0.236
    },
    "piyasa_p": {
-    "1": 0.365,
-    "0": 0.271,
-    "2": 0.364
+    "1": 0.51,
+    "0": 0.274,
+    "2": 0.215
    }
   },
   {
-   "sira": 15,
-   "ev": "AS Roma",
-   "dep": "Juventus",
-   "tarih": "2026-12-19",
-   "saat": "22:45",
-   "logo_ev": "https://media.api-sports.io/football/teams/497.png",
-   "logo_dep": "https://media.api-sports.io/football/teams/496.png",
-   "fid": 1550238,
-   "api_ev": "AS Roma",
-   "api_dep": "Juventus",
-   "baslama": "2026-12-19T22:45:00+03:00",
-   "lig": "Serie A",
+   "sira": 3,
+   "ev": "Fulham",
+   "dep": "Brighton",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/36.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/51.png",
+   "fid": 1557531,
+   "api_ev": "Fulham",
+   "api_dep": "Brighton",
+   "baslama": "2026-12-26T18:00:00+03:00",
+   "lig": "Premier League",
    "eslesme_puan": 1.05,
    "p": {
-    "1": 0.4972,
-    "0": 0.2652,
-    "2": 0.2376
+    "1": 0.2415,
+    "0": 0.2638,
+    "2": 0.4947
    },
    "kaynak": "piyasa %90 + model %10",
    "tarihce": [
     {
-     "zaman": "12.12 21:28",
+     "zaman": "25.12 14:14",
      "p": {
       "1": 0.45,
       "0": 0.27,
@@ -796,11 +134,11 @@
      }
     },
     {
-     "zaman": "12.12 21:28",
+     "zaman": "25.12 14:14",
      "p": {
-      "1": 0.4972,
-      "0": 0.2652,
-      "2": 0.2376
+      "1": 0.2415,
+      "0": 0.2638,
+      "2": 0.4947
      }
     }
    ],
@@ -808,14 +146,638 @@
    "dakika": null,
    "skor": null,
    "model_p": {
-    "1": 0.613,
-    "0": 0.222,
-    "2": 0.164
+    "1": 0.294,
+    "0": 0.281,
+    "2": 0.425
    },
    "piyasa_p": {
-    "1": 0.484,
+    "1": 0.236,
+    "0": 0.262,
+    "2": 0.502
+   }
+  },
+  {
+   "sira": 4,
+   "ev": "Ipswich Town",
+   "dep": "Brentford",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/57.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/55.png",
+   "fid": 1557533,
+   "api_ev": "Ipswich",
+   "api_dep": "Brentford",
+   "baslama": "2026-12-26T18:00:00+03:00",
+   "lig": "Premier League",
+   "eslesme_puan": 0.97,
+   "p": {
+    "1": 0.2129,
+    "0": 0.2314,
+    "2": 0.5557
+   },
+   "kaynak": "piyasa %90 + model %10",
+   "tarihce": [
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.2129,
+      "0": 0.2314,
+      "2": 0.5557
+     }
+    }
+   ],
+   "durum": "NS",
+   "dakika": null,
+   "skor": null,
+   "model_p": {
+    "1": 0.284,
     "0": 0.27,
-    "2": 0.246
+    "2": 0.446
+   },
+   "piyasa_p": {
+    "1": 0.205,
+    "0": 0.227,
+    "2": 0.568
+   }
+  },
+  {
+   "sira": 5,
+   "ev": "Tottenham",
+   "dep": "Bournemouth",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/47.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/35.png",
+   "fid": 1557536,
+   "api_ev": "Tottenham",
+   "api_dep": "Bournemouth",
+   "baslama": "2026-12-26T18:00:00+03:00",
+   "lig": "Premier League",
+   "eslesme_puan": 1.05,
+   "p": {
+    "1": 0.4322,
+    "0": 0.2679,
+    "2": 0.2999
+   },
+   "kaynak": "piyasa %90 + model %10",
+   "tarihce": [
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.4322,
+      "0": 0.2679,
+      "2": 0.2999
+     }
+    }
+   ],
+   "durum": "NS",
+   "dakika": null,
+   "skor": null,
+   "model_p": {
+    "1": 0.453,
+    "0": 0.258,
+    "2": 0.289
+   },
+   "piyasa_p": {
+    "1": 0.43,
+    "0": 0.269,
+    "2": 0.301
+   }
+  },
+  {
+   "sira": 6,
+   "ev": "Hull City",
+   "dep": "Liverpool",
+   "tarih": "2026-12-26",
+   "saat": "20:30",
+   "logo_ev": "https://media.api-sports.io/football/teams/64.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/40.png",
+   "fid": 1557532,
+   "api_ev": "Hull City",
+   "api_dep": "Liverpool",
+   "baslama": "2026-12-26T20:30:00+03:00",
+   "lig": "Premier League",
+   "eslesme_puan": 1.05,
+   "p": {
+    "1": 0.1866,
+    "0": 0.2167,
+    "2": 0.5968
+   },
+   "kaynak": "piyasa %90 + model %10",
+   "tarihce": [
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.1866,
+      "0": 0.2167,
+      "2": 0.5968
+     }
+    }
+   ],
+   "durum": "NS",
+   "dakika": null,
+   "skor": null,
+   "model_p": {
+    "1": 0.393,
+    "0": 0.288,
+    "2": 0.32
+   },
+   "piyasa_p": {
+    "1": 0.164,
+    "0": 0.209,
+    "2": 0.628
+   }
+  },
+  {
+   "sira": 7,
+   "ev": "Newcastle United",
+   "dep": "Manchester City",
+   "tarih": "2026-12-26",
+   "saat": "23:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/34.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/50.png",
+   "fid": 1557535,
+   "api_ev": "Newcastle",
+   "api_dep": "Manchester City",
+   "baslama": "2026-12-26T23:00:00+03:00",
+   "lig": "Premier League",
+   "eslesme_puan": 0.97,
+   "p": {
+    "1": 0.2577,
+    "0": 0.2399,
+    "2": 0.5023
+   },
+   "kaynak": "piyasa %90 + model %10",
+   "tarihce": [
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.2577,
+      "0": 0.2399,
+      "2": 0.5023
+     }
+    }
+   ],
+   "durum": "NS",
+   "dakika": null,
+   "skor": null,
+   "model_p": {
+    "1": 0.327,
+    "0": 0.268,
+    "2": 0.405
+   },
+   "piyasa_p": {
+    "1": 0.25,
+    "0": 0.237,
+    "2": 0.513
+   }
+  },
+  {
+   "sira": 8,
+   "ev": "Coventry",
+   "dep": "Chelsea",
+   "tarih": "2026-12-27",
+   "saat": "17:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/1346.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/49.png",
+   "fid": 1557528,
+   "api_ev": "Coventry",
+   "api_dep": "Chelsea",
+   "baslama": "2026-12-27T17:00:00+03:00",
+   "lig": "Premier League",
+   "eslesme_puan": 1.05,
+   "p": {
+    "1": 0.2226,
+    "0": 0.2223,
+    "2": 0.5551
+   },
+   "kaynak": "piyasa %90 + model %10",
+   "tarihce": [
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.2226,
+      "0": 0.2223,
+      "2": 0.5551
+     }
+    }
+   ],
+   "durum": "NS",
+   "dakika": null,
+   "skor": null,
+   "model_p": {
+    "1": 0.379,
+    "0": 0.245,
+    "2": 0.376
+   },
+   "piyasa_p": {
+    "1": 0.205,
+    "0": 0.22,
+    "2": 0.575
+   }
+  },
+  {
+   "sira": 9,
+   "ev": "Manchester United",
+   "dep": "Nottingham Forest",
+   "tarih": "2026-12-27",
+   "saat": "19:30",
+   "logo_ev": "https://media.api-sports.io/football/teams/33.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/65.png",
+   "fid": 1557534,
+   "api_ev": "Manchester United",
+   "api_dep": "Nottingham Forest",
+   "baslama": "2026-12-27T19:30:00+03:00",
+   "lig": "Premier League",
+   "eslesme_puan": 1.05,
+   "p": {
+    "1": 0.464,
+    "0": 0.2532,
+    "2": 0.2828
+   },
+   "kaynak": "piyasa %90 + model %10",
+   "tarihce": [
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.464,
+      "0": 0.2532,
+      "2": 0.2828
+     }
+    }
+   ],
+   "durum": "NS",
+   "dakika": null,
+   "skor": null,
+   "model_p": {
+    "1": 0.417,
+    "0": 0.246,
+    "2": 0.337
+   },
+   "piyasa_p": {
+    "1": 0.469,
+    "0": 0.254,
+    "2": 0.277
+   }
+  },
+  {
+   "sira": 10,
+   "ev": "Crystal Palace",
+   "dep": "Arsenal",
+   "tarih": "2026-12-27",
+   "saat": "22:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/52.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/42.png",
+   "fid": 1557529,
+   "api_ev": "Crystal Palace",
+   "api_dep": "Arsenal",
+   "baslama": "2026-12-27T22:00:00+03:00",
+   "lig": "Premier League",
+   "eslesme_puan": 1.05,
+   "p": {
+    "1": 0.1495,
+    "0": 0.2045,
+    "2": 0.646
+   },
+   "kaynak": "piyasa %90 + model %10",
+   "tarihce": [
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.1495,
+      "0": 0.2045,
+      "2": 0.646
+     }
+    }
+   ],
+   "durum": "NS",
+   "dakika": null,
+   "skor": null,
+   "model_p": {
+    "1": 0.305,
+    "0": 0.264,
+    "2": 0.431
+   },
+   "piyasa_p": {
+    "1": 0.132,
+    "0": 0.198,
+    "2": 0.67
+   }
+  },
+  {
+   "sira": 11,
+   "ev": "Club Brugge",
+   "dep": "Charleroi",
+   "tarih": "2026-12-26",
+   "saat": "15:30",
+   "logo_ev": "https://media.api-sports.io/football/teams/569.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/736.png",
+   "fid": 1558717,
+   "api_ev": "Club Brugge KV",
+   "api_dep": "Charleroi",
+   "baslama": "2026-12-26T15:30:00+03:00",
+   "lig": "Jupiler Pro League",
+   "eslesme_puan": 1.05,
+   "p": {
+    "1": 0.6824,
+    "0": 0.1759,
+    "2": 0.1417
+   },
+   "kaynak": "piyasa %90 + model %10",
+   "tarihce": [
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.6824,
+      "0": 0.1759,
+      "2": 0.1417
+     }
+    }
+   ],
+   "durum": "NS",
+   "dakika": null,
+   "skor": null,
+   "model_p": {
+    "1": 0.476,
+    "0": 0.264,
+    "2": 0.26
+   },
+   "piyasa_p": {
+    "1": 0.705,
+    "0": 0.166,
+    "2": 0.129
+   }
+  },
+  {
+   "sira": 12,
+   "ev": "Kortrijk",
+   "dep": "Cercle Brugge",
+   "tarih": "2026-12-26",
+   "saat": "18:00",
+   "logo_ev": "https://media.api-sports.io/football/teams/734.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/741.png",
+   "fid": 1558720,
+   "api_ev": "Kortrijk",
+   "api_dep": "Cercle Brugge",
+   "baslama": "2026-12-26T18:00:00+03:00",
+   "lig": "Jupiler Pro League",
+   "eslesme_puan": 1.05,
+   "p": {
+    "1": 0.385,
+    "0": 0.2632,
+    "2": 0.3519
+   },
+   "kaynak": "piyasa %90 + model %10",
+   "tarihce": [
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.385,
+      "0": 0.2632,
+      "2": 0.3519
+     }
+    }
+   ],
+   "durum": "NS",
+   "dakika": null,
+   "skor": null,
+   "model_p": {
+    "1": 0.359,
+    "0": 0.273,
+    "2": 0.368
+   },
+   "piyasa_p": {
+    "1": 0.388,
+    "0": 0.262,
+    "2": 0.35
+   }
+  },
+  {
+   "sira": 13,
+   "ev": "Standard Liege",
+   "dep": "Union Saint Gilloise",
+   "tarih": "2026-12-26",
+   "saat": "22:45",
+   "logo_ev": "https://media.api-sports.io/football/teams/733.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/1393.png",
+   "fid": 1558724,
+   "api_ev": "Standard Liege",
+   "api_dep": "Union St. Gilloise",
+   "baslama": "2026-12-26T22:45:00+03:00",
+   "lig": "Jupiler Pro League",
+   "eslesme_puan": 0.99,
+   "p": {
+    "1": 0.1713,
+    "0": 0.2172,
+    "2": 0.6114
+   },
+   "kaynak": "piyasa %90 + model %10",
+   "tarihce": [
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.1713,
+      "0": 0.2172,
+      "2": 0.6114
+     }
+    }
+   ],
+   "durum": "NS",
+   "dakika": null,
+   "skor": null,
+   "model_p": {
+    "1": 0.254,
+    "0": 0.259,
+    "2": 0.487
+   },
+   "piyasa_p": {
+    "1": 0.162,
+    "0": 0.213,
+    "2": 0.625
+   }
+  },
+  {
+   "sira": 14,
+   "ev": "KAA Gent",
+   "dep": "Antwerp",
+   "tarih": "2026-12-27",
+   "saat": "20:30",
+   "logo_ev": "https://media.api-sports.io/football/teams/631.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/740.png",
+   "fid": 1558719,
+   "api_ev": "Gent",
+   "api_dep": "Antwerp",
+   "baslama": "2026-12-27T20:30:00+03:00",
+   "lig": "Jupiler Pro League",
+   "eslesme_puan": 0.97,
+   "p": {
+    "1": 0.5601,
+    "0": 0.2419,
+    "2": 0.1979
+   },
+   "kaynak": "piyasa %90 + model %10",
+   "tarihce": [
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.5601,
+      "0": 0.2419,
+      "2": 0.1979
+     }
+    }
+   ],
+   "durum": "NS",
+   "dakika": null,
+   "skor": null,
+   "model_p": {
+    "1": 0.561,
+    "0": 0.241,
+    "2": 0.199
+   },
+   "piyasa_p": {
+    "1": 0.56,
+    "0": 0.242,
+    "2": 0.198
+   }
+  },
+  {
+   "sira": 15,
+   "ev": "Mechelen",
+   "dep": "Zulte Waregem",
+   "tarih": "2026-12-27",
+   "saat": "21:15",
+   "logo_ev": "https://media.api-sports.io/football/teams/266.png",
+   "logo_dep": "https://media.api-sports.io/football/teams/600.png",
+   "fid": 1558721,
+   "api_ev": "KV Mechelen",
+   "api_dep": "Zulte Waregem",
+   "baslama": "2026-12-27T21:15:00+03:00",
+   "lig": "Jupiler Pro League",
+   "eslesme_puan": 1.05,
+   "p": {
+    "1": 0.3224,
+    "0": 0.2736,
+    "2": 0.4039
+   },
+   "kaynak": "piyasa %90 + model %10",
+   "tarihce": [
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.45,
+      "0": 0.27,
+      "2": 0.28
+     }
+    },
+    {
+     "zaman": "25.12 14:14",
+     "p": {
+      "1": 0.3224,
+      "0": 0.2736,
+      "2": 0.4039
+     }
+    }
+   ],
+   "durum": "NS",
+   "dakika": null,
+   "skor": null,
+   "model_p": {
+    "1": 0.336,
+    "0": 0.244,
+    "2": 0.42
+   },
+   "piyasa_p": {
+    "1": 0.321,
+    "0": 0.277,
+    "2": 0.402
    }
   }
  ],
@@ -1651,8 +1613,8 @@
       "0": 0.2665,
       "2": 0.2468
      },
-     "sonuc": null,
-     "skor": null
+     "sonuc": "1",
+     "skor": "3-1"
     },
     {
      "sira": 7,
@@ -1677,8 +1639,8 @@
       "0": 0.2235,
       "2": 0.2396
      },
-     "sonuc": null,
-     "skor": null
+     "sonuc": "1",
+     "skor": "3-1"
     },
     {
      "sira": 9,
@@ -1690,8 +1652,8 @@
       "0": 0.2124,
       "2": 0.6108
      },
-     "sonuc": null,
-     "skor": null
+     "sonuc": "2",
+     "skor": "1-3"
     },
     {
      "sira": 10,
@@ -1703,8 +1665,8 @@
       "0": 0.2275,
       "2": 0.4895
      },
-     "sonuc": null,
-     "skor": null
+     "sonuc": "2",
+     "skor": "0-3"
     },
     {
      "sira": 11,
@@ -1716,8 +1678,8 @@
       "0": 0.2633,
       "2": 0.3004
      },
-     "sonuc": null,
-     "skor": null
+     "sonuc": "2",
+     "skor": "1-2"
     },
     {
      "sira": 12,
@@ -1768,8 +1730,8 @@
       "0": 0.2858,
       "2": 0.3123
      },
-     "sonuc": null,
-     "skor": null
+     "sonuc": "0",
+     "skor": "1-1"
     }
    ],
    "oynanan_tam": {
@@ -2105,16 +2067,16 @@
     "3": "2",
     "4": "2",
     "5": "1",
-    "6": null,
+    "6": "1",
     "7": "1",
-    "8": null,
-    "9": null,
-    "10": null,
-    "11": null,
+    "8": "1",
+    "9": "2",
+    "10": "2",
+    "11": "2",
     "12": "0",
     "13": "0",
     "14": "1",
-    "15": null
+    "15": "0"
    },
    "maclar": [
     "Arca Çorum FK - Amed Sportif Faaliyetler",
@@ -2134,22 +2096,23 @@
     "Napoli - AC Milan"
    ],
    "denetim": {
-    "biten": 9,
+    "biten": 15,
     "n": 15,
-    "fav_tutan": 4,
-    "fav_bek": 4.54,
-    "oyn_tutan": 7,
-    "oyn_bek": 5.53,
-    "oyn_var": 1.78,
-    "onr_tutan": 6,
-    "onr_bek": 5.89,
-    "ber": 2,
-    "ber_bek": 2.16,
+    "fav_tutan": 8,
+    "fav_bek": 7.5,
+    "oyn_tutan": 11,
+    "oyn_bek": 9.12,
+    "oyn_var": 2.89,
+    "onr_tutan": 12,
+    "onr_bek": 9.75,
+    "ber": 3,
+    "ber_bek": 3.64,
     "surpriz": 1,
     "oyn_z": 1.1,
-    "oyn_en_fazla": 13,
+    "oyn_en_fazla": 11,
     "yorum": [
-     "Oynanan kupon: 7 doğru, beklenen ~5.5: normal dalgalanma içinde."
+     "Oynanan kupon: 11 doğru, beklenen ~9.1: normal dalgalanma içinde.",
+     "Kalan maçlar tutsa bile en fazla 11 doğruya çıkılabilir: ikramiye kademesine (12+) ulaşılamaz."
     ]
    },
    "oynanan": {
@@ -2157,10 +2120,10 @@
     "tutar": 960
    },
    "sonuc": {
-    "tutan_mac": 7,
+    "tutan_mac": 11,
     "toplam_mac": 15,
-    "en_iyi_kolon_dogru": 7,
-    "en_iyi_kolon": "2 1 1 2 1 1 1 2 2 1 1 0 0 1 1",
+    "en_iyi_kolon_dogru": 11,
+    "en_iyi_kolon": "2 1 1 2 1 1 1 1 2 1 1 0 0 1 0",
     "yatan_maclar": [
      {
       "id": 2,
@@ -2179,17 +2142,444 @@
        "1"
       ],
       "gercek": "2"
+     },
+     {
+      "id": 10,
+      "ev": "Werder Bremen",
+      "dep": "B. Leverkusen",
+      "oynanan": [
+       "1"
+      ],
+      "gercek": "2"
+     },
+     {
+      "id": 11,
+      "ev": "Lyon",
+      "dep": "Marsilya",
+      "oynanan": [
+       "1"
+      ],
+      "gercek": "2"
      }
     ],
-    "sonucsuz": [
-     6,
-     8,
-     9,
-     10,
-     11,
-     15
+    "sonucsuz": [],
+    "mesaj": "15 maçın 11 tanesi tuttu; en iyi kolonunuz 11 doğru."
+   }
+  },
+  {
+   "hafta": "2026/2027 23. Oyun Programı",
+   "n": 15,
+   "kapanis": "2026-12-18 19:55",
+   "resmi_id": 1550,
+   "detay": [
+    {
+     "sira": 1,
+     "ev": "Amed Sportif Faaliyetler",
+     "dep": "Göztepe",
+     "fid": 1584502,
+     "kapanis_p": {
+      "1": 0.4488,
+      "0": 0.2575,
+      "2": 0.2937
+     },
+     "sonuc": "1",
+     "skor": "3-0"
+    },
+    {
+     "sira": 2,
+     "ev": "Kasımpaşa",
+     "dep": "Fenerbahçe",
+     "fid": 1584507,
+     "kapanis_p": {
+      "1": 0.1934,
+      "0": 0.2156,
+      "2": 0.591
+     },
+     "sonuc": "0",
+     "skor": "0-0"
+    },
+    {
+     "sira": 3,
+     "ev": "Tümosan Konyaspor",
+     "dep": "ikas Eyüpspor",
+     "fid": 1584508,
+     "kapanis_p": {
+      "1": 0.652,
+      "0": 0.2106,
+      "2": 0.1374
+     },
+     "sonuc": "1",
+     "skor": "1-0"
+    },
+    {
+     "sira": 4,
+     "ev": "Rams Başakşehir",
+     "dep": "Erzurumspor FK",
+     "fid": 1584503,
+     "kapanis_p": {
+      "1": 0.5552,
+      "0": 0.2365,
+      "2": 0.2082
+     },
+     "sonuc": "0",
+     "skor": "1-1"
+    },
+    {
+     "sira": 5,
+     "ev": "Galatasaray",
+     "dep": "Corendon Alanyaspor",
+     "fid": 1584505,
+     "kapanis_p": {
+      "1": 0.7764,
+      "0": 0.1377,
+      "2": 0.0859
+     },
+     "sonuc": "0",
+     "skor": "1-1"
+    },
+    {
+     "sira": 6,
+     "ev": "Natura Dünyası Gençlerbirliği",
+     "dep": "Arca Çorum FK",
+     "fid": 1584506,
+     "kapanis_p": {
+      "1": 0.3317,
+      "0": 0.2799,
+      "2": 0.3884
+     },
+     "sonuc": "1",
+     "skor": "2-1"
+    },
+    {
+     "sira": 7,
+     "ev": "Samsunspor",
+     "dep": "Gaziantep FK",
+     "fid": 1584509,
+     "kapanis_p": {
+      "1": 0.4277,
+      "0": 0.2537,
+      "2": 0.3186
+     },
+     "sonuc": "0",
+     "skor": "1-1"
+    },
+    {
+     "sira": 8,
+     "ev": "Beşiktaş",
+     "dep": "Çaykur Rizespor",
+     "fid": 1584504,
+     "kapanis_p": {
+      "1": 0.525,
+      "0": 0.246,
+      "2": 0.229
+     },
+     "sonuc": "1",
+     "skor": "3-0"
+    },
+    {
+     "sira": 9,
+     "ev": "Trabzonspor",
+     "dep": "Kocaelispor",
+     "fid": 1584510,
+     "kapanis_p": {
+      "1": 0.5854,
+      "0": 0.2488,
+      "2": 0.1658
+     },
+     "sonuc": "2",
+     "skor": "0-1"
+    },
+    {
+     "sira": 10,
+     "ev": "B. Leverkusen",
+     "dep": "Eintracht Frankfurt",
+     "fid": 1575259,
+     "kapanis_p": {
+      "1": 0.6332,
+      "0": 0.1876,
+      "2": 0.1792
+     },
+     "sonuc": "1",
+     "skor": "4-1"
+    },
+    {
+     "sira": 11,
+     "ev": "Leipzig",
+     "dep": "B. Dortmund",
+     "fid": 1575258,
+     "kapanis_p": {
+      "1": 0.4413,
+      "0": 0.2379,
+      "2": 0.3208
+     },
+     "sonuc": "1",
+     "skor": "2-0"
+    },
+    {
+     "sira": 12,
+     "ev": "Liverpool",
+     "dep": "Tottenham",
+     "fid": 1557523,
+     "kapanis_p": {
+      "1": 0.5246,
+      "0": 0.2418,
+      "2": 0.2336
+     },
+     "sonuc": "1",
+     "skor": "2-1"
+    },
+    {
+     "sira": 13,
+     "ev": "Arsenal",
+     "dep": "Manchester United",
+     "fid": 1557517,
+     "kapanis_p": {
+      "1": 0.6397,
+      "0": 0.2081,
+      "2": 0.1522
+     },
+     "sonuc": "1",
+     "skor": "3-2"
+    },
+    {
+     "sira": 14,
+     "ev": "AC Milan",
+     "dep": "Como 1907",
+     "fid": 1550237,
+     "kapanis_p": {
+      "1": 0.3789,
+      "0": 0.268,
+      "2": 0.3531
+     },
+     "sonuc": "0",
+     "skor": "1-1"
+    },
+    {
+     "sira": 15,
+     "ev": "AS Roma",
+     "dep": "Juventus",
+     "fid": 1550238,
+     "kapanis_p": {
+      "1": 0.4972,
+      "0": 0.2652,
+      "2": 0.2376
+     },
+     "sonuc": "2",
+     "skor": "0-3"
+    }
+   ],
+   "oynanan_tam": null,
+   "kapanis_oneri": {
+    "secimler": [
+     {
+      "id": 1,
+      "ev": "Amed Sportif Faaliyetler",
+      "dep": "Göztepe",
+      "sonuclar": [
+       "1",
+       "2"
+      ],
+      "tur": "çift",
+      "kapsama": 0.7424999999999999
+     },
+     {
+      "id": 2,
+      "ev": "Kasımpaşa",
+      "dep": "Fenerbahçe",
+      "sonuclar": [
+       "2"
+      ],
+      "tur": "tek",
+      "kapsama": 0.591
+     },
+     {
+      "id": 3,
+      "ev": "Tümosan Konyaspor",
+      "dep": "ikas Eyüpspor",
+      "sonuclar": [
+       "1"
+      ],
+      "tur": "tek",
+      "kapsama": 0.652
+     },
+     {
+      "id": 4,
+      "ev": "Rams Başakşehir",
+      "dep": "Erzurumspor FK",
+      "sonuclar": [
+       "1"
+      ],
+      "tur": "tek",
+      "kapsama": 0.5552555255525553
+     },
+     {
+      "id": 5,
+      "ev": "Galatasaray",
+      "dep": "Corendon Alanyaspor",
+      "sonuclar": [
+       "1"
+      ],
+      "tur": "tek",
+      "kapsama": 0.7764
+     },
+     {
+      "id": 6,
+      "ev": "Natura Dünyası Gençlerbirliği",
+      "dep": "Arca Çorum FK",
+      "sonuclar": [
+       "2",
+       "1",
+       "0"
+      ],
+      "tur": "üçlü",
+      "kapsama": 1.0
+     },
+     {
+      "id": 7,
+      "ev": "Samsunspor",
+      "dep": "Gaziantep FK",
+      "sonuclar": [
+       "1",
+       "2"
+      ],
+      "tur": "çift",
+      "kapsama": 0.7463
+     },
+     {
+      "id": 8,
+      "ev": "Beşiktaş",
+      "dep": "Çaykur Rizespor",
+      "sonuclar": [
+       "1"
+      ],
+      "tur": "tek",
+      "kapsama": 0.525
+     },
+     {
+      "id": 9,
+      "ev": "Trabzonspor",
+      "dep": "Kocaelispor",
+      "sonuclar": [
+       "1"
+      ],
+      "tur": "tek",
+      "kapsama": 0.5854
+     },
+     {
+      "id": 10,
+      "ev": "B. Leverkusen",
+      "dep": "Eintracht Frankfurt",
+      "sonuclar": [
+       "1"
+      ],
+      "tur": "tek",
+      "kapsama": 0.6332
+     },
+     {
+      "id": 11,
+      "ev": "Leipzig",
+      "dep": "B. Dortmund",
+      "sonuclar": [
+       "1",
+       "2"
+      ],
+      "tur": "çift",
+      "kapsama": 0.7621
+     },
+     {
+      "id": 12,
+      "ev": "Liverpool",
+      "dep": "Tottenham",
+      "sonuclar": [
+       "1"
+      ],
+      "tur": "tek",
+      "kapsama": 0.5246
+     },
+     {
+      "id": 13,
+      "ev": "Arsenal",
+      "dep": "Manchester United",
+      "sonuclar": [
+       "1"
+      ],
+      "tur": "tek",
+      "kapsama": 0.6397
+     },
+     {
+      "id": 14,
+      "ev": "AC Milan",
+      "dep": "Como 1907",
+      "sonuclar": [
+       "1",
+       "2"
+      ],
+      "tur": "çift",
+      "kapsama": 0.732
+     },
+     {
+      "id": 15,
+      "ev": "AS Roma",
+      "dep": "Juventus",
+      "sonuclar": [
+       "1",
+       "0"
+      ],
+      "tur": "çift",
+      "kapsama": 0.7624
+     }
     ],
-    "mesaj": "15 maçın 7 tanesi tuttu; en iyi kolonunuz 7 doğru."
+    "kolon": 96,
+    "beklenen_dogru": 10.227855525552556
+   },
+   "sonuclar": {
+    "1": "1",
+    "2": "0",
+    "3": "1",
+    "4": "0",
+    "5": "0",
+    "6": "1",
+    "7": "0",
+    "8": "1",
+    "9": "2",
+    "10": "1",
+    "11": "1",
+    "12": "1",
+    "13": "1",
+    "14": "0",
+    "15": "2"
+   },
+   "maclar": [
+    "Amed Sportif Faaliyetler - Göztepe",
+    "Kasımpaşa - Fenerbahçe",
+    "Tümosan Konyaspor - ikas Eyüpspor",
+    "Rams Başakşehir - Erzurumspor FK",
+    "Galatasaray - Corendon Alanyaspor",
+    "Natura Dünyası Gençlerbirliği - Arca Çorum FK",
+    "Samsunspor - Gaziantep FK",
+    "Beşiktaş - Çaykur Rizespor",
+    "Trabzonspor - Kocaelispor",
+    "B. Leverkusen - Eintracht Frankfurt",
+    "Leipzig - B. Dortmund",
+    "Liverpool - Tottenham",
+    "Arsenal - Manchester United",
+    "AC Milan - Como 1907",
+    "AS Roma - Juventus"
+   ],
+   "denetim": {
+    "biten": 15,
+    "n": 15,
+    "fav_tutan": 7,
+    "fav_bek": 8.06,
+    "oyn_tutan": 0,
+    "oyn_bek": 0.0,
+    "oyn_var": 0.0,
+    "onr_tutan": 8,
+    "onr_bek": 10.23,
+    "ber": 5,
+    "ber_bek": 3.49,
+    "surpriz": 5,
+    "yorum": []
    }
   }
  ],
@@ -2197,12 +2587,12 @@
   "kolon_fiyat": 10.0,
   "butce": 960.0
  },
- "hafta": "2026/2027 23. Oyun Programı",
- "kapanis": "2026-12-18 19:55",
+ "hafta": "2026/2027 24. Oyun Programı",
+ "kapanis": "2026-12-26 15:25",
  "oynanan": null,
- "yuklenme": 1797100094.4534519,
- "resmi_id": 1550,
- "guncelleme": 1797173665.754278,
+ "yuklenme": 1798197232.95726,
+ "resmi_id": 1552,
+ "guncelleme": 1798197270.0611503,
  "resmi_kontrol": 1797173652.6198034,
  "kapanis_resmi": true,
  "resmi_hata": "HTTP Error 522: <none>",
